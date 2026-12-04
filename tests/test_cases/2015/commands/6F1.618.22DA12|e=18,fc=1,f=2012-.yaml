@@ -4,8 +4,8 @@ test_cases:
     3SERIES_ATF_TEMP: 9
   response: 618F10562DA120039
 - expected_values:
-    3SERIES_ATF_TEMP: 22
-  response: 618F10562DA12004600
+    3SERIES_ATF_TEMP: 20
+  response: 618F10562DA12004400
 - expected_values:
     3SERIES_ATF_TEMP: 94
   response: 618F10562DA12008E00

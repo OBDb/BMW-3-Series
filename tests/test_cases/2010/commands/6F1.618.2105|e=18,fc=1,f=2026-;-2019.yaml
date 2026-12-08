@@ -1,0 +1,11 @@
+command_id: 6F1.618.2105|e=18,fc=1,f=2026-;-2019
+test_cases:
+- expected_values:
+    3SERIES_TURBINE_SPD: 1459
+  response: 618F104610505B3
+- expected_values:
+    3SERIES_TURBINE_SPD: 12119
+  response: 618F10461052F57
+- expected_values:
+    3SERIES_TURBINE_SPD: 12934
+  response: 618F10461053286

@@ -52,6 +52,100 @@
     {"id": "3SERIES_HVBAT_C_OCV_AVG",        "path": "Battery", "fmt": {"bix": 272, "len": 16, "max": 6.5535,                 "div": 10000,               "nullmax": 6.5535, "unit": "volts"       }, "name": "Cell OCV, average"},
     {"id": "3SERIES_HVBAT_IMPEDANCE_ALPHA",  "path": "Battery", "fmt": {"bix": 288, "len": 16, "max": 6.5535,                 "div": 10000,               "nullmax": 6.5535, "unit": "scalar"      }, "name": "Aging factor"}
   ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54A"}, "freq": 5,
+  "signals": [
+    {"id": "3SERIES_HVBAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, second reading"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54B"}, "freq": 5,
+  "signals": [
+    {"id": "3SERIES_HVBAT_V_3", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, third reading"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E553"}, "freq": 5,
+  "signals": [
+    {"id": "3SERIES_HVBAT_CELL_V_MIN", "path": "Battery", "fmt": {           "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, min"},
+    {"id": "3SERIES_HVBAT_CELL_V_MAX", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, max"}
+  ]},
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E554"}, "freq": 30,
+  "signals": [
+    {"id": "3SERIES_HVBAT_CELL_V_01", "path": "Battery", "fmt": {             "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 1 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_02", "path": "Battery", "fmt": {"bix": 16,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 2 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_03", "path": "Battery", "fmt": {"bix": 32,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 3 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_04", "path": "Battery", "fmt": {"bix": 48,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 4 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_05", "path": "Battery", "fmt": {"bix": 64,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 5 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_06", "path": "Battery", "fmt": {"bix": 80,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 6 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_07", "path": "Battery", "fmt": {"bix": 96,   "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 7 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_08", "path": "Battery", "fmt": {"bix": 112,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 8 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_09", "path": "Battery", "fmt": {"bix": 128,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 9 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_10", "path": "Battery", "fmt": {"bix": 144,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 10 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_11", "path": "Battery", "fmt": {"bix": 160,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 11 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_12", "path": "Battery", "fmt": {"bix": 176,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 12 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_13", "path": "Battery", "fmt": {"bix": 192,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 13 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_14", "path": "Battery", "fmt": {"bix": 208,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 14 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_15", "path": "Battery", "fmt": {"bix": 224,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 15 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_16", "path": "Battery", "fmt": {"bix": 240,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 16 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_17", "path": "Battery", "fmt": {"bix": 256,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 17 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_18", "path": "Battery", "fmt": {"bix": 272,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 18 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_19", "path": "Battery", "fmt": {"bix": 288,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 19 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_20", "path": "Battery", "fmt": {"bix": 304,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 20 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_21", "path": "Battery", "fmt": {"bix": 320,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 21 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_22", "path": "Battery", "fmt": {"bix": 336,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 22 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_23", "path": "Battery", "fmt": {"bix": 352,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 23 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_24", "path": "Battery", "fmt": {"bix": 368,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 24 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_25", "path": "Battery", "fmt": {"bix": 384,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 25 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_26", "path": "Battery", "fmt": {"bix": 400,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 26 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_27", "path": "Battery", "fmt": {"bix": 416,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 27 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_28", "path": "Battery", "fmt": {"bix": 432,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 28 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_29", "path": "Battery", "fmt": {"bix": 448,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 29 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_30", "path": "Battery", "fmt": {"bix": 464,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 30 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_31", "path": "Battery", "fmt": {"bix": 480,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 31 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_32", "path": "Battery", "fmt": {"bix": 496,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 32 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_33", "path": "Battery", "fmt": {"bix": 512,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 33 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_34", "path": "Battery", "fmt": {"bix": 528,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 34 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_35", "path": "Battery", "fmt": {"bix": 544,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 35 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_36", "path": "Battery", "fmt": {"bix": 560,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 36 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_37", "path": "Battery", "fmt": {"bix": 576,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 37 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_38", "path": "Battery", "fmt": {"bix": 592,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 38 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_39", "path": "Battery", "fmt": {"bix": 608,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 39 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_40", "path": "Battery", "fmt": {"bix": 624,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 40 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_41", "path": "Battery", "fmt": {"bix": 640,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 41 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_42", "path": "Battery", "fmt": {"bix": 656,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 42 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_43", "path": "Battery", "fmt": {"bix": 672,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 43 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_44", "path": "Battery", "fmt": {"bix": 688,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 44 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_45", "path": "Battery", "fmt": {"bix": 704,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 45 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_46", "path": "Battery", "fmt": {"bix": 720,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 46 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_47", "path": "Battery", "fmt": {"bix": 736,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 47 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_48", "path": "Battery", "fmt": {"bix": 752,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 48 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_49", "path": "Battery", "fmt": {"bix": 768,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 49 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_50", "path": "Battery", "fmt": {"bix": 784,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 50 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_51", "path": "Battery", "fmt": {"bix": 800,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 51 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_52", "path": "Battery", "fmt": {"bix": 816,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 52 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_53", "path": "Battery", "fmt": {"bix": 832,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 53 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_54", "path": "Battery", "fmt": {"bix": 848,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 54 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_55", "path": "Battery", "fmt": {"bix": 864,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 55 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_56", "path": "Battery", "fmt": {"bix": 880,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 56 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_57", "path": "Battery", "fmt": {"bix": 896,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 57 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_58", "path": "Battery", "fmt": {"bix": 912,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 58 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_59", "path": "Battery", "fmt": {"bix": 928,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 59 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_60", "path": "Battery", "fmt": {"bix": 944,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 60 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_61", "path": "Battery", "fmt": {"bix": 960,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 61 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_62", "path": "Battery", "fmt": {"bix": 976,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 62 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_63", "path": "Battery", "fmt": {"bix": 992,  "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 63 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_64", "path": "Battery", "fmt": {"bix": 1008, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 64 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_65", "path": "Battery", "fmt": {"bix": 1024, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 65 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_66", "path": "Battery", "fmt": {"bix": 1040, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 66 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_67", "path": "Battery", "fmt": {"bix": 1056, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 67 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_68", "path": "Battery", "fmt": {"bix": 1072, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 68 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_69", "path": "Battery", "fmt": {"bix": 1088, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 69 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_70", "path": "Battery", "fmt": {"bix": 1104, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 70 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_71", "path": "Battery", "fmt": {"bix": 1120, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 71 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_72", "path": "Battery", "fmt": {"bix": 1136, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 72 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_73", "path": "Battery", "fmt": {"bix": 1152, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 73 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_74", "path": "Battery", "fmt": {"bix": 1168, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 74 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_75", "path": "Battery", "fmt": {"bix": 1184, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 75 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_76", "path": "Battery", "fmt": {"bix": 1200, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 76 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_77", "path": "Battery", "fmt": {"bix": 1216, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 77 voltage"},
+    {"id": "3SERIES_HVBAT_CELL_V_78", "path": "Battery", "fmt": {"bix": 1232, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 78 voltage"}
+  ]},
 { "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E561"}, "freq": 1,
   "signals": [
     {"id": "3SERIES_HVBAT_CURRENT", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 327, "min": -327, "mul": -1, "div": 100, "sign": true, "unit": "amps" }, "name": "High voltage battery current", "suggestedMetric": "tractionBatteryCurrent"}
@@ -146,9 +240,21 @@
   "signals": [
     {"id": "3SERIES_4650", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "nullmin": -47.25, "unit": "celsius" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4807"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "480B"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_PEDAL_POS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 8192, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480C"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "3SERIES_LOAD_TGT", "path": "Engine", "fmt": { "len": 16, "max": 1023.98, "div": 64, "unit": "percent" }, "name": "Engine load, target"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A21"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_COOLANT_FILT", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Coolant temperature, filtered"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A2D"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2013, 2019, 2022, 2023], "from": 2025 },
   "signals": [
@@ -222,6 +328,10 @@
   "signals": [
     {"id": "3SERIES_ENG_HOURS", "path": "Trips", "fmt": { "len": 32, "max": 2147483647, "div": 2, "unit": "hours" }, "name": "Engine operating hours"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5640"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_LAMBDA_PROBE", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 4096, "unit": "scalar" }, "name": "Actual lambda from probe"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "56D7"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2015, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "3SERIES_FRP", "path": "Fuel", "fmt": { "len": 16, "max": 1310, "div": 50, "unit": "bars" }, "name": "Fuel rail pressure"}
@@ -230,6 +340,10 @@
   "signals": [
     {"id": "3SERIES_OIL_TEMP_ALT", "path": "Engine", "fmt": { "len": 16, "max": 200, "div": 10, "unit": "celsius" }, "name": "Engine oil temperature, alternate", "suggestedMetric": "engineOilTemperature"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5805"}, "freq": 5,
+  "signals": [
+    {"id": "3SERIES_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "580F"}, "freq": 5, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "3SERIES_IAT_DME", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
@@ -237,6 +351,14 @@
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5813"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "3SERIES_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 191.25, "mul": 0.75, "unit": "percent" }, "name": "Engine load"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5816"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5822"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "582C"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
@@ -250,6 +372,14 @@
   "signals": [
     {"id": "3SERIES_FUEL_TANK2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel tank level #2"}
   ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5853"}, "freq": 30,
+  "signals": [
+    {"id": "3SERIES_IBS_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Battery voltage (battery sensor)"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "586A"}, "freq": 5,
+  "signals": [
+    {"id": "3SERIES_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 30, "div": 50, "sign": true, "unit": "volts" }, "name": "Battery voltage"}
+  ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "586F"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "from": 2026 },
   "signals": [
     {"id": "3SERIES_EOP", "path": "Engine", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "bars" }, "name": "Engine oil pressure"}
@@ -257,6 +387,14 @@
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5889"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
     {"id": "3SERIES_LAMBDA_6F1", "path": "Engine", "fmt": { "len": 16, "max": 16, "mul": 16, "div": 65535, "nullmax": 15.99, "unit": "scalar" }, "name": "Lambda"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5890"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_COOLANT_OUTLET", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -40, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine radiator outlet coolant temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5896"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_EGT_BEHIND_CAT", "path": "Engine", "fmt": { "len": 16, "max": 1200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature behind main catalyst"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58BA"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2022, 2023], "from": 2025 },
   "signals": [
@@ -269,6 +407,10 @@
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58F3"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2023], "from": 2025 },
   "signals": [
     {"id": "3SERIES_LOW_SIDE_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "bars" }, "name": "Low side fuel pressure"}
+  ]},
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "59D4"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_IAT_PRE_THROTTLE", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 3, "div": 128, "add": -273, "sign": true, "unit": "celsius" }, "name": "Intake air temperature before throttle valve"}
   ]},
 { "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59FA"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2014, "years": [2019, 2023], "from": 2025 },
   "signals": [
@@ -351,6 +493,10 @@
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "cmd": {"21": "0A"}, "freq": 1, "filter": { "to": 2019, "from": 2026 }, "dbgfilter": { "to": 2007, "years": [2009], "from": 2014 },
   "signals": [
     {"id": "3SERIES_ATF_T", "path": "Engine", "fmt": { "len": 8, "max": 200, "min": -55, "add": -55, "unit": "celsius" }, "name": "Automatic transmission fluid temperature"}
+  ]},
+{ "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "dbg": true, "cmd": {"22": "442F"}, "freq": 0.25,
+  "signals": [
+    {"id": "3SERIES_ENG_TQ_6F1", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "newtonMeters" }, "name": "Engine torque"}
   ]},
 { "hdr": "6F1", "rax": "618", "eax": "18", "fcm1": true, "cmd": {"22": "DA12"}, "freq": 30, "filter": { "from": 2012 }, "dbgfilter": { "years": [2019], "from": 2023 },
   "signals": [
@@ -472,6 +618,10 @@
     {"id": "3SERIES_RL_SPD", "path": "Movement", "fmt": {"bix": 32, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
     {"id": "3SERIES_RR_SPD", "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},
+{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "dbg": true, "cmd": {"22": "DBE5"}, "freq": 0.25,
+  "signals": [
+    {"id": "3SERIES_BRAKE_P", "path": "Control", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "bars" }, "name": "Brake pressure"}
+  ]},
 { "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC98"}, "freq": 15, "filter": { "from": 2011, "to": 2018 }, "dbgfilter": { "to": 2013 },
   "signals": [
     {"id": "3SERIES_TPMS_POS_FL_F30", "path": "Tires", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                                                         "unit": "scalar"  },               "name": "Front left tire sensor position", "description": "0 front left, 1 front right, 2 rear left, 3 rear right"},
@@ -536,9 +686,23 @@
     {"id": "3SERIES_TP_SET_RR",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "max": 6.3,   "div": 1000, "nullmax": 6.3, "unit": "bars"       }, "name": "Rear right tire pressure, set point"},
     {"id": "3SERIES_TPMS_BAT_RR", "path": "Tires", "fmt": {"bix": 120, "len": 16, "max": 65535,                              "unit": "scalar"     }, "name": "Rear right tire sensor battery life, months"}
   ]},
+{ "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "dbg": true, "cmd": {"22": "DB57"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_B_MODE", "path": "Transmission", "fmt": {"bix": 32, "len": 1, "max": 1, "unit": "offon" }, "name": "B mode, strong regeneration", "description": "Byte 4 is FF in B and 00 otherwise. The ECU does not answer while DC charging. Layout and readings from the iX1."}
+  ]},
 { "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "cmd": {"22": "DB99"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2019, 2023, 2025], "from": 2027 },
   "signals": [
     {"id": "3SERIES_STEER_TQ", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "newtonMeters" }, "name": "Steering torque"}
+  ]},
+{ "hdr": "6F1", "rax": "63A", "eax": "3A", "fcm1": true, "dbg": true, "cmd": {"22": "E5B0"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_GEAR_SHIFT_3A", "path": "Transmission", "name": "Shift gear", "description": "Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1.", "fmt": {"len": 8, "map": {
+          "5": { "description": "Drive",   "value": "DRIVE" },
+          "6": { "description": "Neutral", "value": "NEUTRAL" },
+          "7": { "description": "Reverse", "value": "REVERSE" },
+          "8": { "description": "Park",    "value": "PARK" }
+        }}
+    }
   ]},
 { "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "1700"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2027 },
   "signals": [
@@ -547,6 +711,11 @@
 { "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "cmd": {"22": "D130"}, "freq": 5, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2019 },
   "signals": [
     {"id": "3SERIES_PARK_BRAKE", "path": "Control", "fmt": { "len": 8, "max": 1, "unit": "offon" }, "name": "Parking brake applied"}
+  ]},
+{ "hdr": "6F1", "rax": "640", "eax": "40", "fcm1": true, "dbg": true, "cmd": {"22": "D906"}, "freq": 1,
+  "signals": [
+    {"id": "3SERIES_AC_COMP_STAT", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "scalar"  }, "name": "Air conditioning compressor status"},
+    {"id": "3SERIES_AC_COMP_PWM",  "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 255, "unit": "percent" }, "name": "Air conditioning compressor PWM"}
   ]},
 { "hdr": "6F1", "rax": "656", "eax": "56", "fcm1": true, "cmd": {"22": "DCDD"}, "freq": 5, "filter": { "from": 2012 }, "dbgfilter": { "from": 2027 },
   "signals": [
@@ -608,6 +777,14 @@
 { "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "cmd": {"22": "D031"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2019 },
   "signals": [
     {"id": "3SERIES_GEAR_V2", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear"}
+  ]},
+{ "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D107"}, "freq": 0.25,
+  "signals": [
+    {"id": "3SERIES_VSS_63", "path": "Movement", "fmt": { "len": 16, "max": 255, "div": 10, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "description": "Speedometer vehicle speed Layout and readings from the iX1."}
+  ]},
+{ "hdr": "6F1", "rax": "663", "eax": "63", "fcm1": true, "dbg": true, "cmd": {"22": "D112"}, "freq": 5,
+  "signals": [
+    {"id": "3SERIES_AAT_63", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
 { "hdr": "6F1", "rax": "678", "eax": "78", "fcm1": true, "cmd": {"22": "D85C"}, "freq": 5, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2019 },
   "signals": [

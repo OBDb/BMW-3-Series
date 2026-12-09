@@ -7,6 +7,12 @@ test_cases:
     629F121000000000000
     629F12200000000FFFF
 - expected_values:
+    3SERIES_BRAKE_P: 51.4
+  response: |-
+    629F1100F62DBE50202
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
     3SERIES_BRAKE_P: -0.4
   response: |-
     629F1100F62DBE5FFFC

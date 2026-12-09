@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259D4|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 24.14062
+  response: 612F1056259D43186

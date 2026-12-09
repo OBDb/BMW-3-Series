@@ -4,6 +4,15 @@ test_cases:
     3SERIES_TURBINE_SPD: 1459
   response: 618F104610505B3
 - expected_values:
+    3SERIES_TURBINE_SPD: 4567
+  response: 618F104610511D7
+- expected_values:
+    3SERIES_TURBINE_SPD: 4653
+  response: 618F1046105122D
+- expected_values:
+    3SERIES_TURBINE_SPD: 7197
+  response: 618F10461051C1D
+- expected_values:
     3SERIES_TURBINE_SPD: 12119
   response: 618F10461052F57
 - expected_values:

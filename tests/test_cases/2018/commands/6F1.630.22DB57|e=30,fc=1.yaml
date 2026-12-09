@@ -29,7 +29,7 @@ test_cases:
     3SERIES_B_MODE: 0
   response: |-
     630F1100A62DB57FFFF
-    630F121FF03000003FF
+    630F121FD72000003FF
 - expected_values:
     3SERIES_B_MODE: 0
   response: |-

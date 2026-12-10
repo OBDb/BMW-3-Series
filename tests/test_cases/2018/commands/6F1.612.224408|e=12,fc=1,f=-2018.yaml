@@ -4,5 +4,8 @@ test_cases:
     3SERIES_EOT_DME: 93
   response: 612F10562440803A2
 - expected_values:
+    3SERIES_EOT_DME: 95.4
+  response: 612F10562440803BA
+- expected_values:
     3SERIES_EOT_DME: 96.3
   response: 612F10562440803C3

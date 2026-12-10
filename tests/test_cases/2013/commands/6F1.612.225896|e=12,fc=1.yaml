@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     3SERIES_EGT_BEHIND_CAT: 1200
   response: 612F1056258965DE8
+- expected_values:
+    3SERIES_EGT_BEHIND_CAT: -40
+  response: 612F1056258968BEC

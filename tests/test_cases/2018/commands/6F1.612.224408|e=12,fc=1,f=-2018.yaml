@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_EOT_DME: 93
   response: 612F10562440803A2
+- expected_values:
+    3SERIES_EOT_DME: 96.3
+  response: 612F10562440803C3

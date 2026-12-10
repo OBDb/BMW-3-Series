@@ -1,0 +1,11 @@
+command_id: 6F1.612.225816|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_LAMBDA_SETPOINT: 1
+  response: 612F1056258161000
+- expected_values:
+    3SERIES_LAMBDA_SETPOINT: 1.00073
+  response: 612F1056258161003
+- expected_values:
+    3SERIES_LAMBDA_SETPOINT: 1.00098
+  response: 612F1056258161004

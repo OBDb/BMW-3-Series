@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_PEDAL_POS: 0
   response: 612F10562480B0000
+- expected_values:
+    3SERIES_PEDAL_POS: 100
+  response: 612F10562480B45EF

@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_BATTERY_V: 0
   response: 612F10562586A82AC
+- expected_values:
+    3SERIES_BATTERY_V: 0
+  response: 612F10562586A8350
+- expected_values:
+    3SERIES_BATTERY_V: 0
+  response: 612F10562586A8488
+- expected_values:
+    3SERIES_BATTERY_V: 0
+  response: 612F10562586A84EC
+- expected_values:
+    3SERIES_BATTERY_V: 0
+  response: 612F10562586A8620
+- expected_values:
+    3SERIES_BATTERY_V: 0
+  response: 612F10562586A8854
+- expected_values:
+    3SERIES_BATTERY_V: 0
+  response: 612F10562586A8874

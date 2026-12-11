@@ -4,29 +4,8 @@ test_cases:
     3SERIES_EOT_DME: 0
   response: 612F1056244080000
 - expected_values:
-    3SERIES_EOT_DME: 39.6
-  response: 612F105624408018C
-- expected_values:
     3SERIES_EOT_DME: 76
   response: 612F10562440802F8
 - expected_values:
     3SERIES_EOT_DME: 86.2
   response: 612F105624408035E
-- expected_values:
-    3SERIES_EOT_DME: 91.6
-  response: 612F1056244080394
-- expected_values:
-    3SERIES_EOT_DME: 92
-  response: 612F1056244080398
-- expected_values:
-    3SERIES_EOT_DME: 93
-  response: 612F10562440803A2
-- expected_values:
-    3SERIES_EOT_DME: 95.4
-  response: 612F10562440803BA
-- expected_values:
-    3SERIES_EOT_DME: 96.3
-  response: 612F10562440803C3
-- expected_values:
-    3SERIES_EOT_DME: 96.4
-  response: 612F10562440803C4

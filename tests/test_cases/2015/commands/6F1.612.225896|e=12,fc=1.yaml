@@ -1,0 +1,5 @@
+command_id: 6F1.612.225896|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_EGT_BEHIND_CAT: 1200
+  response: 612F1056258966D1B00

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224506|e=12,fc=1,f=-2018
+test_cases:
+- expected_values:
+    3SERIES_OIL_TEMP_8: 4
+  response: 612F105624506047F
+- expected_values:
+    3SERIES_OIL_TEMP_8: 18
+  response: 612F105624506128F
+- expected_values:
+    3SERIES_OIL_TEMP_8: 25
+  response: 612F1056245061990

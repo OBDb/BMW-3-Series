@@ -1,0 +1,11 @@
+command_id: 6F1.612.224807|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_RPM: 0
+  response: 612F1056248070000
+- expected_values:
+    3SERIES_RPM: 1591
+  response: 612F1056248070C6E
+- expected_values:
+    3SERIES_RPM: 1597
+  response: 612F1056248070C7A

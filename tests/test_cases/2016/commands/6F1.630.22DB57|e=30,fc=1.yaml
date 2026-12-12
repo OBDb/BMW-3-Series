@@ -1,0 +1,17 @@
+command_id: 6F1.630.22DB57|e=30,fc=1
+test_cases:
+- expected_values:
+    3SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F121008E000103FF
+- expected_values:
+    3SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F12100E1000003FF
+- expected_values:
+    3SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FB65000003FF

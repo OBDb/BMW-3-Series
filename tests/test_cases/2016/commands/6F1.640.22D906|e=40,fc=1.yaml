@@ -1,0 +1,10 @@
+command_id: 6F1.640.22D906|e=40,fc=1
+test_cases:
+- expected_values:
+    3SERIES_AC_COMP_PWM: 32
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D906000120
+- expected_values:
+    3SERIES_AC_COMP_PWM: 34
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D906000122

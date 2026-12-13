@@ -1,0 +1,11 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_IBS_VOLTAGE: 11.861
+  response: 612F1056258532E55
+- expected_values:
+    3SERIES_IBS_VOLTAGE: 12.257
+  response: 612F1056258532FE1
+- expected_values:
+    3SERIES_IBS_VOLTAGE: 12.259
+  response: 612F1056258532FE3

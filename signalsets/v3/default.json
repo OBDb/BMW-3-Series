@@ -166,7 +166,7 @@
   "signals": [
     {"id": "3SERIES_LAMBDA", "path": "Engine", "fmt": {"bix": 40, "len": 8, "max": 2, "div": 100, "unit": "scalar" }, "name": "Lambda 1, excess air ratio"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4015"}, "freq": 1, "dbgfilter": { "to": 2007, "years": [2009, 2011, 2013, 2014, 2016, 2019, 2022, 2023], "from": 2026 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4015"}, "freq": 1, "dbgfilter": { "to": 2007, "years": [2009, 2011, 2013, 2014, 2019, 2022, 2023], "from": 2026 },
   "signals": [
     {"id": "3SERIES_IAT", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 150, "unit": "celsius" }, "name": "Intake air temperature"}
   ]},
@@ -240,11 +240,11 @@
   "signals": [
     {"id": "3SERIES_4650", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "nullmin": -47.25, "unit": "celsius" }, "name": "Transmission temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4807"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4807"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480B"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480B"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_PEDAL_POS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 8192, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
@@ -352,11 +352,11 @@
   "signals": [
     {"id": "3SERIES_LOAD", "path": "Engine", "fmt": { "len": 8, "max": 191.25, "mul": 0.75, "unit": "percent" }, "name": "Engine load"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5816"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5816"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_LAMBDA_SETPOINT", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 16, "div": 65536, "unit": "scalar" }, "name": "Lambda target"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5822"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5822"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_OIL_TEMP_V2", "path": "Engine", "fmt": { "len": 8, "max": 195, "min": -40, "add": -60, "unit": "celsius" }, "name": "Engine oil temperature, variant 2"}
   ]},
@@ -372,11 +372,11 @@
   "signals": [
     {"id": "3SERIES_FUEL_TANK2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fuel tank level #2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5853"}, "freq": 30, "dbgfilter": { "to": 2012, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5853"}, "freq": 30, "dbgfilter": { "to": 2012, "years": [2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_IBS_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "Battery voltage (battery sensor)"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "586A"}, "freq": 5, "dbgfilter": { "to": 2012, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "586A"}, "freq": 5, "dbgfilter": { "to": 2012, "years": [2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 30, "div": 50, "sign": true, "unit": "volts" }, "name": "Battery voltage"}
   ]},
@@ -388,11 +388,11 @@
   "signals": [
     {"id": "3SERIES_LAMBDA_6F1", "path": "Engine", "fmt": { "len": 16, "max": 16, "mul": 16, "div": 65535, "nullmax": 15.99, "unit": "scalar" }, "name": "Lambda"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5890"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2013, 2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5890"}, "freq": 1, "dbgfilter": { "to": 2009, "years": [2011, 2012, 2013, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_COOLANT_OUTLET", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -40, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine radiator outlet coolant temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5896"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5896"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_EGT_BEHIND_CAT", "path": "Engine", "fmt": { "len": 16, "max": 1200, "min": -40, "div": 10, "add": -273.15, "sign": true, "unit": "celsius" }, "name": "Exhaust gas temperature behind main catalyst"}
   ]},
@@ -408,7 +408,7 @@
   "signals": [
     {"id": "3SERIES_LOW_SIDE_FUEL_P", "path": "Fuel", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "bars" }, "name": "Low side fuel pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59D4"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59D4"}, "freq": 1, "dbgfilter": { "to": 2014, "years": [2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_IAT_PRE_THROTTLE", "path": "Engine", "fmt": { "len": 16, "max": 200, "min": -40, "mul": 3, "div": 128, "add": -273, "sign": true, "unit": "celsius" }, "name": "Intake air temperature before throttle valve"}
   ]},

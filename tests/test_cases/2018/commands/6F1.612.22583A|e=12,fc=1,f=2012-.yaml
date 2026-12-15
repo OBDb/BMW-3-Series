@@ -1,0 +1,5 @@
+command_id: 6F1.612.22583A|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_IAT_START: 17.25
+  response: 612F10462583A57

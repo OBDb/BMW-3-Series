@@ -1,0 +1,5 @@
+command_id: 6F1.612.224611|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    3SERIES_ELEC_FAN_DUTY: 0
+  response: 612F10462461100

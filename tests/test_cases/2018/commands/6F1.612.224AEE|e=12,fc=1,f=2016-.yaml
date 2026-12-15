@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AEE|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ENG_T_121_125: 0.00763
+  response: 612F105624AEE0005

@@ -1,6 +1,18 @@
 command_id: 6F1.660.22D10D|e=60,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_ODO: 228958
+    3SERIES_ODO_ALT: 228958
+  response: "22D10D2\n660 F1 10 0B 62 D1 0D 00 03 \n660 F1 21 7E 5E 00 03 7E 5E "
+- expected_values:
+    3SERIES_ODO: 228959
+    3SERIES_ODO_ALT: 228959
+  response: "22D10D2\n660 F1 10 0B 62 D1 0D 00 03 \n660 F1 21 7E 5F 00 03 7E 5F "
+- expected_values:
+    3SERIES_ODO: 228961
+    3SERIES_ODO_ALT: 228961
+  response: "22D10D2\n660 F1 10 0B 62 D1 0D 00 03 \n660 F1 21 7E 61 00 03 7E 61 "
+- expected_values:
     3SERIES_ODO: 60467
     3SERIES_ODO_ALT: 60467
   response: |-

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225845|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_PROBE_V_BEFORE_CAT: 1.4502
+  response: 612F1056258450129
+- expected_values:
+    3SERIES_PROBE_V_BEFORE_CAT: 1.45508
+  response: 612F105625845012A
+- expected_values:
+    3SERIES_PROBE_V_BEFORE_CAT: 1.46973
+  response: 612F105625845012D
+- expected_values:
+    3SERIES_PROBE_V_BEFORE_CAT: 1.47461
+  response: 612F105625845012E

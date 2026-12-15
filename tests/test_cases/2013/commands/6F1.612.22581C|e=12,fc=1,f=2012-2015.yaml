@@ -1,0 +1,17 @@
+command_id: 6F1.612.22581C|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_EXH_VLV_CLOSING_ANG: 0.41406
+  response: 612F10562581C0035
+- expected_values:
+    3SERIES_EXH_VLV_CLOSING_ANG: 0.57031
+  response: 612F10562581C0049
+- expected_values:
+    3SERIES_EXH_VLV_CLOSING_ANG: 3.55469
+  response: 612F10562581C01C7
+- expected_values:
+    3SERIES_EXH_VLV_CLOSING_ANG: 8.23438
+  response: 612F10562581C041E
+- expected_values:
+    3SERIES_EXH_VLV_CLOSING_ANG: 28.10156
+  response: 612F10562581C0E0D

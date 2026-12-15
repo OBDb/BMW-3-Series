@@ -1,0 +1,14 @@
+command_id: 6F1.612.225862|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_TGT_OIL_P: 328.1
+  response: 612F1056258620CD1
+- expected_values:
+    3SERIES_TGT_OIL_P: 400
+  response: 612F1056258620FA0
+- expected_values:
+    3SERIES_TGT_OIL_P: 404.8
+  response: 612F1056258620FD0
+- expected_values:
+    3SERIES_TGT_OIL_P: 410.4
+  response: 612F1056258621008

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225887|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 32.3
+  response: 612F105625887193C
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 35.53
+  response: 612F1056258871BC2
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 38.76
+  response: 612F1056258871E48
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 41.99
+  response: 612F10562588720CE

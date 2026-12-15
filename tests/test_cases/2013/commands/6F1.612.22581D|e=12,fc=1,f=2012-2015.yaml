@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581D|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_TGT_CAM_EXH_CLOSING: 0.60156
+  response: 612F10562581D004D
+- expected_values:
+    3SERIES_TGT_CAM_EXH_CLOSING: 6.20312
+  response: 612F10562581D031A
+- expected_values:
+    3SERIES_TGT_CAM_EXH_CLOSING: 33.40625
+  response: 612F10562581D10B4

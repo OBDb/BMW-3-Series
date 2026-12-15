@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TERMINAL_V_ELEC: 14
+  response: 612F1056258AC0578
+- expected_values:
+    3SERIES_TERMINAL_V_ELEC: 14.8
+  response: 612F1056258AC05C8
+- expected_values:
+    3SERIES_TERMINAL_V_ELEC: 14.9
+  response: 612F1056258AC05D2

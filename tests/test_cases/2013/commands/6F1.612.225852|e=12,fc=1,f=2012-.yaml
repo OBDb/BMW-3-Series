@@ -1,0 +1,5 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: 1110
+  response: 612F105625852FFFF

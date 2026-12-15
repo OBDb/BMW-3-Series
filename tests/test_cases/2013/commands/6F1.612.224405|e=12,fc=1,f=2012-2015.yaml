@@ -1,0 +1,17 @@
+command_id: 6F1.612.224405|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_SENS_RAW_OIL_LEVEL: 178
+  response: 612F10562440500B2
+- expected_values:
+    3SERIES_SENS_RAW_OIL_LEVEL: 186
+  response: 612F10562440500BA
+- expected_values:
+    3SERIES_SENS_RAW_OIL_LEVEL: 188
+  response: 612F10562440500BC
+- expected_values:
+    3SERIES_SENS_RAW_OIL_LEVEL: 199
+  response: 612F10562440500C7
+- expected_values:
+    3SERIES_SENS_RAW_OIL_LEVEL: 242
+  response: 612F10562440500F2

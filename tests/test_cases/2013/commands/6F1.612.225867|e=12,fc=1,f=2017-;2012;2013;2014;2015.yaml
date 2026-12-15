@@ -1,0 +1,5 @@
+command_id: 6F1.612.225867|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_VEH_DIST_VIA_CAN: 212370
+  response: 612F10562586752F5

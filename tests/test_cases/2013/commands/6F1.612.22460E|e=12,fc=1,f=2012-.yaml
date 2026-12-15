@@ -1,0 +1,17 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_DIST_STARTING: 43.408
+  response: 612F10562460E8C0C
+- expected_values:
+    3SERIES_DIST_STARTING: 43.544
+  response: 612F10562460E8C2E
+- expected_values:
+    3SERIES_DIST_STARTING: 43.588
+  response: 612F10562460E8C39
+- expected_values:
+    3SERIES_DIST_STARTING: 43.656
+  response: 612F10562460E8C4A
+- expected_values:
+    3SERIES_DIST_STARTING: 43.76
+  response: 612F10562460E8C64

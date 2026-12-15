@@ -1,0 +1,17 @@
+command_id: 6F1.612.22587B|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 3.05786
+  response: 612F10562587B01F5
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 4.21753
+  response: 612F10562587B02B3
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 6.43921
+  response: 612F10562587B041F
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 7.8064
+  response: 612F10562587B04FF
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 10.02808
+  response: 612F10562587B066B

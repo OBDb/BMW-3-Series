@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TGT_V_VVT_POS: 0.65078
+  response: 612F1056258F60341
+- expected_values:
+    3SERIES_TGT_V_VVT_POS: 0.70312
+  response: 612F1056258F60384
+- expected_values:
+    3SERIES_TGT_V_VVT_POS: 0.71406
+  response: 612F1056258F60392
+- expected_values:
+    3SERIES_TGT_V_VVT_POS: 0.71953
+  response: 612F1056258F60399
+- expected_values:
+    3SERIES_TGT_V_VVT_POS: 0.73438
+  response: 612F1056258F603AC

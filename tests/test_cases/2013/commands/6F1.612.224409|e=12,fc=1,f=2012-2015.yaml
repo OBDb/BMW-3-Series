@@ -1,0 +1,17 @@
+command_id: 6F1.612.224409|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_UNFILTERED_OIL_LEVEL: 53.32031
+  response: 612F104624409B6
+- expected_values:
+    3SERIES_UNFILTERED_OIL_LEVEL: 53.90625
+  response: 612F104624409B8
+- expected_values:
+    3SERIES_UNFILTERED_OIL_LEVEL: 56.54297
+  response: 612F104624409C1
+- expected_values:
+    3SERIES_UNFILTERED_OIL_LEVEL: 61.81641
+  response: 612F104624409D3
+- expected_values:
+    3SERIES_UNFILTERED_OIL_LEVEL: 74.7
+  response: 612F104624409FF

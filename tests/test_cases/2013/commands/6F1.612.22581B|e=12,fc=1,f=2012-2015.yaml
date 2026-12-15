@@ -1,0 +1,8 @@
+command_id: 6F1.612.22581B|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_TGT_CAM_INLET: -19.20312
+  response: 612F10562581BF666
+- expected_values:
+    3SERIES_TGT_CAM_INLET: -13.60156
+  response: 612F10562581BF933

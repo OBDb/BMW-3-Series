@@ -1,0 +1,11 @@
+command_id: 6F1.612.22460C|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_BAT_V_RECORDED: 14.53637
+  response: 612F10562460C026B
+- expected_values:
+    3SERIES_BAT_V_RECORDED: 14.72424
+  response: 612F10562460C0273
+- expected_values:
+    3SERIES_BAT_V_RECORDED: 14.79469
+  response: 612F10562460C0276

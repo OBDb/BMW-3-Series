@@ -1,0 +1,11 @@
+command_id: 6F1.612.225838|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_REL_TQ_MIS_DETECTION: 5.85938
+  response: 612F1046258380F
+- expected_values:
+    3SERIES_REL_TQ_MIS_DETECTION: 6.25
+  response: 612F10462583810
+- expected_values:
+    3SERIES_REL_TQ_MIS_DETECTION: 8.20312
+  response: 612F10462583815

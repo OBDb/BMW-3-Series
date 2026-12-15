@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258D1|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_ENG_T_SWITCHED_OFF: 78
+  response: 612F1046258D1A8

@@ -1,0 +1,17 @@
+command_id: 6F1.612.225895|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_V_KNOCK_CYL_5: 0.11101
+  response: 612F10562589505AF
+- expected_values:
+    3SERIES_V_KNOCK_CYL_5: 0.12238
+  response: 612F1056258950644
+- expected_values:
+    3SERIES_V_KNOCK_CYL_5: 0.12558
+  response: 612F105625895066E
+- expected_values:
+    3SERIES_V_KNOCK_CYL_5: 0.14191
+  response: 612F1056258950744
+- expected_values:
+    3SERIES_V_KNOCK_CYL_5: 0.33303
+  response: 612F105625895110D

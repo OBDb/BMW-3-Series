@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258E9|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_SUP_V_ELEC_WATER_PMP: 13.9
+  response: 612F1046258E98B
+- expected_values:
+    3SERIES_SUP_V_ELEC_WATER_PMP: 14.6
+  response: 612F1046258E992
+- expected_values:
+    3SERIES_SUP_V_ELEC_WATER_PMP: 14.7
+  response: 612F1046258E993

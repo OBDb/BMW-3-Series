@@ -1,0 +1,17 @@
+command_id: 6F1.612.225902|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_FILTERED_SPARK_5: 1.224
+  response: 612F10562590204C8
+- expected_values:
+    3SERIES_FILTERED_SPARK_5: 2.064
+  response: 612F1056259020810
+- expected_values:
+    3SERIES_FILTERED_SPARK_5: 2.097
+  response: 612F1056259020831
+- expected_values:
+    3SERIES_FILTERED_SPARK_5: 2.162
+  response: 612F1056259020872
+- expected_values:
+    3SERIES_FILTERED_SPARK_5: 2.238
+  response: 612F10562590208BE

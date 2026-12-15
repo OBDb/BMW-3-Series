@@ -1,0 +1,5 @@
+command_id: 6F1.612.22586E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TIME_QUIESCENT_1: 0
+  response: 612F10462586E00

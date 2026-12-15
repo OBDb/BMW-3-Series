@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258A6|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -156.7
+  response: 612F1056258A6F9E1
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -156.1
+  response: 612F1056258A6F9E7
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -154.4
+  response: 612F1056258A6F9F8
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -151.8
+  response: 612F1056258A6FA12
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -131.1
+  response: 612F1056258A6FAE1

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22461A|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_NOMINAL_V_REGULATOR_1: 10.6
+  response: 612F10462461A00

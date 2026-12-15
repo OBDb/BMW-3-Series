@@ -1,0 +1,8 @@
+command_id: 6F1.612.224306|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_CONFIRMED_TGT_SPD: 41
+  response: 612F10462430629
+- expected_values:
+    3SERIES_CONFIRMED_TGT_SPD: 155
+  response: 612F1046243069B

@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258AE|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_PERIOD_DUR_AIR_MASS: 0.195
+  response: 612F1056258AE079E
+- expected_values:
+    3SERIES_PERIOD_DUR_AIR_MASS: 0.1979
+  response: 612F1056258AE07BB
+- expected_values:
+    3SERIES_PERIOD_DUR_AIR_MASS: 0.2004
+  response: 612F1056258AE07D4
+- expected_values:
+    3SERIES_PERIOD_DUR_AIR_MASS: 0.2037
+  response: 612F1056258AE07F5
+- expected_values:
+    3SERIES_PERIOD_DUR_AIR_MASS: 0.277
+  response: 612F1056258AE0AD2

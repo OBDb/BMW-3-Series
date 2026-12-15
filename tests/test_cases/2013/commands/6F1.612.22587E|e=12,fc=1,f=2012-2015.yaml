@@ -1,0 +1,17 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_ENG_T_REFERENCE: 18
+  response: 612F10462587E58
+- expected_values:
+    3SERIES_ENG_T_REFERENCE: 21.75
+  response: 612F10462587E5D
+- expected_values:
+    3SERIES_ENG_T_REFERENCE: 24.75
+  response: 612F10462587E61
+- expected_values:
+    3SERIES_ENG_T_REFERENCE: 27
+  response: 612F10462587E64
+- expected_values:
+    3SERIES_ENG_T_REFERENCE: 39.75
+  response: 612F10462587E75

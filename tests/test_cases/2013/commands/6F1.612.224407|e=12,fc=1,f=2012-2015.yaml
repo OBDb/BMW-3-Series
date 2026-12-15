@@ -1,0 +1,8 @@
+command_id: 6F1.612.224407|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_SENS_RAW_OIL_T: 77
+  response: 612F105624407004D
+- expected_values:
+    3SERIES_SENS_RAW_OIL_T: 78
+  response: 612F105624407004E

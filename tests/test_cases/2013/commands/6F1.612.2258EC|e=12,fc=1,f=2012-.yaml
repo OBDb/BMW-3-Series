@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258EC|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_ELECTRONICS_T_ELEC: 18
+  response: 612F1046258EC44
+- expected_values:
+    3SERIES_ELECTRONICS_T_ELEC: 24
+  response: 612F1046258EC4A
+- expected_values:
+    3SERIES_ELECTRONICS_T_ELEC: 27
+  response: 612F1046258EC4D
+- expected_values:
+    3SERIES_ELECTRONICS_T_ELEC: 32
+  response: 612F1046258EC52
+- expected_values:
+    3SERIES_ELECTRONICS_T_ELEC: 43
+  response: 612F1046258EC5D

@@ -1,0 +1,14 @@
+command_id: 6F1.612.22580B|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_INT_MAP: 93.1875
+  response: 612F10562580B5D30
+- expected_values:
+    3SERIES_INT_MAP: 93.25
+  response: 612F10562580B5D40
+- expected_values:
+    3SERIES_INT_MAP: 93.32422
+  response: 612F10562580B5D53
+- expected_values:
+    3SERIES_INT_MAP: 93.33594
+  response: 612F10562580B5D56

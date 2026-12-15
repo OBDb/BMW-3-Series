@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258CD|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_V_BEHIND_VVT_MOTOR: 14.3
+  response: 612F1046258CD8F
+- expected_values:
+    3SERIES_V_BEHIND_VVT_MOTOR: 14.4
+  response: 612F1046258CD90
+- expected_values:
+    3SERIES_V_BEHIND_VVT_MOTOR: 14.6
+  response: 612F1046258CD92
+- expected_values:
+    3SERIES_V_BEHIND_VVT_MOTOR: 14.7
+  response: 612F1046258CD93

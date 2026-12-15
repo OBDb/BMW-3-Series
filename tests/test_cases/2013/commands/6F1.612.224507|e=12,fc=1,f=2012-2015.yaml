@@ -1,0 +1,17 @@
+command_id: 6F1.612.224507|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_EXH_CAM_POS: 88.1
+  response: 612F1056245070371
+- expected_values:
+    3SERIES_EXH_CAM_POS: 113.1
+  response: 612F105624507046B
+- expected_values:
+    3SERIES_EXH_CAM_POS: 445.3
+  response: 612F1056245071165
+- expected_values:
+    3SERIES_EXH_CAM_POS: 449
+  response: 612F105624507118A
+- expected_values:
+    3SERIES_EXH_CAM_POS: 625.5
+  response: 612F105624507186F

@@ -1,0 +1,5 @@
+command_id: 6F1.612.225800|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_TIME_CNT_END_START: 31.5
+  response: 612F105625800013B

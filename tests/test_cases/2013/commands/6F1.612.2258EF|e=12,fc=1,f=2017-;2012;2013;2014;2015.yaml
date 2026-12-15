@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258EF|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT: 69.67
+  response: 612F1056258EF366E
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT: 69.915
+  response: 612F1056258EF369F
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT: 70.085
+  response: 612F1056258EF36C1
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT: 73.595
+  response: 612F1056258EF397F
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT: 86.175
+  response: 612F1056258EF4353

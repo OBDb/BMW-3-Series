@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259F5|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_TGT_EXH_SPREAD_VARIABLE: 115
+  response: 612F1056259F5047E

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_ENG_T_REFERENCE: 62.25
+  response: 612F10462587E93

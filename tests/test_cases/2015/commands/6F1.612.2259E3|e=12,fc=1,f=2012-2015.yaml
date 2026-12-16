@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259E3|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_THROTTLE_AIR_MASS_TGT: 4.71875
+  response: 612F1056259E30097

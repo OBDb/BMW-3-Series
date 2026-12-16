@@ -1,0 +1,5 @@
+command_id: 6F1.612.22593A|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_TOT_MASS_GASOLINE: 0
+  response: 612F10562593A0000

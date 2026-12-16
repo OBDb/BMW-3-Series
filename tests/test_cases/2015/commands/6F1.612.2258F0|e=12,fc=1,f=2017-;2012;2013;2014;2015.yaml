@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258F0|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_UNFILTERED_RAIL_P_ACT: 109.525
+  response: 612F1056258F05591

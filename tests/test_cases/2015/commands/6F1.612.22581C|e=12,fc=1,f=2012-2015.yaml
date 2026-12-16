@@ -1,0 +1,5 @@
+command_id: 6F1.612.22581C|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_EXH_VLV_CLOSING_ANG: 0
+  response: 612F10562581C0000

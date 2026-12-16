@@ -1,0 +1,5 @@
+command_id: 6F1.612.224ABF|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_CONS_WITHOUT: 0
+  response: 612F105624ABF0000

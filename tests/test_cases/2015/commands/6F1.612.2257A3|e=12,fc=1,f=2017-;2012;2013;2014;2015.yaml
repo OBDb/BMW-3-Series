@@ -1,0 +1,7 @@
+command_id: 6F1.612.2257A3|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_TOT_REFLEX_STARTS: 3435
+  response: |-
+    612F110076257A30000
+    612F1210D6BFFFFFFFF

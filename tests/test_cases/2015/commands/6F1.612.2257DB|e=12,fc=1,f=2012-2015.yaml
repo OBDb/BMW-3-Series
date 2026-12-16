@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257DB|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_TGT_INT_MANIFOLD_P: 89.6
+  response: 612F1056257DB1C00

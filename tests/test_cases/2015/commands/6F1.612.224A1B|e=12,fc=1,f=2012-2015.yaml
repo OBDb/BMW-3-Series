@@ -1,0 +1,5 @@
+command_id: 6F1.612.224A1B|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_ELEC_FUEL_PMP: 0
+  response: 612F104624A1B00

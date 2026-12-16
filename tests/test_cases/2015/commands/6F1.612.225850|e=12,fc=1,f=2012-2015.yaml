@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_SIG_V_ECT_SENS: 0.56641
   response: 612F1056258500074
+- expected_values:
+    3SERIES_SIG_V_ECT_SENS: 0.77637
+  response: 612F105625850009F

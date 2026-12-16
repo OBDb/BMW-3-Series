@@ -1,0 +1,5 @@
+command_id: 6F1.612.22583E|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_THROTTLE_VLV_ANG_TGT_REL: 5.6015
+  response: 612F10562583E0E57

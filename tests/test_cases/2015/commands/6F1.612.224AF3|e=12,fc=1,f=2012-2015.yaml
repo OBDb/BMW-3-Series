@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AF3|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_EOT_135_DEGREES_150: 0
+  response: 612F105624AF30000

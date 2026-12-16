@@ -1,0 +1,5 @@
+command_id: 6F1.612.225781|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_V_REAR_CAT_SENS: 0
+  response: 612F1056257810000

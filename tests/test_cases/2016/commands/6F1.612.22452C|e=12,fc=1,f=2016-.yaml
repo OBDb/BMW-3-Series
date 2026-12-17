@@ -1,0 +1,5 @@
+command_id: 6F1.612.22452C|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ACT_EXH_SPREAD: 115
+  response: 612F10562452C047E

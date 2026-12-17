@@ -1,0 +1,8 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2016
+test_cases:
+- expected_values:
+    3SERIES_ECT_SENS_SIG_V: 49.4
+  response: 612F10562585000F7
+- expected_values:
+    3SERIES_ECT_SENS_SIG_V: 49.6
+  response: 612F10562585000F8

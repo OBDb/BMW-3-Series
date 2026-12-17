@@ -1,0 +1,5 @@
+command_id: 6F1.612.224507|e=12,fc=1,f=2016
+test_cases:
+- expected_values:
+    3SERIES_EXH_CAM_FLANK_ANG: 100.32715
+  response: 612F10562450711D6

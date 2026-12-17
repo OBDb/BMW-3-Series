@@ -1,0 +1,5 @@
+command_id: 6F1.612.225734|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_STAT_TRANS: 0
+  response: 612F10462573400

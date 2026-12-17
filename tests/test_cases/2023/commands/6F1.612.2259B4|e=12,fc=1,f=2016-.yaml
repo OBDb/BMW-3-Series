@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259B4|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_SYSTEM_DEEP_DCHG: 0
+  response: 612F1046259B400

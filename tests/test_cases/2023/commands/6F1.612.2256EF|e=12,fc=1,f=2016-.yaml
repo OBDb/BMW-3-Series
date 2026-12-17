@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256EF|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ENERGY_STORAGE_T: 14
+  response: 612F1046256EF0E
+- expected_values:
+    3SERIES_ENERGY_STORAGE_T: 15
+  response: 612F1046256EF0F

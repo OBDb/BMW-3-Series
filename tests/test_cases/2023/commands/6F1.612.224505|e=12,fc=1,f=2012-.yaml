@@ -1,0 +1,11 @@
+command_id: 6F1.612.224505|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -14.5
+  response: 612F105624505F8C0
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -12.90625
+  response: 612F105624505F98C
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -12.10156
+  response: 612F105624505F9F3

@@ -1,0 +1,7 @@
+command_id: 6F1.612.2259BE|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_EXH_CAM_ANGULAR: 0
+  response: |-
+    612F110076259BE0000
+    612F1210000FFFFFFFF

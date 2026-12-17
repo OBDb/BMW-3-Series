@@ -1,0 +1,8 @@
+command_id: 6F1.612.225634|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13160
+  response: 612F1056256340292
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13220
+  response: 612F1056256340295

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22594F|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    3SERIES_ACT_SPD_12: 600
+  response: 612F10462594F1E

@@ -1,0 +1,14 @@
+command_id: 6F1.612.224654|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 1.4873
+  response: 612F10562465405F3
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 1.60547
+  response: 612F105624654066C
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 1.62012
+  response: 612F105624654067B
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 1.65625
+  response: 612F10562465406A0

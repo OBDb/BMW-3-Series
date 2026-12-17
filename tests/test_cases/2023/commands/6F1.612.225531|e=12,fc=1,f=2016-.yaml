@@ -1,0 +1,11 @@
+command_id: 6F1.612.225531|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 25
+  response: 612F1056255310019
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 27
+  response: 612F105625531001B
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 50
+  response: 612F1056255310032

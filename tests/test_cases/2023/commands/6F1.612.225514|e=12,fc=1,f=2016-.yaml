@@ -1,0 +1,5 @@
+command_id: 6F1.612.225514|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 18.96
+  response: 612F1056255140B69

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_T_CTRL_UNIT_V: 0
+  response: 612F10562584100FF
+- expected_values:
+    3SERIES_T_CTRL_UNIT_V: 0.01953
+  response: 612F105625841010E
+- expected_values:
+    3SERIES_T_CTRL_UNIT_V: 0.01953
+  response: 612F105625841011F
+- expected_values:
+    3SERIES_T_CTRL_UNIT_V: 0.01953
+  response: 612F105625841012F

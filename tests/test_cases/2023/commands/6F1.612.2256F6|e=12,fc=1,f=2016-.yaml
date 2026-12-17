@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256F6|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CELL_V_CELL_5: 2.186
+  response: 612F1056256F6088A
+- expected_values:
+    3SERIES_CELL_V_CELL_5: 2.188
+  response: 612F1056256F6088C
+- expected_values:
+    3SERIES_CELL_V_CELL_5: 2.191
+  response: 612F1056256F6088F

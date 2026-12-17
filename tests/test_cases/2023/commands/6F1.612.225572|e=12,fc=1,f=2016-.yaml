@@ -1,0 +1,11 @@
+command_id: 6F1.612.225572|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: -3.75
+  response: 612F1056255727FB4
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: 0.3
+  response: 612F1056255728005
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: 8.3
+  response: 612F10562557280A5

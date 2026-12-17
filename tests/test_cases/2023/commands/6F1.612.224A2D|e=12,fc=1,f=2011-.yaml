@@ -1,0 +1,14 @@
+command_id: 6F1.612.224A2D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_MAP: 35.95312
+  response: 612F105624A2D11FA
+- expected_values:
+    3SERIES_MAP: 37.24219
+  response: 612F105624A2D129F
+- expected_values:
+    3SERIES_MAP: 38.07812
+  response: 612F105624A2D130A
+- expected_values:
+    3SERIES_MAP: 39.55469
+  response: 612F105624A2D13C7

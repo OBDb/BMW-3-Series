@@ -1,0 +1,8 @@
+command_id: 6F1.612.22592E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_ENG_STOP_POS: 457.49268
+  response: 612F10562592E5155
+- expected_values:
+    3SERIES_ENG_STOP_POS: 715.49561
+  response: 612F10562592E7F33

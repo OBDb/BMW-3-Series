@@ -1,0 +1,5 @@
+command_id: 6F1.612.225447|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ADAPTED_ASH_MASS_GPF_2: 0
+  response: 612F1056254470000

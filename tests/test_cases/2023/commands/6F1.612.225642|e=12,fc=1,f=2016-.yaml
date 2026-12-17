@@ -1,0 +1,8 @@
+command_id: 6F1.612.225642|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TQ_RESERVE: 2.5
+  response: 612F1056256420803
+- expected_values:
+    3SERIES_TQ_RESERVE: 6
+  response: 612F105625642080A

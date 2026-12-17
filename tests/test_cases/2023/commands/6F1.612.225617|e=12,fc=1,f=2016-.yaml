@@ -1,0 +1,8 @@
+command_id: 6F1.612.225617|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE_OFF: -48.24
+  response: 612F105625617ED28
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE_OFF: -3.24
+  response: 612F105625617FEBC

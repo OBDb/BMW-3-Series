@@ -1,0 +1,14 @@
+command_id: 6F1.612.22452B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TGT_INT_SPREAD: 107.1
+  response: 612F10562452B042F
+- expected_values:
+    3SERIES_TGT_INT_SPREAD: 109.1
+  response: 612F10562452B0443
+- expected_values:
+    3SERIES_TGT_INT_SPREAD: 109.5
+  response: 612F10562452B0447
+- expected_values:
+    3SERIES_TGT_INT_SPREAD: 110.3
+  response: 612F10562452B044F

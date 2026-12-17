@@ -1,0 +1,8 @@
+command_id: 6F1.612.225658|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT_P: 134.54
+  response: 612F1056256581A47
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT_P: 135.56
+  response: 612F1056256581A7A

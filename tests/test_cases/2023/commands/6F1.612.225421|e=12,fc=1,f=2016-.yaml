@@ -1,0 +1,14 @@
+command_id: 6F1.612.225421|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_V_REQUIREMENT_12V: 13.238
+  response: 612F10562542133B6
+- expected_values:
+    3SERIES_V_REQUIREMENT_12V: 13.239
+  response: 612F10562542133B7
+- expected_values:
+    3SERIES_V_REQUIREMENT_12V: 13.247
+  response: 612F10562542133BF
+- expected_values:
+    3SERIES_V_REQUIREMENT_12V: 13.248
+  response: 612F10562542133C0

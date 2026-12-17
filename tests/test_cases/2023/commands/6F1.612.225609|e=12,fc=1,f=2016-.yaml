@@ -1,0 +1,5 @@
+command_id: 6F1.612.225609|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_POWER_CONS: 51
+  response: 612F104625609FF

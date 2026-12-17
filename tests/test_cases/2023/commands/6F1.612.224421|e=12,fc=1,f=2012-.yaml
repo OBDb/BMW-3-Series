@@ -1,0 +1,14 @@
+command_id: 6F1.612.224421|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_P: 0.00012
+  response: 612F1056244210004
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_P: 0.0004
+  response: 612F105624421000D
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_P: -0.0015
+  response: 612F105624421FFCF
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_P: -0.00082
+  response: 612F105624421FFE5

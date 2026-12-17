@@ -1,5 +1,8 @@
 command_id: 6F1.612.225844|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_GEN_1_CHIP_T: 62
+  response: 612F105625844026C
+- expected_values:
     3SERIES_GEN_1_CHIP_T: 74
   response: 612F10562584402E4

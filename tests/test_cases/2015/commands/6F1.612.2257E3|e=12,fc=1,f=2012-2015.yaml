@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_TIME_SINCE_LAST: 2518
   response: 612F1056257E309D6
+- expected_values:
+    3SERIES_TIME_SINCE_LAST: 2893
+  response: 612F1056257E30B4D

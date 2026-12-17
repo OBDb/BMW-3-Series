@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258D2|e=12,fc=1,f=2012-2015
 test_cases:
 - expected_values:
+    3SERIES_AIR_DAMPER_TGT_POS_DEGREES_12: 0
+  response: 612F1046258D200
+- expected_values:
     3SERIES_AIR_DAMPER_TGT_POS_DEGREES_12: 5.01961
   response: 612F1046258D20A

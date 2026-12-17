@@ -1,5 +1,11 @@
 command_id: 6F1.612.224AF5|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_TRANS_OIL_T_LESS_80: 0
+  response: 612F105624AF50000
+- expected_values:
     3SERIES_TRANS_OIL_T_LESS_80: 74.27979
   response: 612F105624AF5BE28
+- expected_values:
+    3SERIES_TRANS_OIL_T_LESS_80: 74.3103
+  response: 612F105624AF5BE3C

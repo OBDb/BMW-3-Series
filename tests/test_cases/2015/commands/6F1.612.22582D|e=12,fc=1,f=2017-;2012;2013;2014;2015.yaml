@@ -1,0 +1,5 @@
+command_id: 6F1.612.22582D|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_CORR_WIDE_RANGE_V: 0.00098
+  response: 612F10562582D0002

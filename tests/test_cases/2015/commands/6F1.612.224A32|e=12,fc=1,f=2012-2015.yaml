@@ -1,0 +1,5 @@
+command_id: 6F1.612.224A32|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_UNEVEN_RUNNING_CYL_3: 0
+  response: 612F105624A320000

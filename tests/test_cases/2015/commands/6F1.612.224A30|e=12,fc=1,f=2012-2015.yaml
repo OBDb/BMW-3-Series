@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_UNEVEN_RUNNING_CYL_1: 5.93811
   response: 612F105624A3003AC
+- expected_values:
+    3SERIES_UNEVEN_RUNNING_CYL_1: -3.8345
+  response: 612F105624A30FDA1

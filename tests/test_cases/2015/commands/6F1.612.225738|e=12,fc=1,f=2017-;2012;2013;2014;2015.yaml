@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_LOW_PASS_FILTERED_P: 0
   response: 612F1056257380000
+- expected_values:
+    3SERIES_LOW_PASS_FILTERED_P: 0.83594
+  response: 612F10562573800D6

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_BAT_V_RECORDED: 12.61071
   response: 612F10562460C0219
+- expected_values:
+    3SERIES_BAT_V_RECORDED: 12.79858
+  response: 612F10562460C0221

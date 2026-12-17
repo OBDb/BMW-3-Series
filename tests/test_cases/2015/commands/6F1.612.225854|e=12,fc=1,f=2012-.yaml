@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_BAT_T_BATSENS: 7.5
   response: 612F1046258544A
+- expected_values:
+    3SERIES_BAT_T_BATSENS: 13.5
+  response: 612F10462585452

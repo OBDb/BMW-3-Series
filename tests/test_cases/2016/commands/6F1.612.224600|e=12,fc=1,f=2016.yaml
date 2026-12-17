@@ -1,0 +1,5 @@
+command_id: 6F1.612.224600|e=12,fc=1,f=2016
+test_cases:
+- expected_values:
+    3SERIES_THROTTLE_VLV_ANG_REL: 1.79688
+  response: 612F10562460000E6

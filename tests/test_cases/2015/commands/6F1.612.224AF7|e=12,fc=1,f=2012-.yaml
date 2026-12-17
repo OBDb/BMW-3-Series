@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AF7|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TRANS_OIL_T_110_124: 0.00153
+  response: 612F105624AF70001

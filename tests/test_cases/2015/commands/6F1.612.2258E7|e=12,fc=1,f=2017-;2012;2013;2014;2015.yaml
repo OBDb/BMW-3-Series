@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258E7|e=12,fc=1,f=2017-;2012;2013;2014;2015
 test_cases:
 - expected_values:
+    3SERIES_FILTERED_SPARK_3: 0
+  response: 612F1056258E70000
+- expected_values:
     3SERIES_FILTERED_SPARK_3: 1.769
   response: 612F1056258E706E9

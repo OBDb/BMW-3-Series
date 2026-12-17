@@ -1,0 +1,5 @@
+command_id: 6F1.612.224680|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_IDLE_SPD_LEARNED: 0
+  response: 612F10462468000

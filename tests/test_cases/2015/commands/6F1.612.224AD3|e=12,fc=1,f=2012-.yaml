@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AD3|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_AIR_FLAP_LO_AIR_FLAP: 0
+  response: 612F104624AD300

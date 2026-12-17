@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257E3|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_TIME_SINCE_LAST: 2518
+  response: 612F1056257E309D6

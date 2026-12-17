@@ -1,5 +1,8 @@
 command_id: 6F1.612.224310|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_TGT_ECT: 105
+  response: 612F1056243102904
+- expected_values:
     3SERIES_TGT_ECT: 106
   response: 612F1056243102968

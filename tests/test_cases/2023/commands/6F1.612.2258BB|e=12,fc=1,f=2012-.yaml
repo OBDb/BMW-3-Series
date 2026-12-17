@@ -1,5 +1,11 @@
 command_id: 6F1.612.2258BB|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.11597
+  response: 612F1056258BB0013
+- expected_values:
     3SERIES_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.36011
   response: 612F1056258BB003B
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_MOTOR_CURRENT: 5.76782
+  response: 612F1056258BB03B1

@@ -5,3 +5,13 @@ test_cases:
   response: |-
     612F110076259BD0000
     612F1210000FFFFFFFF
+- expected_values:
+    3SERIES_AVG_CAM_ROT_ANG: -0.85693
+  response: |-
+    612F110076259BDFFFF
+    612F121FFD9FFFFFFFF
+- expected_values:
+    3SERIES_AVG_CAM_ROT_ANG: -0.83496
+  response: |-
+    612F110076259BDFFFF
+    612F121FFDAFFFFFFFF

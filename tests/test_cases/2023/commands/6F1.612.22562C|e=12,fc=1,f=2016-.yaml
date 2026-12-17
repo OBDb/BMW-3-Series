@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     3SERIES_BASIC_ELECTRICAL_V: 13.2
   response: 612F10562562C3390
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_V: 13.3
+  response: 612F10562562C33F4
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_V: 13.4
+  response: 612F10562562C3458
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_V: 13.5
+  response: 612F10562562C34BC
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_V: 14.1
+  response: 612F10562562C3714
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_V: 15
+  response: 612F10562562C3A98

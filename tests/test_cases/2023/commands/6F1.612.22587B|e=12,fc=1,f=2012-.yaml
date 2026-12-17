@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     3SERIES_VARIABLE_VLV_TIM_TGT: 0.30518
   response: 612F10562587B0032
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 1.22681
+  response: 612F10562587B00C9
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: 3.22876
+  response: 612F10562587B0211
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: -47.99805
+  response: 612F10562587BE148
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: -2.92358
+  response: 612F10562587BFE21
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_TGT: -0.46387
+  response: 612F10562587BFFB4

@@ -12,3 +12,18 @@ test_cases:
 - expected_values:
     3SERIES_FUEL_T: 35.25
   response: 612F104624AD56F
+- expected_values:
+    3SERIES_FUEL_T: 55.5
+  response: 612F104624AD58A
+- expected_values:
+    3SERIES_FUEL_T: 62.25
+  response: 612F104624AD593
+- expected_values:
+    3SERIES_FUEL_T: 68.25
+  response: 612F104624AD59B
+- expected_values:
+    3SERIES_FUEL_T: 69.75
+  response: 612F104624AD59D
+- expected_values:
+    3SERIES_FUEL_T: 70.5
+  response: 612F104624AD59E

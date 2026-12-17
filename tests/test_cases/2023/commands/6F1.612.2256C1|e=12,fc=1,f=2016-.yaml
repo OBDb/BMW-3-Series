@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     3SERIES_TGT_RAIL_P_CTRL_56C1: 135.06
   response: 612F1056256C11A61
+- expected_values:
+    3SERIES_TGT_RAIL_P_CTRL_56C1: 349.94
+  response: 612F1056256C14459
+- expected_values:
+    3SERIES_TGT_RAIL_P_CTRL_56C1: 350
+  response: 612F1056256C1445C

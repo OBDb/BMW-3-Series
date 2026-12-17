@@ -1,8 +1,14 @@
 command_id: 6F1.612.224A4C|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    3SERIES_IGN_TIMING_3: 0
+  response: 612F105624A4C0000
+- expected_values:
     3SERIES_IGN_TIMING_3: 0.4
   response: 612F105624A4C0004
+- expected_values:
+    3SERIES_IGN_TIMING_3: 1.2
+  response: 612F105624A4C000C
 - expected_values:
     3SERIES_IGN_TIMING_3: 1.6
   response: 612F105624A4C0010
@@ -12,3 +18,15 @@ test_cases:
 - expected_values:
     3SERIES_IGN_TIMING_3: 4
   response: 612F105624A4C0028
+- expected_values:
+    3SERIES_IGN_TIMING_3: 8.2
+  response: 612F105624A4C0052
+- expected_values:
+    3SERIES_IGN_TIMING_3: 23.5
+  response: 612F105624A4C00EB
+- expected_values:
+    3SERIES_IGN_TIMING_3: 36
+  response: 612F105624A4C0168
+- expected_values:
+    3SERIES_IGN_TIMING_3: -6.5
+  response: 612F105624A4CFFBF

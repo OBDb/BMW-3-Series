@@ -1,6 +1,15 @@
 command_id: 6F1.612.22562D|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_BASIC_ELECTRICAL: 0
+  response: 612F10562562D0000
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL: 1
+  response: 612F10562562D0001
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL: 2
+  response: 612F10562562D0002
+- expected_values:
     3SERIES_BASIC_ELECTRICAL: 23
   response: 612F10562562D0017
 - expected_values:
@@ -9,3 +18,6 @@ test_cases:
 - expected_values:
     3SERIES_BASIC_ELECTRICAL: 31
   response: 612F10562562D001F
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL: 226
+  response: 612F10562562D00E2

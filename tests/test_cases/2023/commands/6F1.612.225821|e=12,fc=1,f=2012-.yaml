@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_CTRL_UNIT_T: 30
   response: 612F10462582168
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 36
+  response: 612F10462582170
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 38.25
+  response: 612F10462582173
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 51.75
+  response: 612F10462582185
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 54.75
+  response: 612F10462582189
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 69
+  response: 612F1046258219C
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 69.75
+  response: 612F1046258219D

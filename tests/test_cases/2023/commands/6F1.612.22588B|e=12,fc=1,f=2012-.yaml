@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     3SERIES_TIME_AFTER_START: 243.53
   response: 612F10562588B5F21
+- expected_values:
+    3SERIES_TIME_AFTER_START: 465.82
+  response: 612F10562588BB5F6
+- expected_values:
+    3SERIES_TIME_AFTER_START: 621.46
+  response: 612F10562588BF2C2
+- expected_values:
+    3SERIES_TIME_AFTER_START: 655
+  response: 612F10562588BFFFF

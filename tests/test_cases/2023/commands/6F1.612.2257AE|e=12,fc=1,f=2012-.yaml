@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     3SERIES_TGT_SPD_ELEC_FAN: 2.34375
   response: 612F1056257AE0600
+- expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 6.25
+  response: 612F1056257AE1000
+- expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 11.32812
+  response: 612F1056257AE1D00
+- expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 15.625
+  response: 612F1056257AE2800
+- expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 20.70312
+  response: 612F1056257AE3500

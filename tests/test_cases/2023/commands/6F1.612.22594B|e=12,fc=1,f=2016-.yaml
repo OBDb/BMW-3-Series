@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_FUEL_PMP_CTRL_DUTY: 28.62
   response: 612F10562594B0B2E
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 35.48
+  response: 612F10562594B0DDC
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 39.74
+  response: 612F10562594B0F86
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 49.36
+  response: 612F10562594B1348
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 49.46
+  response: 612F10562594B1352
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 56.8
+  response: 612F10562594B1630
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 57.11
+  response: 612F10562594B164F

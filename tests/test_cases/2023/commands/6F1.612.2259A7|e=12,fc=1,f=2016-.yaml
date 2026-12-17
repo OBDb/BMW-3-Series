@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_TERMINAL_V: 13.112
   response: 612F1056259A73338
+- expected_values:
+    3SERIES_TERMINAL_V: 13.229
+  response: 612F1056259A733AD
+- expected_values:
+    3SERIES_TERMINAL_V: 13.442
+  response: 612F1056259A73482
+- expected_values:
+    3SERIES_TERMINAL_V: 13.572
+  response: 612F1056259A73504
+- expected_values:
+    3SERIES_TERMINAL_V: 13.822
+  response: 612F1056259A735FE
+- expected_values:
+    3SERIES_TERMINAL_V: 13.958
+  response: 612F1056259A73686
+- expected_values:
+    3SERIES_TERMINAL_V: 14.515
+  response: 612F1056259A738B3

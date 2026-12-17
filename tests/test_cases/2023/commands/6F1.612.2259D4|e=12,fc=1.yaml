@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_IAT_PRE_THROTTLE: 22.89844
   response: 612F1056259D43151
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 36.89062
+  response: 612F1056259D433A6
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 42.60938
+  response: 612F1056259D4349A
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 56.20312
+  response: 612F1056259D436DE
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 60.79688
+  response: 612F1056259D437A2
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 62.20312
+  response: 612F1056259D437DE
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 72.09375
+  response: 612F1056259D43984

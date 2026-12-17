@@ -1,6 +1,15 @@
 command_id: 6F1.612.2257C3|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    3SERIES_OIL_TEMP_ALT: 67
+  response: 612F1056257C3029E
+- expected_values:
+    3SERIES_OIL_TEMP_ALT: 71.1
+  response: 612F1056257C302C7
+- expected_values:
+    3SERIES_OIL_TEMP_ALT: 92.3
+  response: 612F1056257C3039B
+- expected_values:
     3SERIES_OIL_TEMP_ALT: 109.5
   response: 612F1056257C30447
 - expected_values:
@@ -9,3 +18,12 @@ test_cases:
 - expected_values:
     3SERIES_OIL_TEMP_ALT: 111.1
   response: 612F1056257C30457
+- expected_values:
+    3SERIES_OIL_TEMP_ALT: 113.9
+  response: 612F1056257C30473
+- expected_values:
+    3SERIES_OIL_TEMP_ALT: 114
+  response: 612F1056257C30474
+- expected_values:
+    3SERIES_OIL_TEMP_ALT: 114.7
+  response: 612F1056257C3047B

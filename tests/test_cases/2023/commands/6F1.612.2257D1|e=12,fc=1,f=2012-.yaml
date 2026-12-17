@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     3SERIES_P_SUCTION_JET_PMP: 97.51172
   response: 612F1056257D16183
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 98.34766
+  response: 612F1056257D16259
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 98.65234
+  response: 612F1056257D162A7
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 99.03125
+  response: 612F1056257D16308
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 99.35156
+  response: 612F1056257D1635A
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 100.10547
+  response: 612F1056257D1641B
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 100.32031
+  response: 612F1056257D16452

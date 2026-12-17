@@ -1,6 +1,18 @@
 command_id: 6F1.612.22452C|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ACT_EXH_SPREAD: 87
+  response: 612F10562452C0366
+- expected_values:
+    3SERIES_ACT_EXH_SPREAD: 90.3
+  response: 612F10562452C0387
+- expected_values:
+    3SERIES_ACT_EXH_SPREAD: 94.1
+  response: 612F10562452C03AD
+- expected_values:
+    3SERIES_ACT_EXH_SPREAD: 110.8
+  response: 612F10562452C0454
+- expected_values:
     3SERIES_ACT_EXH_SPREAD: 115.7
   response: 612F10562452C0485
 - expected_values:
@@ -12,3 +24,9 @@ test_cases:
 - expected_values:
     3SERIES_ACT_EXH_SPREAD: 117.1
   response: 612F10562452C0493
+- expected_values:
+    3SERIES_ACT_EXH_SPREAD: 117.5
+  response: 612F10562452C0497
+- expected_values:
+    3SERIES_ACT_EXH_SPREAD: 118
+  response: 612F10562452C049C

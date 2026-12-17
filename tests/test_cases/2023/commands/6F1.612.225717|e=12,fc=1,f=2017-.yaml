@@ -1,6 +1,9 @@
 command_id: 6F1.612.225717|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 1.2
+  response: 612F105625717000C
+- expected_values:
     3SERIES_ACT_TRANS_INPUT_TQ: 14.7
   response: 612F1056257170093
 - expected_values:
@@ -12,3 +15,18 @@ test_cases:
 - expected_values:
     3SERIES_ACT_TRANS_INPUT_TQ: 18.9
   response: 612F10562571700BD
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 57.8
+  response: 612F1056257170242
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 125.1
+  response: 612F10562571704E3
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 148.1
+  response: 612F10562571705C9
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: -52.7
+  response: 612F105625717FDF1
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: -37.7
+  response: 612F105625717FE87

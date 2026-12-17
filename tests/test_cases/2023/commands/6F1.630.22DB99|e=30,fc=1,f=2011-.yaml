@@ -1,5 +1,23 @@
 command_id: 6F1.630.22DB99|e=30,fc=1,f=2011-
 test_cases:
 - expected_values:
+    3SERIES_STEER_TQ: 0.17188
+  response: 630F10662DB99001600
+- expected_values:
     3SERIES_STEER_TQ: 0.28906
   response: 630F10662DB99002500
+- expected_values:
+    3SERIES_STEER_TQ: 0.79688
+  response: 630F10662DB99006600
+- expected_values:
+    3SERIES_STEER_TQ: 0.8125
+  response: 630F10662DB99006800
+- expected_values:
+    3SERIES_STEER_TQ: 0.84375
+  response: 630F10662DB99006C00
+- expected_values:
+    3SERIES_STEER_TQ: -0.64844
+  response: 630F10662DB99FFAD00
+- expected_values:
+    3SERIES_STEER_TQ: -0.33594
+  response: 630F10662DB99FFD500

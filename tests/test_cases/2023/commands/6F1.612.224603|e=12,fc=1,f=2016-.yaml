@@ -1,5 +1,23 @@
 command_id: 6F1.612.224603|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 0.677
+  response: 612F10562460302A5
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 0.709
+  response: 612F10562460302C5
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 0.759
+  response: 612F10562460302F7
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 0.921
+  response: 612F1056246030399
+- expected_values:
     3SERIES_INT_VLV_LIFT_TGT: 2
   response: 612F10562460307D0
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 2.421
+  response: 612F1056246030975
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 6.82
+  response: 612F1056246031AA4

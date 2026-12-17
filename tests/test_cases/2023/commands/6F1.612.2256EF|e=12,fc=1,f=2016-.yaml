@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     3SERIES_ENERGY_STORAGE_T: 15
   response: 612F1046256EF0F
+- expected_values:
+    3SERIES_ENERGY_STORAGE_T: 19
+  response: 612F1046256EF13
+- expected_values:
+    3SERIES_ENERGY_STORAGE_T: 21
+  response: 612F1046256EF15
+- expected_values:
+    3SERIES_ENERGY_STORAGE_T: 24
+  response: 612F1046256EF18
+- expected_values:
+    3SERIES_ENERGY_STORAGE_T: 30
+  response: 612F1046256EF1E

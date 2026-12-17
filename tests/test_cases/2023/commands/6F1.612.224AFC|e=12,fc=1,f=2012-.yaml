@@ -1,8 +1,17 @@
 command_id: 6F1.612.224AFC|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_AAT_20_DEGREES_29: 45.64972
+  response: 612F105624AFC74DD
+- expected_values:
     3SERIES_AAT_20_DEGREES_29: 45.65277
   response: 612F105624AFC74DF
 - expected_values:
     3SERIES_AAT_20_DEGREES_29: 45.6543
   response: 612F105624AFC74E0
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 45.65582
+  response: 612F105624AFC74E1
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 45.65735
+  response: 612F105624AFC74E2

@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     3SERIES_INTERVAL_CNT: 1243
   response: 612F1056258DC04DB
+- expected_values:
+    3SERIES_INTERVAL_CNT: 1626
+  response: 612F1056258DC065A
+- expected_values:
+    3SERIES_INTERVAL_CNT: 1723
+  response: 612F1056258DC06BB
+- expected_values:
+    3SERIES_INTERVAL_CNT: 1963
+  response: 612F1056258DC07AB

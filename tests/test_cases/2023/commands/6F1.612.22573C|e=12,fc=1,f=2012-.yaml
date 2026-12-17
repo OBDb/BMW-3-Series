@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     3SERIES_DIFF_P_BEFORE: 0
   response: 612F10562573C0000
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: 1.69531
+  response: 612F10562573C00D9
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: 1.72656
+  response: 612F10562573C00DD
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: -3.01562
+  response: 612F10562573CFE7E
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: -1.45312
+  response: 612F10562573CFF46
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: -1
+  response: 612F10562573CFF80
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: -0.10156
+  response: 612F10562573CFFF3

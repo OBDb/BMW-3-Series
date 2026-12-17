@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     3SERIES_COMPONENT_T_RAW: 70.36
   response: 612F1056259580D6B
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 112.06
+  response: 612F1056259580F0C
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 115.16
+  response: 612F1056259580F2B
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 117.46
+  response: 612F1056259580F42
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 122.16
+  response: 612F1056259580F71
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 129.56
+  response: 612F1056259580FBB
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 129.66
+  response: 612F1056259580FBC

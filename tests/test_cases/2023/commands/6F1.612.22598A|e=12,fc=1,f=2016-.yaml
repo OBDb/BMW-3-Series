@@ -1,6 +1,18 @@
 command_id: 6F1.612.22598A|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 0
+  response: 612F10562598A0000
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 0.625
+  response: 612F10562598A0005
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 2.75
+  response: 612F10562598A0016
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 3.125
+  response: 612F10562598A0019
+- expected_values:
     3SERIES_OUTPUT_CURRENT_ELEC: 24.875
   response: 612F10562598A00C7
 - expected_values:
@@ -12,3 +24,9 @@ test_cases:
 - expected_values:
     3SERIES_OUTPUT_CURRENT_ELEC: 26.375
   response: 612F10562598A00D3
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 205.25
+  response: 612F10562598A066A
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 233.75
+  response: 612F10562598A074E

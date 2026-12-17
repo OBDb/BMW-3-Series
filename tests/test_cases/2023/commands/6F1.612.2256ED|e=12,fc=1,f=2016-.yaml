@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     3SERIES_POLE_V_ENERGY: 13.16
   response: 612F1056256ED3368
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.305
+  response: 612F1056256ED33F9
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.515
+  response: 612F1056256ED34CB
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.6
+  response: 612F1056256ED3520
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.895
+  response: 612F1056256ED3647
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.965
+  response: 612F1056256ED368D
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 14.545
+  response: 612F1056256ED38D1

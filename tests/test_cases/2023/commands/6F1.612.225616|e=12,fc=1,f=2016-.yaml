@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_T_DIFF_RESPECTIVE: -45.47
   response: 612F105625616EE3D
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -23.32
+  response: 612F105625616F6E4
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -17.09
+  response: 612F105625616F953
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -9.19
+  response: 612F105625616FC69
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -7.73
+  response: 612F105625616FCFB
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -7.48
+  response: 612F105625616FD14
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -5.07
+  response: 612F105625616FE05

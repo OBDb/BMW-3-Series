@@ -1,5 +1,8 @@
 command_id: 6F1.612.2256F1|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ST_CHG_QUALITY: 0
+  response: 612F1046256F100
+- expected_values:
     3SERIES_ST_CHG_QUALITY: 1
   response: 612F1046256F101

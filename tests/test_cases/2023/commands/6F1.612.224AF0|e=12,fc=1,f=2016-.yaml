@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     3SERIES_T_BELOW_80_DEGREES: 10.3775
   response: 612F105624AF01A91
+- expected_values:
+    3SERIES_T_BELOW_80_DEGREES: 10.37903
+  response: 612F105624AF01A92
+- expected_values:
+    3SERIES_T_BELOW_80_DEGREES: 10.38055
+  response: 612F105624AF01A93

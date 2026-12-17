@@ -1,6 +1,9 @@
 command_id: 6F1.612.224206|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 12.59375
+  response: 612F1056242060193
+- expected_values:
     3SERIES_MASS_FLOW_THROUGH_1: 12.71875
   response: 612F1056242060197
 - expected_values:
@@ -10,5 +13,20 @@ test_cases:
     3SERIES_MASS_FLOW_THROUGH_1: 13.625
   response: 612F10562420601B4
 - expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 13.9375
+  response: 612F10562420601BE
+- expected_values:
     3SERIES_MASS_FLOW_THROUGH_1: 14.03125
   response: 612F10562420601C1
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 15.1875
+  response: 612F10562420601E6
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 41.1875
+  response: 612F1056242060526
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 79.5625
+  response: 612F10562420609F2
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 103.03125
+  response: 612F1056242060CE1

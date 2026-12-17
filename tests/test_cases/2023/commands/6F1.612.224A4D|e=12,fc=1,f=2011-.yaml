@@ -10,5 +10,23 @@ test_cases:
     3SERIES_IGN_TIMING_4: 3.1
   response: 612F105624A4D001F
 - expected_values:
+    3SERIES_IGN_TIMING_4: 6.7
+  response: 612F105624A4D0043
+- expected_values:
+    3SERIES_IGN_TIMING_4: 18.2
+  response: 612F105624A4D00B6
+- expected_values:
     3SERIES_IGN_TIMING_4: -10
   response: 612F105624A4DFF9C
+- expected_values:
+    3SERIES_IGN_TIMING_4: -9
+  response: 612F105624A4DFFA6
+- expected_values:
+    3SERIES_IGN_TIMING_4: -7
+  response: 612F105624A4DFFBA
+- expected_values:
+    3SERIES_IGN_TIMING_4: -4.8
+  response: 612F105624A4DFFD0
+- expected_values:
+    3SERIES_IGN_TIMING_4: -2.6
+  response: 612F105624A4DFFE6

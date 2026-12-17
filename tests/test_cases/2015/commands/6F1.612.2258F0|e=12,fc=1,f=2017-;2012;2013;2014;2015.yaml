@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_UNFILTERED_RAIL_P_ACT: 109.525
   response: 612F1056258F05591
+- expected_values:
+    3SERIES_UNFILTERED_RAIL_P_ACT: 220.04
+  response: 612F1056258F0ABE8

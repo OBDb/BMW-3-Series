@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258D8|e=12,fc=1,f=2012-2015
 test_cases:
 - expected_values:
+    3SERIES_THROTTLE_VLV_ANG_TGT_ACT: 2.31934
+  response: 612F1056258D8005F
+- expected_values:
     3SERIES_THROTTLE_VLV_ANG_TGT_ACT: 2.39258
   response: 612F1056258D80062

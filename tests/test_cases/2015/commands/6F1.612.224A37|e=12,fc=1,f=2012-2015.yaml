@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_NORM_REFERENCE_LEVEL_1: 3.19336
   response: 612F105624A37028E
+- expected_values:
+    3SERIES_NORM_REFERENCE_LEVEL_1: 19.96582
+  response: 612F105624A370FF9

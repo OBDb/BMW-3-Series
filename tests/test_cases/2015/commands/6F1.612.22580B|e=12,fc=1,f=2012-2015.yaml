@@ -1,0 +1,5 @@
+command_id: 6F1.612.22580B|e=12,fc=1,f=2012-2015
+test_cases:
+- expected_values:
+    3SERIES_INT_MAP: 89.35938
+  response: 612F10562580B595C

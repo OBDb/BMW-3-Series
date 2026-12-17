@@ -1,5 +1,8 @@
 command_id: 6F1.612.224AF2|e=12,fc=1,f=2012-2015
 test_cases:
 - expected_values:
+    3SERIES_EOT_110_DEGREES_135: 28.82385
+  response: 612F105624AF249CA
+- expected_values:
     3SERIES_EOT_110_DEGREES_135: 28.85742
   response: 612F105624AF249E0

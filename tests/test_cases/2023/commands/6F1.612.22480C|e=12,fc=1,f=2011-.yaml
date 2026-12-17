@@ -1,6 +1,9 @@
 command_id: 6F1.612.22480C|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    3SERIES_LOAD_TGT: 8
+  response: 612F10562480C0200
+- expected_values:
     3SERIES_LOAD_TGT: 15.70312
   response: 612F10562480C03ED
 - expected_values:
@@ -12,3 +15,15 @@ test_cases:
 - expected_values:
     3SERIES_LOAD_TGT: 17.6875
   response: 612F10562480C046C
+- expected_values:
+    3SERIES_LOAD_TGT: 20.73438
+  response: 612F10562480C052F
+- expected_values:
+    3SERIES_LOAD_TGT: 38.98438
+  response: 612F10562480C09BF
+- expected_values:
+    3SERIES_LOAD_TGT: 44.48438
+  response: 612F10562480C0B1F
+- expected_values:
+    3SERIES_LOAD_TGT: 73.35938
+  response: 612F10562480C1257

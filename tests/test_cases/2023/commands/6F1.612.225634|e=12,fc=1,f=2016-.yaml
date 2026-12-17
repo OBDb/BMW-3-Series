@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     3SERIES_ENG_COMPUTER_SUP_V: 13220
   response: 612F1056256340295
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13240
+  response: 612F1056256340296
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13360
+  response: 612F105625634029C
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13460
+  response: 612F10562563402A1
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13520
+  response: 612F10562563402A4
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 13720
+  response: 612F10562563402AE
+- expected_values:
+    3SERIES_ENG_COMPUTER_SUP_V: 14500
+  response: 612F10562563402D5

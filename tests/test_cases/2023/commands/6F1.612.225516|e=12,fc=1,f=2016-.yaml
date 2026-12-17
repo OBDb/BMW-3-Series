@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     3SERIES_MAX_ENG_T_REACHED: 56.76
   response: 612F1056255160CE3
+- expected_values:
+    3SERIES_MAX_ENG_T_REACHED: 92.76
+  response: 612F1056255160E4B
+- expected_values:
+    3SERIES_MAX_ENG_T_REACHED: 101.46
+  response: 612F1056255160EA2
+- expected_values:
+    3SERIES_MAX_ENG_T_REACHED: 108.56
+  response: 612F1056255160EE9
+- expected_values:
+    3SERIES_MAX_ENG_T_REACHED: 109.46
+  response: 612F1056255160EF2

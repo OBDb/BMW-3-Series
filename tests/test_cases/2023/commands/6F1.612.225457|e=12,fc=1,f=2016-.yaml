@@ -1,5 +1,14 @@
 command_id: 6F1.612.225457|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_KEY_REFILL_QTY: 0.2
+  response: 612F10462545782
+- expected_values:
+    3SERIES_KEY_REFILL_QTY: 0.3
+  response: 612F10462545783
+- expected_values:
+    3SERIES_KEY_REFILL_QTY: 0.4
+  response: 612F10462545784
+- expected_values:
     3SERIES_KEY_REFILL_QTY: 12.5
   response: 612F104625457FD

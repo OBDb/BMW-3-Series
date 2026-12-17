@@ -1,6 +1,18 @@
 command_id: 6F1.612.225887|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 0.475
+  response: 612F105625887005F
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 1.46
+  response: 612F1056258870124
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 1.585
+  response: 612F105625887013D
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 1.645
+  response: 612F1056258870149
+- expected_values:
     3SERIES_DEGREE_UTILIZATION_1: 1.885
   response: 612F1056258870179
 - expected_values:
@@ -12,3 +24,9 @@ test_cases:
 - expected_values:
     3SERIES_DEGREE_UTILIZATION_1: 28.945
   response: 612F105625887169D
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 46.015
+  response: 612F10562588723F3
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 65.465
+  response: 612F1056258873325

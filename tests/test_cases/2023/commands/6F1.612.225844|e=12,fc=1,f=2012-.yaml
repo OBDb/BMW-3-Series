@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     3SERIES_GEN_1_CHIP_T: 34
   response: 612F1056258440154
+- expected_values:
+    3SERIES_GEN_1_CHIP_T: 50
+  response: 612F10562584401F4
+- expected_values:
+    3SERIES_GEN_1_CHIP_T: 58
+  response: 612F1056258440244
+- expected_values:
+    3SERIES_GEN_1_CHIP_T: 78
+  response: 612F105625844030C
+- expected_values:
+    3SERIES_GEN_1_CHIP_T: 82
+  response: 612F1056258440334

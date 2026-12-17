@@ -4,6 +4,12 @@ test_cases:
     3SERIES_HOMOGENEOUS_FUEL_TGT_2: 0
   response: 612F1056245240000
 - expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_2: 7.05674
+  response: 612F105624524014D
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_2: 8.03154
+  response: 612F105624524017B
+- expected_values:
     3SERIES_HOMOGENEOUS_FUEL_TGT_2: 10.65928
   response: 612F10562452401F7
 - expected_values:
@@ -12,3 +18,9 @@ test_cases:
 - expected_values:
     3SERIES_HOMOGENEOUS_FUEL_TGT_2: 11.46455
   response: 612F105624524021D
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_2: 25.36611
+  response: 612F10562452404AD
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_2: 30.07061
+  response: 612F105624524058B

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_TOT_THERMAL_LOAD_VVT: 0
   response: 612F1056258CB0000
+- expected_values:
+    3SERIES_TOT_THERMAL_LOAD_VVT: 21
+  response: 612F1056258CB0015

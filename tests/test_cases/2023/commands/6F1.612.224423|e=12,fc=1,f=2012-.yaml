@@ -4,8 +4,26 @@ test_cases:
     3SERIES_OIL_P_REGULATOR_D: 0.00015
   response: 612F1056244230005
 - expected_values:
+    3SERIES_OIL_P_REGULATOR_D: 0.00018
+  response: 612F1056244230006
+- expected_values:
     3SERIES_OIL_P_REGULATOR_D: 0.00046
   response: 612F105624423000F
 - expected_values:
+    3SERIES_OIL_P_REGULATOR_D: 0.00061
+  response: 612F1056244230014
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_D: 0.0007
+  response: 612F1056244230017
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_D: -0.00092
+  response: 612F105624423FFE2
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_D: -0.00046
+  response: 612F105624423FFF1
+- expected_values:
     3SERIES_OIL_P_REGULATOR_D: -0.00024
   response: 612F105624423FFF8
+- expected_values:
+    3SERIES_OIL_P_REGULATOR_D: -0.00018
+  response: 612F105624423FFFA

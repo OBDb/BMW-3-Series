@@ -7,5 +7,23 @@ test_cases:
     3SERIES_BOOST_P_SET: 97.5
   response: 612F105624AB06180
 - expected_values:
+    3SERIES_BOOST_P_SET: 98.33594
+  response: 612F105624AB06256
+- expected_values:
+    3SERIES_BOOST_P_SET: 99.03516
+  response: 612F105624AB06309
+- expected_values:
+    3SERIES_BOOST_P_SET: 99.27344
+  response: 612F105624AB06346
+- expected_values:
+    3SERIES_BOOST_P_SET: 100.26172
+  response: 612F105624AB06443
+- expected_values:
+    3SERIES_BOOST_P_SET: 100.33594
+  response: 612F105624AB06456
+- expected_values:
     3SERIES_BOOST_P_SET: 100.47266
   response: 612F105624AB06479
+- expected_values:
+    3SERIES_BOOST_P_SET: 107.89844
+  response: 612F105624AB06BE6

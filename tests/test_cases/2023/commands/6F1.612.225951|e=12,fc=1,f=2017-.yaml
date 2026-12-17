@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     3SERIES_ACT_OP_V: 13.25
   response: 612F10462595135
+- expected_values:
+    3SERIES_ACT_OP_V: 13.5
+  response: 612F10462595136
+- expected_values:
+    3SERIES_ACT_OP_V: 13.75
+  response: 612F10462595137
+- expected_values:
+    3SERIES_ACT_OP_V: 14
+  response: 612F10462595138

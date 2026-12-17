@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     3SERIES_AMBIENT_P_SENS: 97.53125
   response: 612F1056258346188
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 98.34766
+  response: 612F1056258346259
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 98.64062
+  response: 612F10562583462A4
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 98.96875
+  response: 612F10562583462F8
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 99.35938
+  response: 612F105625834635C
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 100.11719
+  response: 612F105625834641E
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 100.32812
+  response: 612F1056258346454

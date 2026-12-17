@@ -6,3 +6,18 @@ test_cases:
 - expected_values:
     3SERIES_BATTERY_V: 13.16
   response: 612F10562586A0292
+- expected_values:
+    3SERIES_BATTERY_V: 13.36
+  response: 612F10562586A029C
+- expected_values:
+    3SERIES_BATTERY_V: 13.46
+  response: 612F10562586A02A1
+- expected_values:
+    3SERIES_BATTERY_V: 13.72
+  response: 612F10562586A02AE
+- expected_values:
+    3SERIES_BATTERY_V: 14.04
+  response: 612F10562586A02BE
+- expected_values:
+    3SERIES_BATTERY_V: 14.84
+  response: 612F10562586A02E6

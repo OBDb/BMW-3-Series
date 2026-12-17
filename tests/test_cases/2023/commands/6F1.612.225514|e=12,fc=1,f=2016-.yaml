@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     3SERIES_AAT_PHYSICAL_RAW: 18.96
   response: 612F1056255140B69
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 20.96
+  response: 612F1056255140B7D
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 22.96
+  response: 612F1056255140B91
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 23.96
+  response: 612F1056255140B9B

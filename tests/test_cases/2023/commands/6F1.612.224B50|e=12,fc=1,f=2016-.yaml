@@ -1,14 +1,32 @@
 command_id: 6F1.612.224B50|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_1: 0.625
+  response: 612F105624B50000A
+- expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_1: 1.875
   response: 612F105624B50001E
 - expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_1: 2.3125
   response: 612F105624B500025
 - expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_1: 5.5625
+  response: 612F105624B500059
+- expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_1: -5.3125
   response: 612F105624B50FFAB
 - expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_1: -4.1875
+  response: 612F105624B50FFBD
+- expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_1: -3
+  response: 612F105624B50FFD0
+- expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_1: -2.9375
   response: 612F105624B50FFD1
+- expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_1: -2.625
+  response: 612F105624B50FFD6
+- expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_1: -2.375
+  response: 612F105624B50FFDA

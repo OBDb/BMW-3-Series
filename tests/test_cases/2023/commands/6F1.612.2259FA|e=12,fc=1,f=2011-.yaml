@@ -7,5 +7,23 @@ test_cases:
     3SERIES_IGN_ANGLE: 3
   response: 612F1046259FA04
 - expected_values:
+    3SERIES_IGN_ANGLE: 12
+  response: 612F1046259FA10
+- expected_values:
+    3SERIES_IGN_ANGLE: 17.25
+  response: 612F1046259FA17
+- expected_values:
+    3SERIES_IGN_ANGLE: 24
+  response: 612F1046259FA20
+- expected_values:
+    3SERIES_IGN_ANGLE: -7.5
+  response: 612F1046259FAF6
+- expected_values:
     3SERIES_IGN_ANGLE: -4.5
   response: 612F1046259FAFA
+- expected_values:
+    3SERIES_IGN_ANGLE: -3.75
+  response: 612F1046259FAFB
+- expected_values:
+    3SERIES_IGN_ANGLE: -1.5
+  response: 612F1046259FAFE

@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     3SERIES_OIL_LEVEL: 65
   response: 612F10462442C41
+- expected_values:
+    3SERIES_OIL_LEVEL: 66
+  response: 612F10462442C42
+- expected_values:
+    3SERIES_OIL_LEVEL: 70
+  response: 612F10462442C46
+- expected_values:
+    3SERIES_OIL_LEVEL: 72
+  response: 612F10462442C48
+- expected_values:
+    3SERIES_OIL_LEVEL: 74
+  response: 612F10462442C4A
+- expected_values:
+    3SERIES_OIL_LEVEL: 79
+  response: 612F10462442C4F

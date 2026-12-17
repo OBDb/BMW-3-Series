@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     3SERIES_V_THROTTLE_VLV_1: 0.5542
   response: 612F10562584E01C6
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.67261
+  response: 612F10562584E0227
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.71167
+  response: 612F10562584E0247
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.71655
+  response: 612F10562584E024B
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.76294
+  response: 612F10562584E0271
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 1.07178
+  response: 612F10562584E036E
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 1.15356
+  response: 612F10562584E03B1

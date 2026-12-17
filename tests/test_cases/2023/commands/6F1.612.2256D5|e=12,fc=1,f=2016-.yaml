@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     3SERIES_V_BEHIND_INJ_IGN: 13.131
   response: 612F1056256D5334B
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 13.269
+  response: 612F1056256D533D5
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 13.435
+  response: 612F1056256D5347B
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 13.6
+  response: 612F1056256D53520
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.125
+  response: 612F1056256D5372D
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.4
+  response: 612F1056256D53840
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.455
+  response: 612F1056256D53877

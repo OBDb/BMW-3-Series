@@ -6,3 +6,21 @@ test_cases:
 - expected_values:
     3SERIES_CLU_MOTOR_TQ_ACT: 18.5
   response: 612F1056258910025
+- expected_values:
+    3SERIES_CLU_MOTOR_TQ_ACT: 55
+  response: 612F105625891006E
+- expected_values:
+    3SERIES_CLU_MOTOR_TQ_ACT: 84.5
+  response: 612F10562589100A9
+- expected_values:
+    3SERIES_CLU_MOTOR_TQ_ACT: 101.5
+  response: 612F10562589100CB
+- expected_values:
+    3SERIES_CLU_MOTOR_TQ_ACT: 122.5
+  response: 612F10562589100F5
+- expected_values:
+    3SERIES_CLU_MOTOR_TQ_ACT: 153.5
+  response: 612F1056258910133
+- expected_values:
+    3SERIES_CLU_MOTOR_TQ_ACT: -37
+  response: 612F105625891FFB6

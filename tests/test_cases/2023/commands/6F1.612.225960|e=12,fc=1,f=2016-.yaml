@@ -1,5 +1,20 @@
 command_id: 6F1.612.225960|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ACT_STROKE_ADJ: 0.718
+  response: 612F10562596002CE
+- expected_values:
+    3SERIES_ACT_STROKE_ADJ: 0.722
+  response: 612F10562596002D2
+- expected_values:
     3SERIES_ACT_STROKE_ADJ: 2.006
   response: 612F10562596007D6
+- expected_values:
+    3SERIES_ACT_STROKE_ADJ: 6.321
+  response: 612F10562596018B1
+- expected_values:
+    3SERIES_ACT_STROKE_ADJ: 8.427
+  response: 612F10562596020EB
+- expected_values:
+    3SERIES_ACT_STROKE_ADJ: 8.958
+  response: 612F10562596022FE

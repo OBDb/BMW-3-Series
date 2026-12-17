@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     3SERIES_INTERNAL_GEAR: 0
   response: 612F10462564F00
+- expected_values:
+    3SERIES_INTERNAL_GEAR: 1
+  response: 612F10462564F01
+- expected_values:
+    3SERIES_INTERNAL_GEAR: 6
+  response: 612F10462564F06
+- expected_values:
+    3SERIES_INTERNAL_GEAR: 8
+  response: 612F10462564F08

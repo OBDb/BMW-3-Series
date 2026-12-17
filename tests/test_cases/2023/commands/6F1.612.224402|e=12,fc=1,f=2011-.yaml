@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     3SERIES_EOT_6F1: 68
   response: 612F1056244020088
+- expected_values:
+    3SERIES_EOT_6F1: 90
+  response: 612F10562440200B4
+- expected_values:
+    3SERIES_EOT_6F1: 96
+  response: 612F10562440200C0
+- expected_values:
+    3SERIES_EOT_6F1: 100.5
+  response: 612F10562440200C9
+- expected_values:
+    3SERIES_EOT_6F1: 101
+  response: 612F10562440200CA

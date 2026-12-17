@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     3SERIES_ACT_SPD_12: 600
   response: 612F10462594F1E
+- expected_values:
+    3SERIES_ACT_SPD_12: 680
+  response: 612F10462594F22
+- expected_values:
+    3SERIES_ACT_SPD_12: 780
+  response: 612F10462594F27
+- expected_values:
+    3SERIES_ACT_SPD_12: 860
+  response: 612F10462594F2B
+- expected_values:
+    3SERIES_ACT_SPD_12: 940
+  response: 612F10462594F2F

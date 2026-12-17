@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_BASIC_ELECTRICAL_SYSTEM: 0
   response: 612F10462562E00
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_SYSTEM: 3
+  response: 612F10462562E03

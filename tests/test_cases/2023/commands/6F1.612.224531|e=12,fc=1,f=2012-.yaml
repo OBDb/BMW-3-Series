@@ -1,5 +1,8 @@
 command_id: 6F1.612.224531|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_INJ_MODE_1: 0
+  response: 612F10462453100
+- expected_values:
     3SERIES_INJ_MODE_1: 1
   response: 612F10462453101

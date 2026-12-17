@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_OXYGEN_STORAGE_CAP_1_1: 0
   response: 612F1056254330000
+- expected_values:
+    3SERIES_OXYGEN_STORAGE_CAP_1_1: 360.3
+  response: 612F1056254330E13

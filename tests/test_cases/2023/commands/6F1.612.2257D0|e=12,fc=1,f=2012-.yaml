@@ -1,6 +1,15 @@
 command_id: 6F1.612.2257D0|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_FILTERED_P_DIFF: 4.98047
+  response: 612F1056257D004FB
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: 5.41406
+  response: 612F1056257D0056A
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: 55.19141
+  response: 612F1056257D03731
+- expected_values:
     3SERIES_FILTERED_P_DIFF: 56.68359
   response: 612F1056257D038AF
 - expected_values:
@@ -12,3 +21,12 @@ test_cases:
 - expected_values:
     3SERIES_FILTERED_P_DIFF: 60.16797
   response: 612F1056257D03C2B
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: 65.38672
+  response: 612F1056257D04163
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: -13.10156
+  response: 612F1056257D0F2E6
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: -3.35547
+  response: 612F1056257D0FCA5

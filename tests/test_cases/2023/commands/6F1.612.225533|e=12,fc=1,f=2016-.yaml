@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     3SERIES_ACCEL_SECONDARY_AXIS: 0
   response: 612F1056255330000
+- expected_values:
+    3SERIES_ACCEL_SECONDARY_AXIS: 0.142
+  response: 612F105625533008E
+- expected_values:
+    3SERIES_ACCEL_SECONDARY_AXIS: 0.353
+  response: 612F1056255330161
+- expected_values:
+    3SERIES_ACCEL_SECONDARY_AXIS: -0.281
+  response: 612F105625533FEE7
+- expected_values:
+    3SERIES_ACCEL_SECONDARY_AXIS: -0.206
+  response: 612F105625533FF32
+- expected_values:
+    3SERIES_ACCEL_SECONDARY_AXIS: -0.131
+  response: 612F105625533FF7D

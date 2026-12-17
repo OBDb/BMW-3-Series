@@ -3,3 +3,21 @@ test_cases:
 - expected_values:
     3SERIES_VSS_FRONT_OR_REAR: 0
   response: 612F1056259EB0000
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 41.09375
+  response: 612F1056259EB148C
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 56.625
+  response: 612F1056259EB1C50
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 77.03125
+  response: 612F1056259EB2684
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 108.9375
+  response: 612F1056259EB3678
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 110.71875
+  response: 612F1056259EB375C
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 119.5625
+  response: 612F1056259EB3BC8

@@ -4,4 +4,34 @@ test_cases:
     3SERIES_B_MODE: 0
   response: |-
     630F1100A62DB570000
+    630F121002E000003FF
+- expected_values:
+    3SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F121003AFFFE03FF
+- expected_values:
+    3SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F1210040000203FF
+- expected_values:
+    3SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F1210045FFFC03FF
+- expected_values:
+    3SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F1210048000003FF
+- expected_values:
+    3SERIES_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
     630F12103B7000003FF
+- expected_values:
+    3SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FF0FFFFE03FF

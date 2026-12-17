@@ -7,5 +7,23 @@ test_cases:
     3SERIES_TGT_IGN_ANG_TQ: 3.75
   response: 612F1046259FD05
 - expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: 6
+  response: 612F1046259FD08
+- expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: 18.75
+  response: 612F1046259FD19
+- expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: 24
+  response: 612F1046259FD20
+- expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: -6.75
+  response: 612F1046259FDF7
+- expected_values:
     3SERIES_TGT_IGN_ANG_TQ: -4.5
   response: 612F1046259FDFA
+- expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: -3
+  response: 612F1046259FDFC
+- expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: -1.5
+  response: 612F1046259FDFE

@@ -4,3 +4,23 @@ test_cases:
     3SERIES_AC_COMP_PWM: 44
     3SERIES_AC_COMP_STAT: 1
   response: 640F10662D90600012C
+- expected_values:
+    3SERIES_AC_COMP_PWM: 45
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D90600012D
+- expected_values:
+    3SERIES_AC_COMP_PWM: 48
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D906000130
+- expected_values:
+    3SERIES_AC_COMP_PWM: 49
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D906000131
+- expected_values:
+    3SERIES_AC_COMP_PWM: 50
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D906000132
+- expected_values:
+    3SERIES_AC_COMP_PWM: 51
+    3SERIES_AC_COMP_STAT: 1
+  response: 640F10662D906000133

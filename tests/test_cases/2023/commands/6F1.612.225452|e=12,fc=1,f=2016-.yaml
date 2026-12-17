@@ -1,5 +1,20 @@
 command_id: 6F1.612.225452|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_OIL_LEVEL_MIN: 71.48438
+  response: 612F10562545200F4
+- expected_values:
     3SERIES_OIL_LEVEL_MIN: 71.77734
   response: 612F10562545200F5
+- expected_values:
+    3SERIES_OIL_LEVEL_MIN: 72.36328
+  response: 612F10562545200F7
+- expected_values:
+    3SERIES_OIL_LEVEL_MIN: 72.65625
+  response: 612F10562545200F8
+- expected_values:
+    3SERIES_OIL_LEVEL_MIN: 73.82812
+  response: 612F10562545200FC
+- expected_values:
+    3SERIES_OIL_LEVEL_MIN: 74.12109
+  response: 612F10562545200FD

@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_COOLANT_FILT: 54.05
   response: 612F105624A210CC8
+- expected_values:
+    3SERIES_COOLANT_FILT: 88.95
+  response: 612F105624A210E25
+- expected_values:
+    3SERIES_COOLANT_FILT: 98.65
+  response: 612F105624A210E86
+- expected_values:
+    3SERIES_COOLANT_FILT: 103.15
+  response: 612F105624A210EB3
+- expected_values:
+    3SERIES_COOLANT_FILT: 103.95
+  response: 612F105624A210EBB
+- expected_values:
+    3SERIES_COOLANT_FILT: 104.45
+  response: 612F105624A210EC0
+- expected_values:
+    3SERIES_COOLANT_FILT: 105.15
+  response: 612F105624A210EC7

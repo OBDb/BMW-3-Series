@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_BOOST_P: 98.03125
   response: 612F1056242053104
+- expected_values:
+    3SERIES_BOOST_P: 99.58594
+  response: 612F10562420531CB
+- expected_values:
+    3SERIES_BOOST_P: 100.34375
+  response: 612F105624205322C
+- expected_values:
+    3SERIES_BOOST_P: 102.96094
+  response: 612F105624205337B
+- expected_values:
+    3SERIES_BOOST_P: 103.46094
+  response: 612F10562420533BB
+- expected_values:
+    3SERIES_BOOST_P: 108.07812
+  response: 612F105624205360A
+- expected_values:
+    3SERIES_BOOST_P: 113.44531
+  response: 612F10562420538B9

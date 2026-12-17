@@ -1,6 +1,12 @@
 command_id: 6F1.612.225572|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: -174.2
+  response: 612F1056255727263
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: -40.5
+  response: 612F1056255727CD5
+- expected_values:
     3SERIES_ADDITIONAL_ENERGY_STORAGE: -3.75
   response: 612F1056255727FB4
 - expected_values:
@@ -9,3 +15,15 @@ test_cases:
 - expected_values:
     3SERIES_ADDITIONAL_ENERGY_STORAGE: 8.3
   response: 612F10562557280A5
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: 26.45
+  response: 612F1056255728210
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: 28.85
+  response: 612F1056255728240
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: 31.8
+  response: 612F105625572827B
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY_STORAGE: 34.7
+  response: 612F10562557282B5

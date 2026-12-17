@@ -12,3 +12,21 @@ test_cases:
 - expected_values:
     3SERIES_4650: 21.75
   response: 612F1046246505D
+- expected_values:
+    3SERIES_4650: 28.5
+  response: 612F10462465066
+- expected_values:
+    3SERIES_4650: 33.75
+  response: 612F1046246506D
+- expected_values:
+    3SERIES_4650: 45.75
+  response: 612F1046246507D
+- expected_values:
+    3SERIES_4650: 48.75
+  response: 612F10462465081
+- expected_values:
+    3SERIES_4650: 69.75
+  response: 612F1046246509D
+- expected_values:
+    3SERIES_4650: 72
+  response: 612F104624650A0

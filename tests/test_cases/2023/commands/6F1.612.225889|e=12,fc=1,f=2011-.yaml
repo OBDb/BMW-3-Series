@@ -1,6 +1,15 @@
 command_id: 6F1.612.225889|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    3SERIES_LAMBDA_6F1: 0.92287
+  response: 612F1056258890EC4
+- expected_values:
+    3SERIES_LAMBDA_6F1: 0.99196
+  response: 612F1056258890FDF
+- expected_values:
+    3SERIES_LAMBDA_6F1: 0.99586
+  response: 612F1056258890FEF
+- expected_values:
     3SERIES_LAMBDA_6F1: 0.99733
   response: 612F1056258890FF5
 - expected_values:
@@ -9,3 +18,9 @@ test_cases:
 - expected_values:
     3SERIES_LAMBDA_6F1: 1.00002
   response: 612F1056258891000
+- expected_values:
+    3SERIES_LAMBDA_6F1: 1.00392
+  response: 612F1056258891010
+- expected_values:
+    3SERIES_LAMBDA_6F1: 13.42965
+  response: 612F105625889D6DF

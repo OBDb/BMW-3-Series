@@ -5,3 +5,33 @@ test_cases:
   response: |-
     612F1100762558E0002
     612F12190D2FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168149
+  response: |-
+    612F1100762558E0002
+    612F12190D5FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168151
+  response: |-
+    612F1100762558E0002
+    612F12190D7FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168169
+  response: |-
+    612F1100762558E0002
+    612F12190E9FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168173
+  response: |-
+    612F1100762558E0002
+    612F12190EDFFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168194
+  response: |-
+    612F1100762558E0002
+    612F1219102FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168200
+  response: |-
+    612F1100762558E0002
+    612F1219108FFFFFFFF

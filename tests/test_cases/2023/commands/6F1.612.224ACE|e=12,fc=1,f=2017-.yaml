@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_AIR_DAMPER_TGT_POS_DEGREES: 0
   response: 612F105624ACE0000
+- expected_values:
+    3SERIES_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE0013

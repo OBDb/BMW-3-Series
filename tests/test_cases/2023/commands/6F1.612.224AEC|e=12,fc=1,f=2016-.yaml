@@ -1,5 +1,11 @@
 command_id: 6F1.612.224AEC|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ENG_T_98_112_DEGREES: 90.69977
+  response: 612F105624AECE831
+- expected_values:
+    3SERIES_ENG_T_98_112_DEGREES: 90.70129
+  response: 612F105624AECE832
+- expected_values:
     3SERIES_ENG_T_98_112_DEGREES: 90.70282
   response: 612F105624AECE833

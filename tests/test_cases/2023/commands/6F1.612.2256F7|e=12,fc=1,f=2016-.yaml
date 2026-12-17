@@ -9,3 +9,21 @@ test_cases:
 - expected_values:
     3SERIES_CELL_V_CELL_6: 2.195
   response: 612F1056256F70893
+- expected_values:
+    3SERIES_CELL_V_CELL_6: 2.214
+  response: 612F1056256F708A6
+- expected_values:
+    3SERIES_CELL_V_CELL_6: 2.285
+  response: 612F1056256F708ED
+- expected_values:
+    3SERIES_CELL_V_CELL_6: 2.308
+  response: 612F1056256F70904
+- expected_values:
+    3SERIES_CELL_V_CELL_6: 2.329
+  response: 612F1056256F70919
+- expected_values:
+    3SERIES_CELL_V_CELL_6: 2.365
+  response: 612F1056256F7093D
+- expected_values:
+    3SERIES_CELL_V_CELL_6: 2.373
+  response: 612F1056256F70945

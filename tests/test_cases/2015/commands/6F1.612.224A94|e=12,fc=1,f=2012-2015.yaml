@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_SAVED_CAM_TGT_ANG: 0
   response: 612F105624A940000
+- expected_values:
+    3SERIES_SAVED_CAM_TGT_ANG: 0.60156
+  response: 612F105624A94004D

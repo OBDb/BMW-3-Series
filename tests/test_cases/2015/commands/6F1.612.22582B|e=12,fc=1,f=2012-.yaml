@@ -1,0 +1,5 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TQ_CONS_CONV_VIA_CAN: 0
+  response: 612F10562582B0000

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_ENG_T_SWITCHED_OFF: 93
   response: 612F1046258D1BC
+- expected_values:
+    3SERIES_ENG_T_SWITCHED_OFF: 105.75
+  response: 612F1046258D1CD

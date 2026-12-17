@@ -1,5 +1,11 @@
 command_id: 6F1.612.2257D1|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 0
+  response: 612F1056257D10000
+- expected_values:
     3SERIES_P_SUCTION_JET_PMP: 88.93359
   response: 612F1056257D158EF
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 89.25
+  response: 612F1056257D15940

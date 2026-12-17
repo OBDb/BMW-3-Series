@@ -1,6 +1,9 @@
 command_id: 6F1.612.225883|e=12,fc=1,f=2012-2015
 test_cases:
 - expected_values:
+    3SERIES_REFERENCE_LEVEL: 0.41421
+  response: 612F1056258831535
+- expected_values:
     3SERIES_REFERENCE_LEVEL: 0.4477
   response: 612F10562588316EC
 - expected_values:

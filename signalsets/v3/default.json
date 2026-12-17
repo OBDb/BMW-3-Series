@@ -864,7 +864,7 @@
   "signals": [
     {"id": "3SERIES_AIR_FLAP_LO_AIR_FLAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Air flap - lower air flap status"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AD5"}, "freq": 5, "filter": { "from": 2012 }, "dbgfilter": { "to": 2014, "from": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4AD5"}, "freq": 5, "filter": { "from": 2012 }, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_FUEL_T", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
@@ -2188,7 +2188,7 @@
   "signals": [
     {"id": "3SERIES_LAMBDA_PROBE_V", "path": "Transmission", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Lambda probe voltage behind the catalytic converter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "584A"}, "freq": 1, "filter": { "from": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584A"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "3SERIES_CURRENT_STAT_ELEC", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Current status of the electric machine"}
   ]},
@@ -2208,7 +2208,7 @@
   "signals": [
     {"id": "3SERIES_MASS_FLOW_TANK", "path": "Engine", "fmt": { "len": 16, "max": 25.59, "div": 2560, "unit": "kilogramsPerHour" }, "name": "Mass flow of tank ventilation into the intake manifold"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584E"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "from": 2014 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "584E"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_V_THROTTLE_VLV_1", "path": "Engine", "fmt": { "len": 16, "max": 79.99, "mul": 5, "div": 4096, "unit": "volts" }, "name": "Voltage throttle valve potentiometer 1"}
   ]},
@@ -2352,7 +2352,7 @@
   "signals": [
     {"id": "3SERIES_KNOCK_V_CYL_3", "path": "Engine", "fmt": { "len": 32, "max": 3276, "mul": 0.0000007629, "unit": "scalar" }, "name": "Knock voltage, cylinder 3"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5887"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "from": 2014 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5887"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_DEGREE_UTILIZATION_1", "path": "Engine", "fmt": { "len": 16, "max": 327, "div": 200, "unit": "scalar" }, "name": "Degree of utilization generator 1"}
   ]},
@@ -2456,7 +2456,7 @@
   "signals": [
     {"id": "3SERIES_NUM_DETECTED_VVT_POS_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control error warnings, reversible"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A6"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014], "from": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A6"}, "freq": 1, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_REL_ECCENTRIC_ANG", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Relative eccentric angle"}
   ]},
@@ -2708,7 +2708,7 @@
   "signals": [
     {"id": "3SERIES_ETHANOL_CONTENT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Ethanol content, raw value from the sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "5939"}, "freq": 1, "filter": { "from": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5939"}, "freq": 1, "filter": { "from": 2016 }, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "3SERIES_ETHANOL_CONTENT_INJ", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Ethanol content at the injection valve"}
   ]},

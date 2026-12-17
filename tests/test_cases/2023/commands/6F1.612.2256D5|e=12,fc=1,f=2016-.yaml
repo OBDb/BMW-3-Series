@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256D5|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 12.883
+  response: 612F1056256D53253
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 13.131
+  response: 612F1056256D5334B

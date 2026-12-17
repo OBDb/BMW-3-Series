@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256AC|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_LITHIUM_ION_STARTER_MAX: 2000
+  response: 612F1056256AC07D0

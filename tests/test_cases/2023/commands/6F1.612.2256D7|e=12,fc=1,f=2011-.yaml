@@ -1,0 +1,14 @@
+command_id: 6F1.612.2256D7|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_FRP: 133.74
+  response: 612F1056256D71A1F
+- expected_values:
+    3SERIES_FRP: 133.98
+  response: 612F1056256D71A2B
+- expected_values:
+    3SERIES_FRP: 134.76
+  response: 612F1056256D71A52
+- expected_values:
+    3SERIES_FRP: 135
+  response: 612F1056256D71A5E

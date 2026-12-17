@@ -1,0 +1,5 @@
+command_id: 6F1.612.2255C9|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_RAW_V_T_SENS_BEFORE_1: 0
+  response: 612F1056255C90000

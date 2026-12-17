@@ -1,0 +1,14 @@
+command_id: 6F1.612.224A4A|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_IGN_TIMING_2: 2.6
+  response: 612F105624A4A001A
+- expected_values:
+    3SERIES_IGN_TIMING_2: 3.5
+  response: 612F105624A4A0023
+- expected_values:
+    3SERIES_IGN_TIMING_2: 4
+  response: 612F105624A4A0028
+- expected_values:
+    3SERIES_IGN_TIMING_2: -1.5
+  response: 612F105624A4AFFF1

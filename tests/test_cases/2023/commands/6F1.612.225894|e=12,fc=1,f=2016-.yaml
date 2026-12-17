@@ -1,0 +1,7 @@
+command_id: 6F1.612.225894|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_KNOCK_V_CYL_5: 3276
+  response: |-
+    612F11007625894FFFF
+    612F121FFFFFFFFFFFF

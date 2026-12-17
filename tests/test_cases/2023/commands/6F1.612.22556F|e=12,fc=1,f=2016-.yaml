@@ -1,0 +1,8 @@
+command_id: 6F1.612.22556F|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY: 45
+  response: 612F10462556F2D
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY: 46
+  response: 612F10462556F2E

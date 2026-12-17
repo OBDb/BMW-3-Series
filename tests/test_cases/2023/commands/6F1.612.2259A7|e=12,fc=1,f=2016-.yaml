@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259A7|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TERMINAL_V: 13.079
+  response: 612F1056259A73317
+- expected_values:
+    3SERIES_TERMINAL_V: 13.097
+  response: 612F1056259A73329
+- expected_values:
+    3SERIES_TERMINAL_V: 13.098
+  response: 612F1056259A7332A
+- expected_values:
+    3SERIES_TERMINAL_V: 13.112
+  response: 612F1056259A73338

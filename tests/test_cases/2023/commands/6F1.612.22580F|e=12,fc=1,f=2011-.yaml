@@ -1,0 +1,14 @@
+command_id: 6F1.612.22580F|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_IAT_DME: 18
+  response: 612F10462580F58
+- expected_values:
+    3SERIES_IAT_DME: 18.75
+  response: 612F10462580F59
+- expected_values:
+    3SERIES_IAT_DME: 19.5
+  response: 612F10462580F5A
+- expected_values:
+    3SERIES_IAT_DME: 20.25
+  response: 612F10462580F5B

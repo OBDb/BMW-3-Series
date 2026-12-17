@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_LOAD_TGT: 15.70312
+  response: 612F10562480C03ED
+- expected_values:
+    3SERIES_LOAD_TGT: 16.20312
+  response: 612F10562480C040D
+- expected_values:
+    3SERIES_LOAD_TGT: 16.84375
+  response: 612F10562480C0436
+- expected_values:
+    3SERIES_LOAD_TGT: 17.6875
+  response: 612F10562480C046C

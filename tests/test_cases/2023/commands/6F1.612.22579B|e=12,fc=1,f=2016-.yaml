@@ -1,0 +1,5 @@
+command_id: 6F1.612.22579B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_T_PF_BANK_1: -273.14
+  response: 612F10562579B0000

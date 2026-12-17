@@ -1,0 +1,5 @@
+command_id: 6F1.612.226518|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ELEC_FAN_TGT: 2.34
+  response: 612F10562651800EA

@@ -1,0 +1,14 @@
+command_id: 6F1.612.224300|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    3SERIES_ET: 31.75
+  response: 612F1056243000BE9
+- expected_values:
+    3SERIES_ET: 38.85
+  response: 612F1056243000C30
+- expected_values:
+    3SERIES_ET: 46.05
+  response: 612F1056243000C78
+- expected_values:
+    3SERIES_ET: 54.05
+  response: 612F1056243000CC8

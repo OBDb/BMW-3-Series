@@ -1,0 +1,5 @@
+command_id: 6F1.612.225643|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TQ_TQ_ADPT: 3.5
+  response: 612F1056256430023

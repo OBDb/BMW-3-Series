@@ -1,0 +1,14 @@
+command_id: 6F1.612.2256FA|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_MAX_PERMISSIBLE_VEH: 3.403
+  response: 612F1056256FA0D4B
+- expected_values:
+    3SERIES_MAX_PERMISSIBLE_VEH: 3.409
+  response: 612F1056256FA0D51
+- expected_values:
+    3SERIES_MAX_PERMISSIBLE_VEH: 3.488
+  response: 612F1056256FA0DA0
+- expected_values:
+    3SERIES_MAX_PERMISSIBLE_VEH: -0.831
+  response: 612F1056256FAFCC1

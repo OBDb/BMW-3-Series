@@ -1,0 +1,5 @@
+command_id: 6F1.612.225665|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_OUTPUT_DUTY: 6.28
+  response: 612F1056256650274

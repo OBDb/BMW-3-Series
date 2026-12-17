@@ -1,0 +1,14 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_INT_MANIFOLD_TGT_P: 55.23438
+  response: 612F10562573A373C
+- expected_values:
+    3SERIES_INT_MANIFOLD_TGT_P: 58.69922
+  response: 612F10562573A3AB3
+- expected_values:
+    3SERIES_INT_MANIFOLD_TGT_P: 59.25
+  response: 612F10562573A3B40
+- expected_values:
+    3SERIES_INT_MANIFOLD_TGT_P: 60.10938
+  response: 612F10562573A3C1C

@@ -1,0 +1,14 @@
+command_id: 6F1.612.2256EE|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CURRENT_ENERGY: 1.9
+  response: 612F1056256EE0026
+- expected_values:
+    3SERIES_CURRENT_ENERGY: -2.85
+  response: 612F1056256EEFFC7
+- expected_values:
+    3SERIES_CURRENT_ENERGY: -2.1
+  response: 612F1056256EEFFD6
+- expected_values:
+    3SERIES_CURRENT_ENERGY: -1.75
+  response: 612F1056256EEFFDD

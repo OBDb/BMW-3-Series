@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259AD|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL_SYSTEM_ENERGY_STORAGE_ST_CHG_QUALITY: 9
+  response: 612F1046259AD87

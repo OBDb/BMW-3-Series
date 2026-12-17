@@ -1,0 +1,5 @@
+command_id: 6F1.612.226318|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ACT_ELEC_FAN: 0
+  response: 612F1056263180000

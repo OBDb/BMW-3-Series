@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259FA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_IGN_ANGLE: 1.5
+  response: 612F1046259FA02
+- expected_values:
+    3SERIES_IGN_ANGLE: 3
+  response: 612F1046259FA04
+- expected_values:
+    3SERIES_IGN_ANGLE: -4.5
+  response: 612F1046259FAFA

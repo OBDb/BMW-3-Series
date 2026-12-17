@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AEB|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ENG_T_BELOW_98: 9.29413
+  response: 612F105624AEB17CB
+- expected_values:
+    3SERIES_ENG_T_BELOW_98: 9.29565
+  response: 612F105624AEB17CC

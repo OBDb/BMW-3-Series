@@ -1,0 +1,11 @@
+command_id: 6F1.612.225807|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_FACTOR_LAMBDA_CTRL_1: 0.90829
+  response: 612F1056258077442
+- expected_values:
+    3SERIES_FACTOR_LAMBDA_CTRL_1: 0.93493
+  response: 612F10562580777AB
+- expected_values:
+    3SERIES_FACTOR_LAMBDA_CTRL_1: 1.01337
+  response: 612F10562580781B5

@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257C9|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_RAW_V_GPF_P_SENS_ADC: 762.2
+  response: 612F1056257C90EE3
+- expected_values:
+    3SERIES_RAW_V_GPF_P_SENS_ADC: 972.4
+  response: 612F1056257C912FE
+- expected_values:
+    3SERIES_RAW_V_GPF_P_SENS_ADC: 1016.4
+  response: 612F1056257C913DA
+- expected_values:
+    3SERIES_RAW_V_GPF_P_SENS_ADC: 1055.6
+  response: 612F1056257C9149E

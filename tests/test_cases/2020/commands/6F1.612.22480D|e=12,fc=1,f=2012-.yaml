@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: -0.55
+  response: 612F10562480D04F5
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.05
+  response: 612F10562480D0501
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.3
+  response: 612F10562480D0506
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.4
+  response: 612F10562480D0508

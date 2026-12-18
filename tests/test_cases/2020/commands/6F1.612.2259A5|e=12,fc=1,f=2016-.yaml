@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259A5|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_QUALITY_ACT_CAP: 19
+  response: 612F1046259A513

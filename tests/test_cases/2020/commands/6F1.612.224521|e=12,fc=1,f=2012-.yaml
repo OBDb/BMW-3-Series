@@ -1,0 +1,14 @@
+command_id: 6F1.612.224521|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_FUEL_MASS_FLOW: 0.7
+  response: 612F1056245210007
+- expected_values:
+    3SERIES_FUEL_MASS_FLOW: 0.8
+  response: 612F1056245210008
+- expected_values:
+    3SERIES_FUEL_MASS_FLOW: 4
+  response: 612F1056245210028
+- expected_values:
+    3SERIES_FUEL_MASS_FLOW: 6.1
+  response: 612F105624521003D

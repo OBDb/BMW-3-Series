@@ -1,0 +1,5 @@
+command_id: 6F1.612.225486|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CRANK_POS_START: 1.99219
+  response: 612F1056254860055

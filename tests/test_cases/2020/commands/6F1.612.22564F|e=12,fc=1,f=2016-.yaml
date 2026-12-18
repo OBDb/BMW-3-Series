@@ -1,0 +1,11 @@
+command_id: 6F1.612.22564F|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_INTERNAL_GEAR: 1
+  response: 612F10462564F01
+- expected_values:
+    3SERIES_INTERNAL_GEAR: 4
+  response: 612F10462564F04
+- expected_values:
+    3SERIES_INTERNAL_GEAR: 7
+  response: 612F10462564F07

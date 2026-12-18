@@ -1,0 +1,14 @@
+command_id: 6F1.612.225562|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TGT_ECCENTRIC_ANG: 89.6
+  response: 612F1056255620380
+- expected_values:
+    3SERIES_TGT_ECCENTRIC_ANG: 92.2
+  response: 612F105625562039A
+- expected_values:
+    3SERIES_TGT_ECCENTRIC_ANG: 128.9
+  response: 612F1056255620509
+- expected_values:
+    3SERIES_TGT_ECCENTRIC_ANG: 217.8
+  response: 612F1056255620882

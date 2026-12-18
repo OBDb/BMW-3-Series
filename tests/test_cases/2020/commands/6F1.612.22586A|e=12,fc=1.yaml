@@ -1,0 +1,11 @@
+command_id: 6F1.612.22586A|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_BATTERY_V: 14.74
+  response: 612F10562586A02E1
+- expected_values:
+    3SERIES_BATTERY_V: 14.82
+  response: 612F10562586A02E5
+- expected_values:
+    3SERIES_BATTERY_V: 14.88
+  response: 612F10562586A02E8

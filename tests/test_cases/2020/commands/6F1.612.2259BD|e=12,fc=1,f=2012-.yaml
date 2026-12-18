@@ -1,0 +1,7 @@
+command_id: 6F1.612.2259BD|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_AVG_CAM_ROT_ANG: 0
+  response: |-
+    612F110076259BD0000
+    612F1210000FFFFFFFF

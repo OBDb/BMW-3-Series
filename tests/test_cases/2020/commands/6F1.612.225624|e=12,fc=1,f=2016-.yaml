@@ -1,0 +1,14 @@
+command_id: 6F1.612.225624|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CURRENT_OUTPUT_IGN: 2.25
+  response: 612F10462562403
+- expected_values:
+    3SERIES_CURRENT_OUTPUT_IGN: 17.25
+  response: 612F10462562417
+- expected_values:
+    3SERIES_CURRENT_OUTPUT_IGN: 19.5
+  response: 612F1046256241A
+- expected_values:
+    3SERIES_CURRENT_OUTPUT_IGN: 23.25
+  response: 612F1046256241F

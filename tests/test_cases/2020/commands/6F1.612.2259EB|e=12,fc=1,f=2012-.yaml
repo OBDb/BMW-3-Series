@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259EB|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 0
+  response: 612F1056259EB0000
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 28.40625
+  response: 612F1056259EB0E34
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 47.0625
+  response: 612F1056259EB1788
+- expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 62.78125
+  response: 612F1056259EB1F64

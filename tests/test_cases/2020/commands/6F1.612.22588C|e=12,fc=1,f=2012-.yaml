@@ -1,0 +1,14 @@
+command_id: 6F1.612.22588C|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_CERAMIC_T_WIDE_RANGE: 799.39688
+  response: 612F10562588CB2C2
+- expected_values:
+    3SERIES_CERAMIC_T_WIDE_RANGE: 800.31094
+  response: 612F10562588CB2E9
+- expected_values:
+    3SERIES_CERAMIC_T_WIDE_RANGE: 800.40469
+  response: 612F10562588CB2ED
+- expected_values:
+    3SERIES_CERAMIC_T_WIDE_RANGE: 801.38907
+  response: 612F10562588CB317

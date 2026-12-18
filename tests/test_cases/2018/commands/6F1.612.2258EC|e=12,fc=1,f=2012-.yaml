@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_ELECTRONICS_T_ELEC: 86
   response: 612F1046258EC88
+- expected_values:
+    3SERIES_ELECTRONICS_T_ELEC: 87
+  response: 612F1046258EC89

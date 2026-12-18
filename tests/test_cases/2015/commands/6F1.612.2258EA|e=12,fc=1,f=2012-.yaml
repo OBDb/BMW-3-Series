@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_ACT_SPD_ELEC_WATER: 0
   response: 612F1046258EA00
+- expected_values:
+    3SERIES_ACT_SPD_ELEC_WATER: 33
+  response: 612F1046258EA21

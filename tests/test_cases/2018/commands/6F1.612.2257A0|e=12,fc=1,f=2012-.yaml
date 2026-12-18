@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257A0|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 4.68597
+  response: 612F1056257A00BFF

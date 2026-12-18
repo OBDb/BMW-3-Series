@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_PROBE_V_BEFORE_CAT: 1.49414
   response: 612F1056258450132
+- expected_values:
+    3SERIES_PROBE_V_BEFORE_CAT: 1.49902
+  response: 612F1056258450133

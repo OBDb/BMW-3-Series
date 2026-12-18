@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_TQ_CONS_CONV_VIA_CAN: 0
   response: 612F10562582B0000
+- expected_values:
+    3SERIES_TQ_CONS_CONV_VIA_CAN: 0.32806
+  response: 612F10562582B00D7

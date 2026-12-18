@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_HOMOGENEOUS_FUEL_TGT_2: 0
   response: 612F1056245240000
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_2: 3.47539
+  response: 612F10562452400A4

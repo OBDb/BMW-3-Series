@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     3SERIES_ENG_T_BELOW_98: 19.6228
   response: 612F105624AEB323C
+- expected_values:
+    3SERIES_ENG_T_BELOW_98: 19.62433
+  response: 612F105624AEB323D
+- expected_values:
+    3SERIES_ENG_T_BELOW_98: 19.62891
+  response: 612F105624AEB3240
+- expected_values:
+    3SERIES_ENG_T_BELOW_98: 19.63196
+  response: 612F105624AEB3242

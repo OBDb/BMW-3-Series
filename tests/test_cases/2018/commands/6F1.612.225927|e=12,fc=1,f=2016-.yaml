@@ -1,0 +1,5 @@
+command_id: 6F1.612.225927|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ELEC_WASTEGATE_POS_0_100: 24.21875
+  response: 612F1046259273E

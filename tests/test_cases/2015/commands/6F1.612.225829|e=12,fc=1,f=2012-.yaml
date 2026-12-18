@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_NORM_HEATING_OUTPUT: 0
   response: 612F10462582900
+- expected_values:
+    3SERIES_NORM_HEATING_OUTPUT: 1.12
+  response: 612F10462582970

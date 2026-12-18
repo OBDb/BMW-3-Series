@@ -1,0 +1,14 @@
+command_id: 6F1.612.225877|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_MOTOR: 60
+  response: 612F105625877003C
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_MOTOR: 90
+  response: 612F105625877005A
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_MOTOR: 180
+  response: 612F10562587700B4
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_MOTOR: 240
+  response: 612F10562587700F0

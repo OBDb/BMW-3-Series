@@ -1,0 +1,5 @@
+command_id: 6F1.612.225448|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ADAPTED_TOT_LOADING_1: 0.33594
+  response: 612F105625448002B

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225834|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 98.54297
+  response: 612F105625834628B
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 98.60156
+  response: 612F105625834629A
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 98.75781
+  response: 612F10562583462C2

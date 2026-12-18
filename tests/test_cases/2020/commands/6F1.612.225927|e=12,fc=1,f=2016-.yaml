@@ -1,0 +1,11 @@
+command_id: 6F1.612.225927|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ELEC_WASTEGATE_POS_0_100: 0
+  response: 612F10462592700
+- expected_values:
+    3SERIES_ELEC_WASTEGATE_POS_0_100: 1.95312
+  response: 612F10462592705
+- expected_values:
+    3SERIES_ELEC_WASTEGATE_POS_0_100: 9.76562
+  response: 612F10462592719

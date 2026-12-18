@@ -1,0 +1,22 @@
+command_id: 6F1.612.225784|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_OP_TIME_SINCE_LAST: 2626
+  response: |-
+    612F110076257840000
+    612F1210A42FFFFFFFF
+- expected_values:
+    3SERIES_OP_TIME_SINCE_LAST: 2677
+  response: |-
+    612F110076257840000
+    612F1210A75FFFFFFFF
+- expected_values:
+    3SERIES_OP_TIME_SINCE_LAST: 2752
+  response: |-
+    612F110076257840000
+    612F1210AC0FFFFFFFF
+- expected_values:
+    3SERIES_OP_TIME_SINCE_LAST: 2826
+  response: |-
+    612F110076257840000
+    612F1210B0AFFFFFFFF

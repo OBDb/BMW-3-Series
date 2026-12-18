@@ -1,0 +1,14 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 15.024
+  response: 612F1056258983AB0
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 15.052
+  response: 612F1056258983ACC
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 15.066
+  response: 612F1056258983ADA
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 15.107
+  response: 612F1056258983B03

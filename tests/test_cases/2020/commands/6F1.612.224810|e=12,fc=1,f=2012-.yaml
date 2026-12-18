@@ -1,0 +1,14 @@
+command_id: 6F1.612.224810|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: -0.5
+  response: 612F10562481004F6
+- expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: 0
+  response: 612F1056248100500
+- expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: 2.3
+  response: 612F105624810052E
+- expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: 2.55
+  response: 612F1056248100533

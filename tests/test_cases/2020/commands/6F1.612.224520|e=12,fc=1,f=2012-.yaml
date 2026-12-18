@@ -1,0 +1,14 @@
+command_id: 6F1.612.224520|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 1.69373
+  response: 612F105624520006F
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 12.00867
+  response: 612F1056245200313
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 12.3291
+  response: 612F1056245200328
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 30.2124
+  response: 612F10562452007BC

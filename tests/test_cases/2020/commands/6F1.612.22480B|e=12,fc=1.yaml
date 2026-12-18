@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_PEDAL_POS: 2.30713
+  response: 612F10562480B00BD
+- expected_values:
+    3SERIES_PEDAL_POS: 8.43506
+  response: 612F10562480B02B3
+- expected_values:
+    3SERIES_PEDAL_POS: 23.84033
+  response: 612F10562480B07A1
+- expected_values:
+    3SERIES_PEDAL_POS: 45.36133
+  response: 612F10562480B0E84

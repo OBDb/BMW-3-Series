@@ -1,0 +1,14 @@
+command_id: 6F1.612.224206|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 15.90625
+  response: 612F10562420601FD
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 43.96875
+  response: 612F105624206057F
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 46.46875
+  response: 612F10562420605CF
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 114.125
+  response: 612F1056242060E44

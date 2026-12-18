@@ -1,0 +1,14 @@
+command_id: 6F1.618.22442F|e=18,fc=1
+test_cases:
+- expected_values:
+    3SERIES_ENG_TQ_6F1: 62
+  response: 618F10562442F003E
+- expected_values:
+    3SERIES_ENG_TQ_6F1: 72
+  response: 618F10562442F0048
+- expected_values:
+    3SERIES_ENG_TQ_6F1: 65497
+  response: 618F10562442FFFD9
+- expected_values:
+    3SERIES_ENG_TQ_6F1: 65499
+  response: 618F10562442FFFDB

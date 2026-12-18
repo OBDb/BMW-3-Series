@@ -1,0 +1,14 @@
+command_id: 6F1.612.224536|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: 1.0375
+  response: 612F1056245360053
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -4
+  response: 612F105624536FEC0
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -1.825
+  response: 612F105624536FF6E
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -1.1875
+  response: 612F105624536FFA1

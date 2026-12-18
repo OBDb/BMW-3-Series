@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_INT_MANIFOLD_P_P: 100.86719
+  response: 612F1056257CA64DE

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_DYNAMIC_WIDE_RANGE: 0.84424
   response: 612F1056258300D82
+- expected_values:
+    3SERIES_DYNAMIC_WIDE_RANGE: 0.97949
+  response: 612F1056258300FAC

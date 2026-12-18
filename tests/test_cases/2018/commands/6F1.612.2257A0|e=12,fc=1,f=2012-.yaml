@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_REFERENCE_TQ_MIS: 4.68597
   response: 612F1056257A00BFF
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 5.14679
+  response: 612F1056257A00D2D

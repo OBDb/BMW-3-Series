@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_DIST_STARTING: 40.356
   response: 612F10562460E8911
+- expected_values:
+    3SERIES_DIST_STARTING: 40.908
+  response: 612F10562460E899B

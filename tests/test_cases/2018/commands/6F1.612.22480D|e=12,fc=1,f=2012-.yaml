@@ -4,5 +4,8 @@ test_cases:
     3SERIES_ROAD_LONGITUDINAL: 0
   response: 612F10562480D0500
 - expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.05
+  response: 612F10562480D0501
+- expected_values:
     3SERIES_ROAD_LONGITUDINAL: 0.1
   response: 612F10562480D0502

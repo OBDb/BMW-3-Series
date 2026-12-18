@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_TERMINAL_V_ELEC: 13.28
   response: 612F1056258AC0530
+- expected_values:
+    3SERIES_TERMINAL_V_ELEC: 13.37
+  response: 612F1056258AC0539

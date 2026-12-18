@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_TGT_AIR_MASS_FLOW: 17.3
   response: 612F1056257A100AD
+- expected_values:
+    3SERIES_TGT_AIR_MASS_FLOW: 19.7
+  response: 612F1056257A100C5

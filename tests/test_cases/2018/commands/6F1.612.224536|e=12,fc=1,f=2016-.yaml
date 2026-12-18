@@ -4,5 +4,8 @@ test_cases:
     3SERIES_BOOST_P_CTRL_DIFF_1: 0.7375
   response: 612F105624536003B
 - expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: 0.95
+  response: 612F105624536004C
+- expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: 1.0875
   response: 612F1056245360057

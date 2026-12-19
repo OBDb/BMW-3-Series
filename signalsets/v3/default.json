@@ -228,7 +228,7 @@
   "signals": [
     {"id": "3SERIES_FUEL_CONS_SINCE_LAST", "path": "Engine", "fmt": { "len": 32, "max": 524287, "div": 8192, "unit": "scalar" }, "name": "Fuel consumption since the last oil change"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014], "from": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_KILOMETERS_OIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Kilometers of oil"}
   ]},
@@ -1956,7 +1956,7 @@
   "signals": [
     {"id": "3SERIES_ECT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5807"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2018, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "5807"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_FACTOR_LAMBDA_CTRL_1", "path": "Engine", "fmt": { "len": 16, "max": 2, "div": 32767, "unit": "scalar" }, "name": "Factor from lambda control adaptation for bank 1"}
   ]},
@@ -2452,7 +2452,7 @@
   "signals": [
     {"id": "3SERIES_NUM_RECOGNIZED_VVT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of recognized VVT position control error warnings, irreversible"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A5"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2018, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A5"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_NUM_DETECTED_VVT_POS_CTRL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control error warnings, reversible"}
   ]},
@@ -2460,7 +2460,7 @@
   "signals": [
     {"id": "3SERIES_REL_ECCENTRIC_ANG", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Relative eccentric angle"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A7"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2018, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "58A7"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_SHUTDOWN_TIME_REL", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "minutes" }, "name": "Shutdown time from relative minute counter until engine start"}
   ]},
@@ -2876,11 +2876,11 @@
   "signals": [
     {"id": "3SERIES_AVG_CAM_ROT_ANG", "path": "Engine", "fmt": { "len": 32, "max": 47185919, "min": -47185920, "mul": 45, "div": 2048, "sign": true, "unit": "degrees" }, "name": "Average camshaft rotation angle"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59BE"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59BE"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_EXH_CAM_ANGULAR", "path": "Engine", "fmt": { "len": 32, "max": 47185919, "min": -47185920, "mul": 45, "div": 2048, "sign": true, "unit": "degrees" }, "name": "Exhaust camshaft angular offset, fine adaptation"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59BF"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2017, "years": [2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "59BF"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "years": [2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_INT_CAM_ANGULAR", "path": "Engine", "fmt": { "len": 16, "max": 719, "min": -720, "mul": 45, "div": 2048, "sign": true, "unit": "degrees" }, "name": "Intake camshaft angular offset, reference adaptation"}
   ]},

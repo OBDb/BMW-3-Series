@@ -14,4 +14,7 @@ test_cases:
   response: 612F1056258161000
 - expected_values:
     3SERIES_LAMBDA_SETPOINT: 2
+  response: 612F10562581642F1
+- expected_values:
+    3SERIES_LAMBDA_SETPOINT: 2
   response: 612F105625816B921

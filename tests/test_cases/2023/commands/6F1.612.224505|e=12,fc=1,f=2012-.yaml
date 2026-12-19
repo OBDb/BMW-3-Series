@@ -1,8 +1,14 @@
 command_id: 6F1.612.224505|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -58.5
+  response: 612F105624505E2C0
+- expected_values:
     3SERIES_INT_CAM_TIM_TGT_ANG: -57.70312
   response: 612F105624505E326
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -56.90625
+  response: 612F105624505E38C
 - expected_values:
     3SERIES_INT_CAM_TIM_TGT_ANG: -56.10156
   response: 612F105624505E3F3

@@ -10,11 +10,17 @@ test_cases:
     3SERIES_ROAD_LONGITUDINAL: 0.1
   response: 612F10562480D0502
 - expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.45
+  response: 612F10562480D0509
+- expected_values:
     3SERIES_ROAD_LONGITUDINAL: 0.6
   response: 612F10562480D050C
 - expected_values:
     3SERIES_ROAD_LONGITUDINAL: 0.8
   response: 612F10562480D0510
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.9
+  response: 612F10562480D0512
 - expected_values:
     3SERIES_ROAD_LONGITUDINAL: 1.45
   response: 612F10562480D051D

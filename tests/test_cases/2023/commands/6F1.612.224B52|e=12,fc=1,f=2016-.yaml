@@ -4,29 +4,8 @@ test_cases:
     3SERIES_CYL_SPECIFIC_ANGULAR_3: 0
   response: 612F105624B520000
 - expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: 0.125
-  response: 612F105624B520002
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: 0.1875
-  response: 612F105624B520003
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: 0.3125
-  response: 612F105624B520005
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: 2.3125
-  response: 612F105624B520025
-- expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_3: -7.5625
   response: 612F105624B52FF87
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: -4.25
-  response: 612F105624B52FFBC
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: -3.1875
-  response: 612F105624B52FFCD
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_3: -1.5625
-  response: 612F105624B52FFE7
 - expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_3: -0.5
   response: 612F105624B52FFF8

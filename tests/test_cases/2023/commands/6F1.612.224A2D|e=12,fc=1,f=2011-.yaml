@@ -7,26 +7,8 @@ test_cases:
     3SERIES_MAP: 35.95312
   response: 612F105624A2D11FA
 - expected_values:
-    3SERIES_MAP: 37.24219
-  response: 612F105624A2D129F
-- expected_values:
     3SERIES_MAP: 38.07812
   response: 612F105624A2D130A
-- expected_values:
-    3SERIES_MAP: 39.55469
-  response: 612F105624A2D13C7
-- expected_values:
-    3SERIES_MAP: 90.92188
-  response: 612F105624A2D2D76
-- expected_values:
-    3SERIES_MAP: 92.82031
-  response: 612F105624A2D2E69
-- expected_values:
-    3SERIES_MAP: 94.79688
-  response: 612F105624A2D2F66
-- expected_values:
-    3SERIES_MAP: 95.3125
-  response: 612F105624A2D2FA8
 - expected_values:
     3SERIES_MAP: 116.08594
   response: 612F105624A2D3A0B

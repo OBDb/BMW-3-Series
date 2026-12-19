@@ -2148,7 +2148,7 @@
   "signals": [
     {"id": "3SERIES_BAT_V_RECORDED_ANALOG", "path": "Transmission", "fmt": { "len": 8, "max": 24.02, "mul": 471, "div": 5000, "unit": "volts" }, "name": "Battery voltage recorded by the analog-to-digital converter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583D"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2018, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "583D"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_OP_HOURS_CNT_12", "path": "Engine", "fmt": { "len": 16, "max": 393210, "mul": 6, "unit": "minutes" }, "name": "Operating hours counter"}
   ]},
@@ -2424,7 +2424,7 @@
   "signals": [
     {"id": "3SERIES_DUTY_ZERO_GEAR_SENS", "path": "Transmission", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "percent" }, "name": "Duty cycle zero gear sensor"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589D"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2018, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "589D"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_NUM_DETECTED_VVT_POS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Number of detected VVT position control errors"}
   ]},

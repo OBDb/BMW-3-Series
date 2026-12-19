@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     3SERIES_AAT_30_DEGREES_39: 54.16412
   response: 612F105624AFD8AA9
+- expected_values:
+    3SERIES_AAT_30_DEGREES_39: 54.16565
+  response: 612F105624AFD8AAA

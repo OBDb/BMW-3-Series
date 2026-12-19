@@ -4,6 +4,12 @@ test_cases:
     3SERIES_V_THROTTLE_VLV_1: 0.5542
   response: 612F10562584E01C6
 - expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.63965
+  response: 612F10562584E020C
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.65552
+  response: 612F10562584E0219
+- expected_values:
     3SERIES_V_THROTTLE_VLV_1: 0.67261
   response: 612F10562584E0227
 - expected_values:

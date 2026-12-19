@@ -4,29 +4,5 @@ test_cases:
     3SERIES_FILTERED_SPARK_1: 1.268
   response: 612F1056258E504F4
 - expected_values:
-    3SERIES_FILTERED_SPARK_1: 1.353
-  response: 612F1056258E50549
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 1.62
-  response: 612F1056258E50654
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 2.63
-  response: 612F1056258E50A46
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 2.641
-  response: 612F1056258E50A51
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 2.666
-  response: 612F1056258E50A6A
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 2.797
-  response: 612F1056258E50AED
-- expected_values:
     3SERIES_FILTERED_SPARK_1: 2.819
   response: 612F1056258E50B03
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 2.906
-  response: 612F1056258E50B5A
-- expected_values:
-    3SERIES_FILTERED_SPARK_1: 3.026
-  response: 612F1056258E50BD2

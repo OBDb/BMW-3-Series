@@ -4,29 +4,8 @@ test_cases:
     3SERIES_INT_CAM_ADJUSTER_1: 35.87646
   response: 612F1056257FB2DEC
 - expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 36.34644
-  response: 612F1056257FB2E86
-- expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 36.91711
-  response: 612F1056257FB2F41
-- expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 38.21411
-  response: 612F1056257FB30EA
-- expected_values:
     3SERIES_INT_CAM_ADJUSTER_1: 39.86206
   response: 612F1056257FB3306
-- expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 39.99023
-  response: 612F1056257FB3330
-- expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 43.22205
-  response: 612F1056257FB3753
-- expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 43.93921
-  response: 612F1056257FB383E
-- expected_values:
-    3SERIES_INT_CAM_ADJUSTER_1: 44.77844
-  response: 612F1056257FB3951
 - expected_values:
     3SERIES_INT_CAM_ADJUSTER_1: 47.86682
   response: 612F1056257FB3D45

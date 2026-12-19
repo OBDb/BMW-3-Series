@@ -4,29 +4,8 @@ test_cases:
     3SERIES_FILTERED_FUEL_FLOW: 1.85
   response: 612F10562561800B9
 - expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 1.97
-  response: 612F10562561800C5
-- expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 2.11
-  response: 612F10562561800D3
-- expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 2.21
-  response: 612F10562561800DD
-- expected_values:
     3SERIES_FILTERED_FUEL_FLOW: 2.35
   response: 612F10562561800EB
 - expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 2.66
-  response: 612F105625618010A
-- expected_values:
     3SERIES_FILTERED_FUEL_FLOW: 5.12
   response: 612F1056256180200
-- expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 5.17
-  response: 612F1056256180205
-- expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 6.23
-  response: 612F105625618026F
-- expected_values:
-    3SERIES_FILTERED_FUEL_FLOW: 6.61
-  response: 612F1056256180295

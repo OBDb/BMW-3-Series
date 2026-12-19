@@ -35,3 +35,13 @@ test_cases:
   response: |-
     612F1100762558E0002
     612F1219108FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168209
+  response: |-
+    612F1100762558E0002
+    612F1219111FFFFFFFF
+- expected_values:
+    3SERIES_ODO_DME: 168214
+  response: |-
+    612F1100762558E0002
+    612F1219116FFFFFFFF

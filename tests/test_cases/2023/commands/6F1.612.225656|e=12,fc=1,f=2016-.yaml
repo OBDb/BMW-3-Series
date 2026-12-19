@@ -19,6 +19,12 @@ test_cases:
     3SERIES_FUEL_VOLUME_FLOW: 0.3719
   response: 612F1056256560138
 - expected_values:
+    3SERIES_FUEL_VOLUME_FLOW: 0.72712
+  response: 612F1056256560262
+- expected_values:
+    3SERIES_FUEL_VOLUME_FLOW: 1.10379
+  response: 612F105625656039E
+- expected_values:
     3SERIES_FUEL_VOLUME_FLOW: 1.43994
   response: 612F10562565604B8
 - expected_values:

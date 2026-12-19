@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     3SERIES_EOT_6F1: 101
   response: 612F10562440200CA
+- expected_values:
+    3SERIES_EOT_6F1: 102
+  response: 612F10562440200CC

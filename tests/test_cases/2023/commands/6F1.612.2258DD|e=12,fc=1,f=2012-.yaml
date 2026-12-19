@@ -4,23 +4,8 @@ test_cases:
     3SERIES_BOOST_P_RAW: 97.27344
   response: 612F1056258DD30A3
 - expected_values:
-    3SERIES_BOOST_P_RAW: 97.3125
-  response: 612F1056258DD30A8
-- expected_values:
-    3SERIES_BOOST_P_RAW: 97.35156
-  response: 612F1056258DD30AD
-- expected_values:
-    3SERIES_BOOST_P_RAW: 99.41406
-  response: 612F1056258DD31B5
-- expected_values:
-    3SERIES_BOOST_P_RAW: 101.47656
-  response: 612F1056258DD32BD
-- expected_values:
-    3SERIES_BOOST_P_RAW: 101.71094
-  response: 612F1056258DD32DB
-- expected_values:
-    3SERIES_BOOST_P_RAW: 108.375
-  response: 612F1056258DD3630
+    3SERIES_BOOST_P_RAW: 110.03906
+  response: 612F1056258DD3705
 - expected_values:
     3SERIES_BOOST_P_RAW: 111.77344
   response: 612F1056258DD37E3

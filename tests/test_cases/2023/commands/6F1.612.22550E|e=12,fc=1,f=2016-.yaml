@@ -30,3 +30,8 @@ test_cases:
   response: |-
     612F1100762550E1C60
     612F121A8AAFFFFFFFF
+- expected_values:
+    3SERIES_INJ_CNT_CURRENT: 476122109
+  response: |-
+    612F1100762550E1C61
+    612F1210BFDFFFFFFFF

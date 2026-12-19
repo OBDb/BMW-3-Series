@@ -4,26 +4,8 @@ test_cases:
     3SERIES_DUTY_LAMBDA_PROBE: 0
   response: 612F1056258270000
 - expected_values:
-    3SERIES_DUTY_LAMBDA_PROBE: 23.62366
-  response: 612F1056258271E3D
-- expected_values:
-    3SERIES_DUTY_LAMBDA_PROBE: 24.53308
-  response: 612F1056258271F67
-- expected_values:
-    3SERIES_DUTY_LAMBDA_PROBE: 24.69177
-  response: 612F1056258271F9B
-- expected_values:
     3SERIES_DUTY_LAMBDA_PROBE: 24.80469
   response: 612F1056258271FC0
 - expected_values:
-    3SERIES_DUTY_LAMBDA_PROBE: 25.12817
-  response: 612F105625827202A
-- expected_values:
     3SERIES_DUTY_LAMBDA_PROBE: 32.33032
   response: 612F1056258272962
-- expected_values:
-    3SERIES_DUTY_LAMBDA_PROBE: 32.33948
-  response: 612F1056258272965
-- expected_values:
-    3SERIES_DUTY_LAMBDA_PROBE: 32.37305
-  response: 612F1056258272970

@@ -4,29 +4,11 @@ test_cases:
     3SERIES_DES_TRANS_INPUT_TQ: 0.8
   response: 612F1056257000008
 - expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: 0.9
-  response: 612F1056257000009
-- expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: 1
-  response: 612F105625700000A
-- expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: 1.7
-  response: 612F1056257000011
-- expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: 2
-  response: 612F1056257000014
-- expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: 97.3
-  response: 612F10562570003CD
-- expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: 135.1
-  response: 612F1056257000547
-- expected_values:
     3SERIES_DES_TRANS_INPUT_TQ: 154.3
   response: 612F1056257000607
 - expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: -52.4
-  response: 612F105625700FDF4
+    3SERIES_DES_TRANS_INPUT_TQ: -51.4
+  response: 612F105625700FDFE
 - expected_values:
-    3SERIES_DES_TRANS_INPUT_TQ: -30.3
-  response: 612F105625700FED1
+    3SERIES_DES_TRANS_INPUT_TQ: -43.2
+  response: 612F105625700FE50

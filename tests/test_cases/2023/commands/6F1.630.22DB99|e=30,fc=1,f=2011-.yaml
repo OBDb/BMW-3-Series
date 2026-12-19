@@ -4,6 +4,9 @@ test_cases:
     3SERIES_STEER_TQ: 0.17188
   response: 630F10662DB99001600
 - expected_values:
+    3SERIES_STEER_TQ: 0.28125
+  response: 630F10662DB99002400
+- expected_values:
     3SERIES_STEER_TQ: 0.28906
   response: 630F10662DB99002500
 - expected_values:

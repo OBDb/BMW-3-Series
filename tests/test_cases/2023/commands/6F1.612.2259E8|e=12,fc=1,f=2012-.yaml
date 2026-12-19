@@ -4,29 +4,8 @@ test_cases:
     3SERIES_RAIL_P_SENS_V_MEAN: 1.66382
   response: 612F1056259E8154C
 - expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 1.66626
-  response: 612F1056259E81554
-- expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 1.66748
-  response: 612F1056259E81558
-- expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 1.68213
-  response: 612F1056259E81588
-- expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 1.68823
-  response: 612F1056259E8159C
-- expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 1.68945
-  response: 612F1056259E815A0
-- expected_values:
     3SERIES_RAIL_P_SENS_V_MEAN: 1.69189
   response: 612F1056259E815A8
 - expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 2.68433
-  response: 612F1056259E8225C
-- expected_values:
     3SERIES_RAIL_P_SENS_V_MEAN: 3.98926
   response: 612F1056259E83310
-- expected_values:
-    3SERIES_RAIL_P_SENS_V_MEAN: 4.00513
-  response: 612F1056259E83344

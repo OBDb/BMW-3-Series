@@ -16,8 +16,14 @@ test_cases:
     3SERIES_TGT_ECCENTRIC_ANG: 63.2
   response: 612F1056255620278
 - expected_values:
+    3SERIES_TGT_ECCENTRIC_ANG: 155.4
+  response: 612F1056255620612
+- expected_values:
     3SERIES_TGT_ECCENTRIC_ANG: 166.6
   response: 612F1056255620682
+- expected_values:
+    3SERIES_TGT_ECCENTRIC_ANG: 171.8
+  response: 612F10562556206B6
 - expected_values:
     3SERIES_TGT_ECCENTRIC_ANG: 191.1
   response: 612F1056255620777

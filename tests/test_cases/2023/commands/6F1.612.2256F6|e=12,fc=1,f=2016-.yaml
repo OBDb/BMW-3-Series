@@ -4,26 +4,8 @@ test_cases:
     3SERIES_CELL_V_CELL_5: 2.186
   response: 612F1056256F6088A
 - expected_values:
-    3SERIES_CELL_V_CELL_5: 2.188
-  response: 612F1056256F6088C
+    3SERIES_CELL_V_CELL_5: 2.282
+  response: 612F1056256F608EA
 - expected_values:
-    3SERIES_CELL_V_CELL_5: 2.191
-  response: 612F1056256F6088F
-- expected_values:
-    3SERIES_CELL_V_CELL_5: 2.229
-  response: 612F1056256F608B5
-- expected_values:
-    3SERIES_CELL_V_CELL_5: 2.251
-  response: 612F1056256F608CB
-- expected_values:
-    3SERIES_CELL_V_CELL_5: 2.259
-  response: 612F1056256F608D3
-- expected_values:
-    3SERIES_CELL_V_CELL_5: 2.393
-  response: 612F1056256F60959
-- expected_values:
-    3SERIES_CELL_V_CELL_5: 2.425
-  response: 612F1056256F60979
-- expected_values:
-    3SERIES_CELL_V_CELL_5: 2.427
-  response: 612F1056256F6097B
+    3SERIES_CELL_V_CELL_5: 2.307
+  response: 612F1056256F60903

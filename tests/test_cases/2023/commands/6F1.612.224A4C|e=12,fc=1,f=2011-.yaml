@@ -4,29 +4,8 @@ test_cases:
     3SERIES_IGN_TIMING_3: 0
   response: 612F105624A4C0000
 - expected_values:
-    3SERIES_IGN_TIMING_3: 0.4
-  response: 612F105624A4C0004
-- expected_values:
-    3SERIES_IGN_TIMING_3: 1.2
-  response: 612F105624A4C000C
-- expected_values:
-    3SERIES_IGN_TIMING_3: 1.6
-  response: 612F105624A4C0010
-- expected_values:
-    3SERIES_IGN_TIMING_3: 2.6
-  response: 612F105624A4C001A
-- expected_values:
-    3SERIES_IGN_TIMING_3: 4
-  response: 612F105624A4C0028
-- expected_values:
-    3SERIES_IGN_TIMING_3: 8.2
-  response: 612F105624A4C0052
-- expected_values:
     3SERIES_IGN_TIMING_3: 23.5
   response: 612F105624A4C00EB
 - expected_values:
-    3SERIES_IGN_TIMING_3: 36
-  response: 612F105624A4C0168
-- expected_values:
-    3SERIES_IGN_TIMING_3: -6.5
-  response: 612F105624A4CFFBF
+    3SERIES_IGN_TIMING_3: -7.5
+  response: 612F105624A4CFFB5

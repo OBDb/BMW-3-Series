@@ -13,6 +13,9 @@ test_cases:
     3SERIES_COORDINATED_TGT_TQ: 60
   response: 612F105625531003C
 - expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 175
+  response: 612F10562553100AF
+- expected_values:
     3SERIES_COORDINATED_TGT_TQ: 246
   response: 612F10562553100F6
 - expected_values:
@@ -24,3 +27,6 @@ test_cases:
 - expected_values:
     3SERIES_COORDINATED_TGT_TQ: -50
   response: 612F105625531FFCE
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: -41
+  response: 612F105625531FFD7

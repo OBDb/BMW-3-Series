@@ -4,26 +4,8 @@ test_cases:
     3SERIES_INT_MANIFOLD_P_P: 33.00781
   response: 612F1056257CA2102
 - expected_values:
-    3SERIES_INT_MANIFOLD_P_P: 36.60938
-  response: 612F1056257CA249C
-- expected_values:
-    3SERIES_INT_MANIFOLD_P_P: 37.42969
-  response: 612F1056257CA256E
-- expected_values:
-    3SERIES_INT_MANIFOLD_P_P: 46.1875
-  response: 612F1056257CA2E30
-- expected_values:
-    3SERIES_INT_MANIFOLD_P_P: 90.26562
-  response: 612F1056257CA5A44
-- expected_values:
     3SERIES_INT_MANIFOLD_P_P: 94.69531
   response: 612F1056257CA5EB2
-- expected_values:
-    3SERIES_INT_MANIFOLD_P_P: 95.33594
-  response: 612F1056257CA5F56
-- expected_values:
-    3SERIES_INT_MANIFOLD_P_P: 100.28125
-  response: 612F1056257CA6448
 - expected_values:
     3SERIES_INT_MANIFOLD_P_P: 108.25781
   response: 612F1056257CA6C42

@@ -4,26 +4,8 @@ test_cases:
     3SERIES_RAW_ELEC_WASTEGATE: 1.4873
   response: 612F10562465405F3
 - expected_values:
-    3SERIES_RAW_ELEC_WASTEGATE: 1.60547
-  response: 612F105624654066C
-- expected_values:
-    3SERIES_RAW_ELEC_WASTEGATE: 1.62012
-  response: 612F105624654067B
-- expected_values:
-    3SERIES_RAW_ELEC_WASTEGATE: 1.65625
-  response: 612F10562465406A0
-- expected_values:
-    3SERIES_RAW_ELEC_WASTEGATE: 1.7373
-  response: 612F10562465406F3
-- expected_values:
     3SERIES_RAW_ELEC_WASTEGATE: 1.75195
   response: 612F1056246540702
-- expected_values:
-    3SERIES_RAW_ELEC_WASTEGATE: 1.75879
-  response: 612F1056246540709
-- expected_values:
-    3SERIES_RAW_ELEC_WASTEGATE: 1.8252
-  response: 612F105624654074D
 - expected_values:
     3SERIES_RAW_ELEC_WASTEGATE: 3.24023
   response: 612F1056246540CF6

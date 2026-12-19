@@ -19,8 +19,14 @@ test_cases:
     3SERIES_LOAD: 32.25
   response: 612F1046258132B
 - expected_values:
+    3SERIES_LOAD: 39.75
+  response: 612F10462581335
+- expected_values:
     3SERIES_LOAD: 58.5
   response: 612F1046258134E
+- expected_values:
+    3SERIES_LOAD: 70.5
+  response: 612F1046258135E
 - expected_values:
     3SERIES_LOAD: 103.5
   response: 612F1046258138A

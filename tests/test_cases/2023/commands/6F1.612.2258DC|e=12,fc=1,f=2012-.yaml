@@ -4,6 +4,9 @@ test_cases:
     3SERIES_INTERVAL_CNT: 192
   response: 612F1056258DC00C0
 - expected_values:
+    3SERIES_INTERVAL_CNT: 778
+  response: 612F1056258DC030A
+- expected_values:
     3SERIES_INTERVAL_CNT: 1023
   response: 612F1056258DC03FF
 - expected_values:

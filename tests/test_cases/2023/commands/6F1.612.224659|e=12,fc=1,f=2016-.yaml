@@ -4,6 +4,9 @@ test_cases:
     3SERIES_ELEC_WASTEGATE_TGT: 0
   response: 612F1056246590000
 - expected_values:
+    3SERIES_ELEC_WASTEGATE_TGT: 0.28027
+  response: 612F105624659011F
+- expected_values:
     3SERIES_ELEC_WASTEGATE_TGT: 0.55957
   response: 612F105624659023D
 - expected_values:
@@ -12,6 +15,9 @@ test_cases:
 - expected_values:
     3SERIES_ELEC_WASTEGATE_TGT: 3.30957
   response: 612F1056246590D3D
+- expected_values:
+    3SERIES_ELEC_WASTEGATE_TGT: 3.31738
+  response: 612F1056246590D45
 - expected_values:
     3SERIES_ELEC_WASTEGATE_TGT: 3.53906
   response: 612F1056246590E28

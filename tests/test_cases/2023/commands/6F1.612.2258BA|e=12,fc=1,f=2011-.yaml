@@ -4,24 +4,6 @@ test_cases:
     3SERIES_CRANK_TQ: 0
   response: 612F1056258BA0000
 - expected_values:
-    3SERIES_CRANK_TQ: 37.5
-  response: 612F1056258BA0177
-- expected_values:
-    3SERIES_CRANK_TQ: 49.2
-  response: 612F1056258BA01EC
-- expected_values:
-    3SERIES_CRANK_TQ: 50.7
-  response: 612F1056258BA01FB
-- expected_values:
-    3SERIES_CRANK_TQ: 52.9
-  response: 612F1056258BA0211
-- expected_values:
-    3SERIES_CRANK_TQ: 83.9
-  response: 612F1056258BA0347
-- expected_values:
-    3SERIES_CRANK_TQ: 141.7
-  response: 612F1056258BA0589
-- expected_values:
     3SERIES_CRANK_TQ: 176.7
   response: 612F1056258BA06E7
 - expected_values:

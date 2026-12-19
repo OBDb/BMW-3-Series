@@ -13,6 +13,12 @@ test_cases:
     3SERIES_TGT_WHL_TQ_ACCEL: 141
   response: 612F10562553B008D
 - expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 238
+  response: 612F10562553B00EE
+- expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 248
+  response: 612F10562553B00F8
+- expected_values:
     3SERIES_TGT_WHL_TQ_ACCEL: 495
   response: 612F10562553B01EF
 - expected_values:

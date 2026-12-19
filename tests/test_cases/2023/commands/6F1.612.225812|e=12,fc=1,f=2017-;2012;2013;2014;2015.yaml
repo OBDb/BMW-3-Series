@@ -19,8 +19,14 @@ test_cases:
     3SERIES_AIR_MASS_METER_FLOW: 12.4
   response: 612F105625812007C
 - expected_values:
+    3SERIES_AIR_MASS_METER_FLOW: 70.4
+  response: 612F10562581202C0
+- expected_values:
     3SERIES_AIR_MASS_METER_FLOW: 94.7
   response: 612F10562581203B3
 - expected_values:
     3SERIES_AIR_MASS_METER_FLOW: 106.6
   response: 612F105625812042A
+- expected_values:
+    3SERIES_AIR_MASS_METER_FLOW: 117.1
+  response: 612F1056258120493

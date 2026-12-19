@@ -19,5 +19,8 @@ test_cases:
     3SERIES_VSS_FRONT_OR_REAR: 110.71875
   response: 612F1056259EB375C
 - expected_values:
+    3SERIES_VSS_FRONT_OR_REAR: 110.9375
+  response: 612F1056259EB3778
+- expected_values:
     3SERIES_VSS_FRONT_OR_REAR: 119.5625
   response: 612F1056259EB3BC8

@@ -4,6 +4,9 @@ test_cases:
     3SERIES_SUP_V: 13.2
   response: 612F1056256080084
 - expected_values:
+    3SERIES_SUP_V: 13.3
+  response: 612F1056256080085
+- expected_values:
     3SERIES_SUP_V: 13.4
   response: 612F1056256080086
 - expected_values:

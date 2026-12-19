@@ -7,6 +7,12 @@ test_cases:
     3SERIES_TGT_EXH_SPREAD: 90.9
   response: 612F10562452A038D
 - expected_values:
+    3SERIES_TGT_EXH_SPREAD: 92.4
+  response: 612F10562452A039C
+- expected_values:
+    3SERIES_TGT_EXH_SPREAD: 110.5
+  response: 612F10562452A0451
+- expected_values:
     3SERIES_TGT_EXH_SPREAD: 115.2
   response: 612F10562452A0480
 - expected_values:

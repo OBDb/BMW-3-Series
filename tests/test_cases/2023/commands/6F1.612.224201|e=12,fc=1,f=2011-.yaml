@@ -4,26 +4,11 @@ test_cases:
     3SERIES_BARO: 97.50391
   response: 612F1056242016181
 - expected_values:
-    3SERIES_BARO: 97.50781
-  response: 612F1056242016182
-- expected_values:
-    3SERIES_BARO: 97.52734
-  response: 612F1056242016187
-- expected_values:
-    3SERIES_BARO: 98.34375
-  response: 612F1056242016258
-- expected_values:
     3SERIES_BARO: 98.67578
   response: 612F10562420162AD
 - expected_values:
     3SERIES_BARO: 99.04688
   response: 612F105624201630C
 - expected_values:
-    3SERIES_BARO: 99.25781
-  response: 612F1056242016342
-- expected_values:
-    3SERIES_BARO: 100.10938
-  response: 612F105624201641C
-- expected_values:
-    3SERIES_BARO: 100.42578
-  response: 612F105624201646D
+    3SERIES_BARO: 101.10547
+  response: 612F105624201651B

@@ -7,5 +7,8 @@ test_cases:
     3SERIES_CURRENT_STAT_ELEC: 21243
   response: 612F10562584A52FB
 - expected_values:
+    3SERIES_CURRENT_STAT_ELEC: 21497
+  response: 612F10562584A53F9
+- expected_values:
     3SERIES_CURRENT_STAT_ELEC: 54265
   response: 612F10562584AD3F9

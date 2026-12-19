@@ -4,26 +4,8 @@ test_cases:
     3SERIES_REL_ECCENTRIC_ANG: -224
   response: 612F1056258A6F740
 - expected_values:
-    3SERIES_REL_ECCENTRIC_ANG: -221.7
-  response: 612F1056258A6F757
-- expected_values:
-    3SERIES_REL_ECCENTRIC_ANG: -221.1
-  response: 612F1056258A6F75D
-- expected_values:
     3SERIES_REL_ECCENTRIC_ANG: -211
   response: 612F1056258A6F7C2
-- expected_values:
-    3SERIES_REL_ECCENTRIC_ANG: -191.3
-  response: 612F1056258A6F887
-- expected_values:
-    3SERIES_REL_ECCENTRIC_ANG: -191.1
-  response: 612F1056258A6F889
-- expected_values:
-    3SERIES_REL_ECCENTRIC_ANG: -148
-  response: 612F1056258A6FA38
-- expected_values:
-    3SERIES_REL_ECCENTRIC_ANG: -68.7
-  response: 612F1056258A6FD51
 - expected_values:
     3SERIES_REL_ECCENTRIC_ANG: -22
   response: 612F1056258A6FF24

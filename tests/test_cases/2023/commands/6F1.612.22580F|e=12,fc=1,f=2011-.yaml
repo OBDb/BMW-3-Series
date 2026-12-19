@@ -4,26 +4,5 @@ test_cases:
     3SERIES_IAT_DME: 18
   response: 612F10462580F58
 - expected_values:
-    3SERIES_IAT_DME: 18.75
-  response: 612F10462580F59
-- expected_values:
-    3SERIES_IAT_DME: 19.5
-  response: 612F10462580F5A
-- expected_values:
-    3SERIES_IAT_DME: 20.25
-  response: 612F10462580F5B
-- expected_values:
-    3SERIES_IAT_DME: 27
-  response: 612F10462580F64
-- expected_values:
-    3SERIES_IAT_DME: 29.25
-  response: 612F10462580F67
-- expected_values:
-    3SERIES_IAT_DME: 39.75
-  response: 612F10462580F75
-- expected_values:
-    3SERIES_IAT_DME: 42.75
-  response: 612F10462580F79
-- expected_values:
-    3SERIES_IAT_DME: 45
-  response: 612F10462580F7C
+    3SERIES_IAT_DME: 48.75
+  response: 612F10462580F81

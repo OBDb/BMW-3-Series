@@ -13,6 +13,9 @@ test_cases:
     3SERIES_OIL_TEMP: 708.85
   response: 612F105624506265C
 - expected_values:
+    3SERIES_OIL_TEMP: 828.35
+  response: 612F1056245062B07
+- expected_values:
     3SERIES_OIL_TEMP: 899.85
   response: 612F1056245062DD2
 - expected_values:
@@ -21,6 +24,9 @@ test_cases:
 - expected_values:
     3SERIES_OIL_TEMP: 1698.05
   response: 612F1056245064D00
+- expected_values:
+    3SERIES_OIL_TEMP: 1702.55
+  response: 612F1056245064D2D
 - expected_values:
     3SERIES_OIL_TEMP: 2542.45
   response: 612F1056245066DFC

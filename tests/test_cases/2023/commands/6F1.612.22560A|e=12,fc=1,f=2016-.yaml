@@ -4,26 +4,5 @@ test_cases:
     3SERIES_T_ON_ELECTRONICS: 17
   response: 612F10562560A0043
 - expected_values:
-    3SERIES_T_ON_ELECTRONICS: 20
-  response: 612F10562560A0046
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 22
-  response: 612F10562560A0048
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 37
-  response: 612F10562560A0057
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 45
-  response: 612F10562560A005F
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 73
-  response: 612F10562560A007B
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 79
-  response: 612F10562560A0081
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 84
-  response: 612F10562560A0086
-- expected_values:
-    3SERIES_T_ON_ELECTRONICS: 85
-  response: 612F10562560A0087
+    3SERIES_T_ON_ELECTRONICS: 88
+  response: 612F10562560A008A

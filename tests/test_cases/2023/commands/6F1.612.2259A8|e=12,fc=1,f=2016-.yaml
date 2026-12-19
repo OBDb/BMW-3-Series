@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_CURRENT_T_ENERGY: 12
   response: 612F1046259A88A
+- expected_values:
+    3SERIES_CURRENT_T_ENERGY: 13
+  response: 612F1046259A88B

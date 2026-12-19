@@ -4,29 +4,8 @@ test_cases:
     3SERIES_V_REQUIREMENT_12V: 12.893
   response: 612F105625421325D
 - expected_values:
-    3SERIES_V_REQUIREMENT_12V: 12.979
-  response: 612F10562542132B3
-- expected_values:
-    3SERIES_V_REQUIREMENT_12V: 12.987
-  response: 612F10562542132BB
-- expected_values:
     3SERIES_V_REQUIREMENT_12V: 13.044
   response: 612F10562542132F4
 - expected_values:
     3SERIES_V_REQUIREMENT_12V: 13.07
   response: 612F105625421330E
-- expected_values:
-    3SERIES_V_REQUIREMENT_12V: 13.12
-  response: 612F1056254213340
-- expected_values:
-    3SERIES_V_REQUIREMENT_12V: 13.238
-  response: 612F10562542133B6
-- expected_values:
-    3SERIES_V_REQUIREMENT_12V: 13.239
-  response: 612F10562542133B7
-- expected_values:
-    3SERIES_V_REQUIREMENT_12V: 13.247
-  response: 612F10562542133BF
-- expected_values:
-    3SERIES_V_REQUIREMENT_12V: 13.248
-  response: 612F10562542133C0

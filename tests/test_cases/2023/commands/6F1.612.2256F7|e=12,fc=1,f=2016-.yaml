@@ -1,29 +1,11 @@
 command_id: 6F1.612.2256F7|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    3SERIES_CELL_V_CELL_6: 2.19
-  response: 612F1056256F7088E
-- expected_values:
-    3SERIES_CELL_V_CELL_6: 2.191
-  response: 612F1056256F7088F
-- expected_values:
-    3SERIES_CELL_V_CELL_6: 2.195
-  response: 612F1056256F70893
-- expected_values:
-    3SERIES_CELL_V_CELL_6: 2.214
-  response: 612F1056256F708A6
+    3SERIES_CELL_V_CELL_6: 2.176
+  response: 612F1056256F70880
 - expected_values:
     3SERIES_CELL_V_CELL_6: 2.285
   response: 612F1056256F708ED
 - expected_values:
     3SERIES_CELL_V_CELL_6: 2.308
   response: 612F1056256F70904
-- expected_values:
-    3SERIES_CELL_V_CELL_6: 2.329
-  response: 612F1056256F70919
-- expected_values:
-    3SERIES_CELL_V_CELL_6: 2.365
-  response: 612F1056256F7093D
-- expected_values:
-    3SERIES_CELL_V_CELL_6: 2.373
-  response: 612F1056256F70945

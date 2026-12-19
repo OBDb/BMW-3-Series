@@ -4,26 +4,8 @@ test_cases:
     3SERIES_EGT_BEHIND_CAT: 295.15
   response: 612F1056258961633
 - expected_values:
-    3SERIES_EGT_BEHIND_CAT: 310.65
-  response: 612F10562589616CE
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 374.15
-  response: 612F1056258961949
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 481.15
-  response: 612F1056258961D77
-- expected_values:
     3SERIES_EGT_BEHIND_CAT: 545.35
   response: 612F1056258961FF9
 - expected_values:
-    3SERIES_EGT_BEHIND_CAT: 604.35
-  response: 612F1056258962247
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 620.85
-  response: 612F10562589622EC
-- expected_values:
     3SERIES_EGT_BEHIND_CAT: 700.65
   response: 612F105625896260A
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 701.75
-  response: 612F1056258962615

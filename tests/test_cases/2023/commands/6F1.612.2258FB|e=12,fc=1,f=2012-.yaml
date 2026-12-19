@@ -4,6 +4,9 @@ test_cases:
     3SERIES_DELTA_PROBE_OFFSET: -0.00467
   response: 612F1056258FBFF67
 - expected_values:
+    3SERIES_DELTA_PROBE_OFFSET: -0.00433
+  response: 612F1056258FBFF72
+- expected_values:
     3SERIES_DELTA_PROBE_OFFSET: -0.00208
   response: 612F1056258FBFFBC
 - expected_values:

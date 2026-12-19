@@ -13,6 +13,9 @@ test_cases:
     3SERIES_ENG_TQ_6F1: 82
   response: 618F10562442F0052
 - expected_values:
+    3SERIES_ENG_TQ_6F1: 120
+  response: 618F10562442F0078
+- expected_values:
     3SERIES_ENG_TQ_6F1: 194
   response: 618F10562442F00C2
 - expected_values:

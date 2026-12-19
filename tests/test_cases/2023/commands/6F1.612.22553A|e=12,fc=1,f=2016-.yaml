@@ -4,6 +4,9 @@ test_cases:
     3SERIES_ACCEL_PRIMARY_AXIS: 0
   response: 612F10562553A0000
 - expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: 0.07
+  response: 612F10562553A0046
+- expected_values:
     3SERIES_ACCEL_PRIMARY_AXIS: 0.072
   response: 612F10562553A0048
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     3SERIES_ACCEL_PRIMARY_AXIS: -0.229
   response: 612F10562553AFF1B
+- expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: -0.068
+  response: 612F10562553AFFBC

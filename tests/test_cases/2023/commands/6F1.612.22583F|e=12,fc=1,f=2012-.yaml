@@ -10,6 +10,9 @@ test_cases:
     3SERIES_THROTTLE_VLV_ANG_TGT_ON: 2.35294
   response: 612F10462583F06
 - expected_values:
+    3SERIES_THROTTLE_VLV_ANG_TGT_ON: 3.13725
+  response: 612F10462583F08
+- expected_values:
     3SERIES_THROTTLE_VLV_ANG_TGT_ON: 4.70588
   response: 612F10462583F0C
 - expected_values:

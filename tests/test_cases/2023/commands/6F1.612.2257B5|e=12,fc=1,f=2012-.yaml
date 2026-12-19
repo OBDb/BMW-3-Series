@@ -4,29 +4,11 @@ test_cases:
     3SERIES_GEN_SPD: 2162
   response: 612F1056257B50872
 - expected_values:
-    3SERIES_GEN_SPD: 2180
-  response: 612F1056257B50884
-- expected_values:
-    3SERIES_GEN_SPD: 2189
-  response: 612F1056257B5088D
-- expected_values:
-    3SERIES_GEN_SPD: 2213
-  response: 612F1056257B508A5
-- expected_values:
-    3SERIES_GEN_SPD: 3407
-  response: 612F1056257B50D4F
-- expected_values:
     3SERIES_GEN_SPD: 4541
   response: 612F1056257B511BD
 - expected_values:
     3SERIES_GEN_SPD: 4610
   response: 612F1056257B51202
-- expected_values:
-    3SERIES_GEN_SPD: 4876
-  response: 612F1056257B5130C
-- expected_values:
-    3SERIES_GEN_SPD: 5018
-  response: 612F1056257B5139A
 - expected_values:
     3SERIES_GEN_SPD: 5461
   response: 612F1056257B51555

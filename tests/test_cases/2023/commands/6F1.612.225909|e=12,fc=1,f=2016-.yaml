@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     3SERIES_MIN_FROZEN_SUP_V: 13.5
   response: 612F10462590987
+- expected_values:
+    3SERIES_MIN_FROZEN_SUP_V: 13.7
+  response: 612F10462590989
+- expected_values:
+    3SERIES_MIN_FROZEN_SUP_V: 13.8
+  response: 612F1046259098A

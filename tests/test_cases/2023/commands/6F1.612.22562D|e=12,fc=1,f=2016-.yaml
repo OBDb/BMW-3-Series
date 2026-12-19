@@ -19,5 +19,11 @@ test_cases:
     3SERIES_BASIC_ELECTRICAL: 31
   response: 612F10562562D001F
 - expected_values:
+    3SERIES_BASIC_ELECTRICAL: 164
+  response: 612F10562562D00A4
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL: 218
+  response: 612F10562562D00DA
+- expected_values:
     3SERIES_BASIC_ELECTRICAL: 226
   response: 612F10562562D00E2

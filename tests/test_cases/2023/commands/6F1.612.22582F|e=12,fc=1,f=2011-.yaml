@@ -4,29 +4,8 @@ test_cases:
     3SERIES_CAT_T: 294.55
   response: 612F10562582F162D
 - expected_values:
-    3SERIES_CAT_T: 320.25
-  response: 612F10562582F172E
-- expected_values:
-    3SERIES_CAT_T: 382.85
-  response: 612F10562582F19A0
-- expected_values:
-    3SERIES_CAT_T: 385.35
-  response: 612F10562582F19B9
-- expected_values:
-    3SERIES_CAT_T: 507.95
-  response: 612F10562582F1E83
-- expected_values:
-    3SERIES_CAT_T: 556.95
-  response: 612F10562582F206D
-- expected_values:
-    3SERIES_CAT_T: 605.95
-  response: 612F10562582F2257
-- expected_values:
-    3SERIES_CAT_T: 608.15
-  response: 612F10562582F226D
-- expected_values:
-    3SERIES_CAT_T: 681.85
-  response: 612F10562582F254E
+    3SERIES_CAT_T: 673.75
+  response: 612F10562582F24FD
 - expected_values:
     3SERIES_CAT_T: 702.15
   response: 612F10562582F2619

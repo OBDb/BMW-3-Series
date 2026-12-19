@@ -4,29 +4,8 @@ test_cases:
     3SERIES_ECT_DME: 37.95
   response: 612F1056258050C27
 - expected_values:
-    3SERIES_ECT_DME: 42.25
-  response: 612F1056258050C52
-- expected_values:
-    3SERIES_ECT_DME: 51.55
-  response: 612F1056258050CAF
-- expected_values:
     3SERIES_ECT_DME: 55.55
   response: 612F1056258050CD7
 - expected_values:
     3SERIES_ECT_DME: 88.25
   response: 612F1056258050E1E
-- expected_values:
-    3SERIES_ECT_DME: 98.65
-  response: 612F1056258050E86
-- expected_values:
-    3SERIES_ECT_DME: 102.45
-  response: 612F1056258050EAC
-- expected_values:
-    3SERIES_ECT_DME: 103.55
-  response: 612F1056258050EB7
-- expected_values:
-    3SERIES_ECT_DME: 104.35
-  response: 612F1056258050EBF
-- expected_values:
-    3SERIES_ECT_DME: 104.85
-  response: 612F1056258050EC4

@@ -22,5 +22,11 @@ test_cases:
     3SERIES_LAMBDA_6F1: 1.00392
   response: 612F1056258891010
 - expected_values:
+    3SERIES_LAMBDA_6F1: 1.01369
+  response: 612F1056258891038
+- expected_values:
+    3SERIES_LAMBDA_6F1: 5.56527
+  response: 612F105625889590B
+- expected_values:
     3SERIES_LAMBDA_6F1: 13.42965
   response: 612F105625889D6DF

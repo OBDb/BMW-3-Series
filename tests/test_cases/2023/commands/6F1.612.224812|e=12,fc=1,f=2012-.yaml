@@ -4,26 +4,8 @@ test_cases:
     3SERIES_VEH_LATERAL_ACCEL: 0
   response: 612F1056248120000
 - expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: 0.05938
-  response: 612F1056248120026
-- expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: 0.1
-  response: 612F1056248120040
-- expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: 0.11875
-  response: 612F105624812004C
-- expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: 0.67188
-  response: 612F10562481201AE
-- expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: -1.78906
-  response: 612F105624812FB87
+    3SERIES_VEH_LATERAL_ACCEL: 1.10469
+  response: 612F10562481202C3
 - expected_values:
     3SERIES_VEH_LATERAL_ACCEL: -0.33125
   response: 612F105624812FF2C
-- expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: -0.19688
-  response: 612F105624812FF82
-- expected_values:
-    3SERIES_VEH_LATERAL_ACCEL: -0.12031
-  response: 612F105624812FFB3

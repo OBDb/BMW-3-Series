@@ -7,26 +7,5 @@ test_cases:
     3SERIES_CURRENT_ENERGY: 24.25
   response: 612F1056256EE01E5
 - expected_values:
-    3SERIES_CURRENT_ENERGY: -200.4
-  response: 612F1056256EEF058
-- expected_values:
-    3SERIES_CURRENT_ENERGY: -169.05
-  response: 612F1056256EEF2CB
-- expected_values:
-    3SERIES_CURRENT_ENERGY: -131
-  response: 612F1056256EEF5C4
-- expected_values:
-    3SERIES_CURRENT_ENERGY: -107.75
-  response: 612F1056256EEF795
-- expected_values:
-    3SERIES_CURRENT_ENERGY: -93.25
-  response: 612F1056256EEF8B7
-- expected_values:
     3SERIES_CURRENT_ENERGY: -2.85
   response: 612F1056256EEFFC7
-- expected_values:
-    3SERIES_CURRENT_ENERGY: -2.1
-  response: 612F1056256EEFFD6
-- expected_values:
-    3SERIES_CURRENT_ENERGY: -1.75
-  response: 612F1056256EEFFDD

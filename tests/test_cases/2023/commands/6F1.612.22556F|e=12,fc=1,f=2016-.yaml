@@ -7,6 +7,12 @@ test_cases:
     3SERIES_ADDITIONAL_ENERGY: 46
   response: 612F10462556F2E
 - expected_values:
+    3SERIES_ADDITIONAL_ENERGY: 55
+  response: 612F10462556F37
+- expected_values:
+    3SERIES_ADDITIONAL_ENERGY: 57
+  response: 612F10462556F39
+- expected_values:
     3SERIES_ADDITIONAL_ENERGY: 65
   response: 612F10462556F41
 - expected_values:

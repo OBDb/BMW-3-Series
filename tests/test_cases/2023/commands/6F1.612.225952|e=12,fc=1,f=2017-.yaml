@@ -4,29 +4,5 @@ test_cases:
     3SERIES_ACT_T: 10
   response: 612F10462595241
 - expected_values:
-    3SERIES_ACT_T: 11
-  response: 612F10462595242
-- expected_values:
-    3SERIES_ACT_T: 14
-  response: 612F10462595245
-- expected_values:
-    3SERIES_ACT_T: 16
-  response: 612F10462595247
-- expected_values:
-    3SERIES_ACT_T: 26
-  response: 612F10462595251
-- expected_values:
-    3SERIES_ACT_T: 28
-  response: 612F10462595253
-- expected_values:
-    3SERIES_ACT_T: 62
-  response: 612F10462595275
-- expected_values:
-    3SERIES_ACT_T: 68
-  response: 612F1046259527B
-- expected_values:
-    3SERIES_ACT_T: 79
-  response: 612F10462595286
-- expected_values:
-    3SERIES_ACT_T: 81
-  response: 612F10462595288
+    3SERIES_ACT_T: 84
+  response: 612F1046259528B

@@ -228,7 +228,7 @@
   "signals": [
     {"id": "3SERIES_FUEL_CONS_SINCE_LAST", "path": "Engine", "fmt": { "len": 32, "max": 524287, "div": 8192, "unit": "scalar" }, "name": "Fuel consumption since the last oil change"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017], "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4404"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2017], "from": 2019 },
   "signals": [
     {"id": "3SERIES_KILOMETERS_OIL", "path": "Engine", "fmt": { "len": 16, "max": 655350, "mul": 10, "unit": "kilometers" }, "name": "Kilometers of oil"}
   ]},
@@ -304,7 +304,7 @@
   "signals": [
     {"id": "3SERIES_4436", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "nullmin": 0, "unit": "kilopascal" }, "name": "Absolute oil pressure"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4501"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4501"}, "freq": 3600, "filter": { "from": 2016 }, "dbgfilter": { "years": [2017, 2018, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_INTEGRATED_OFFSET", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "scalar" }, "name": "Integrated offset of stroke adaptation"}
   ]},
@@ -352,7 +352,7 @@
   "signals": [
     {"id": "3SERIES_VARIABLE_VLV_TIM_OVERLOAD", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing overload, stuck actuator"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4516"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2016, 2017, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4516"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2012, "years": [2014, 2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_VARIABLE_VLV_TIM_STOP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Variable valve timing stop learning status"}
   ]},
@@ -540,7 +540,7 @@
   "signals": [
     {"id": "3SERIES_LAMBDA_TGT_LIM_BANK_2", "path": "Engine", "fmt": { "len": 16, "max": 15.99, "div": 4096, "unit": "scalar" }, "name": "Lambda target limit bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2019, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4712"}, "freq": 3600, "filter": { "from": 2012 }, "dbgfilter": { "to": 2014, "years": [2017, 2019, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "3SERIES_NUM_DENSE_EVAP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Number of dense EVAP systems recognized by diagnosis"}
   ]},

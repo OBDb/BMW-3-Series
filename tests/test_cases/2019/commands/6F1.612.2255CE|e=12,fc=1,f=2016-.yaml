@@ -1,5 +1,8 @@
 command_id: 6F1.612.2255CE|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_T_SENS_AFTER_GPF_1: 2842.26
+  response: 612F1056255CE79B2
+- expected_values:
     3SERIES_T_SENS_AFTER_GPF_1: 2868.86
   response: 612F1056255CE7ABC

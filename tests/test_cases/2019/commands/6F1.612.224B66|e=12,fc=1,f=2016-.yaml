@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_11: 5.125
   response: 612F105624B660052
+- expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_11: 5.25
+  response: 612F105624B660054

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_ADAPTED_TOT_LOADING_PF_2: -32.747
   response: 612F1056255998015
+- expected_values:
+    3SERIES_ADAPTED_TOT_LOADING_PF_2: -32.742
+  response: 612F105625599801A

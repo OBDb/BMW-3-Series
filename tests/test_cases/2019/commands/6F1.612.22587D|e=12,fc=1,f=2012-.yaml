@@ -1,5 +1,11 @@
 command_id: 6F1.612.22587D|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_STAT_ZEROING_SENS: 176
+  response: 612F10462587DB0
+- expected_values:
+    3SERIES_STAT_ZEROING_SENS: 186
+  response: 612F10462587DBA
+- expected_values:
     3SERIES_STAT_ZEROING_SENS: 188
   response: 612F10462587DBC

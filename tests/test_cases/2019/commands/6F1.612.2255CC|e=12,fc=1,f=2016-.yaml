@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_RAW_V_T_SENS_BEFORE_2: -6308.2
   response: 612F1056255CC84CB
+- expected_values:
+    3SERIES_RAW_V_T_SENS_BEFORE_2: -6256.4
+  response: 612F1056255CC85CE

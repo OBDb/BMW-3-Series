@@ -1,5 +1,8 @@
 command_id: 6F1.612.225519|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_MAX_RAW_IAT: 3001.96
+  response: 612F1056255197FEF
+- expected_values:
     3SERIES_MAX_RAW_IAT: 3003
   response: 612F1056255197FFB

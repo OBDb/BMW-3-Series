@@ -5,3 +5,13 @@ test_cases:
   response: |-
     612F110076257B54165
     612F121277CFFFFFFFF
+- expected_values:
+    3SERIES_GEN_SPD: 16795
+  response: |-
+    612F110076257B5419B
+    612F121CEC4FFFFFFFF
+- expected_values:
+    3SERIES_GEN_SPD: 16825
+  response: |-
+    612F110076257B541B9
+    612F121F65AFFFFFFFF

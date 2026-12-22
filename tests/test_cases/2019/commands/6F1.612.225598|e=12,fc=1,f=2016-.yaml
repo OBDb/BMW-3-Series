@@ -1,5 +1,8 @@
 command_id: 6F1.612.225598|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ADAPTED_ASH_MASS_PF_2: 32.748
+  response: 612F1056255987FEC
+- expected_values:
     3SERIES_ADAPTED_ASH_MASS_PF_2: 32.749
   response: 612F1056255987FED

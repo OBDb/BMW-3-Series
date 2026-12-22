@@ -16,6 +16,11 @@ test_cases:
     640F110076217000002
     640F121569BFFFFFFFF
 - expected_values:
+    3SERIES_ODO_2: 161783
+  response: |-
+    640F110076217000002
+    640F12177F7FFFFFFFF
+- expected_values:
     3SERIES_ODO_2: 193684
   response: |-
     640F110076217000002

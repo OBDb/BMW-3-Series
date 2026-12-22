@@ -2,4 +2,7 @@ command_id: 6F1.612.225866|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
     3SERIES_REL_LEVEL_ENG_OIL: 57
+  response: 612F10562586639D0
+- expected_values:
+    3SERIES_REL_LEVEL_ENG_OIL: 57
   response: 612F10562586639D6

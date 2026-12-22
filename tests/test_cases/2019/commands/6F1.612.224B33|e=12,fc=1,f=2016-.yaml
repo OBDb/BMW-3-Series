@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_MIS_DETECTION_CNT_7: 33848
   response: 612F105624B338438
+- expected_values:
+    3SERIES_MIS_DETECTION_CNT_7: 33852
+  response: 612F105624B33843C

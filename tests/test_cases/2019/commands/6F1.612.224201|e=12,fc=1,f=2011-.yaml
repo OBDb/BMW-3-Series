@@ -1,5 +1,11 @@
 command_id: 6F1.612.224201|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    3SERIES_BARO: 148.17578
+  response: 612F105624201942D
+- expected_values:
+    3SERIES_BARO: 148.375
+  response: 612F1056242019460
+- expected_values:
     3SERIES_BARO: 148.77734
   response: 612F10562420194C7

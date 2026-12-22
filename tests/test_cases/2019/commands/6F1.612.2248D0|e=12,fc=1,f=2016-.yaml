@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_ESTIMATED_DIST_UNTIL: 375250
   response: 612F1056248D09295
+- expected_values:
+    3SERIES_ESTIMATED_DIST_UNTIL: 375490
+  response: 612F1056248D092AD

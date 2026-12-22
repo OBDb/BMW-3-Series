@@ -2,4 +2,10 @@ command_id: 6F1.612.22586C|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
     3SERIES_TIME_QUIESCENT_0_2_1: 1911.46667
+  response: 612F10562586C8063
+- expected_values:
+    3SERIES_TIME_QUIESCENT_0_2_1: 1911.46667
+  response: 612F10562586C8074
+- expected_values:
+    3SERIES_TIME_QUIESCENT_0_2_1: 1911.46667
   response: 612F10562586C807F

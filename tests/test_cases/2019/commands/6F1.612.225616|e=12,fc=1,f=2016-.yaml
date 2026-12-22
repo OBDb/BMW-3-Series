@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     3SERIES_T_DIFF_RESPECTIVE: -326.83
   response: 612F1056256168055
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -326.82
+  response: 612F1056256168056
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -326.81
+  response: 612F1056256168057

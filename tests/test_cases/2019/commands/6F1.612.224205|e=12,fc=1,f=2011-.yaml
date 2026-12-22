@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_BOOST_P: 256.53906
   response: 612F1056242058045
+- expected_values:
+    3SERIES_BOOST_P: 256.54688
+  response: 612F1056242058046

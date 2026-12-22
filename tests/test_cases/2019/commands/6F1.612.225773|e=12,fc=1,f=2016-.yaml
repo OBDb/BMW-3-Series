@@ -1,6 +1,16 @@
 command_id: 6F1.612.225773|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_ASH_INFLUENCE: 17.53
+  response: |-
+    612F11007625773447A
+    612F1216580FFFFFFFF
+- expected_values:
+    3SERIES_ASH_INFLUENCE: 17.532
+  response: |-
+    612F11007625773447C
+    612F1212580FFFFFFFF
+- expected_values:
     3SERIES_ASH_INFLUENCE: 17.534
   response: |-
     612F11007625773447E

@@ -1,23 +1,8 @@
 command_id: 6F1.618.22442F|e=18,fc=1
 test_cases:
 - expected_values:
-    3SERIES_ENG_TQ_6F1: 15
-  response: 618F10562442F000F
-- expected_values:
-    3SERIES_ENG_TQ_6F1: 16
-  response: 618F10562442F0010
-- expected_values:
-    3SERIES_ENG_TQ_6F1: 17
-  response: 618F10562442F0011
-- expected_values:
-    3SERIES_ENG_TQ_6F1: 18
-  response: 618F10562442F0012
-- expected_values:
-    3SERIES_ENG_TQ_6F1: 54
-  response: 618F10562442F0036
-- expected_values:
-    3SERIES_ENG_TQ_6F1: 224
-  response: 618F10562442F00E0
+    3SERIES_ENG_TQ_6F1: 0
+  response: 618F10562442F0000
 - expected_values:
     3SERIES_ENG_TQ_6F1: 65490
   response: 618F10562442FFFD2

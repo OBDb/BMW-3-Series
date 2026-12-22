@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_STAT_STAND_CONSUMER_2: 199
   response: 612F104625869C7
+- expected_values:
+    3SERIES_STAT_STAND_CONSUMER_2: 200
+  response: 612F104625869C8

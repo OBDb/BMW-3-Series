@@ -1,5 +1,11 @@
 command_id: 6F1.612.22452B|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_TGT_INT_SPREAD: 21.4
+  response: 612F10562452B00D6
+- expected_values:
     3SERIES_TGT_INT_SPREAD: 21.7
   response: 612F10562452B00D9
+- expected_values:
+    3SERIES_TGT_INT_SPREAD: 22.1
+  response: 612F10562452B00DD

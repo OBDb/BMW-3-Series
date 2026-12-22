@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_STAT_ERROR_OVERLOAD: 90
   response: 612F1056258BD5A73
+- expected_values:
+    3SERIES_STAT_ERROR_OVERLOAD: 90
+  response: 612F1056258BD5AE0

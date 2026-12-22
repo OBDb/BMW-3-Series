@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     3SERIES_ROUGHLY_ESTIMATED_T: -271.34
   response: 612F1056255A50012
+- expected_values:
+    3SERIES_ROUGHLY_ESTIMATED_T: -270.74
+  response: 612F1056255A50018
+- expected_values:
+    3SERIES_ROUGHLY_ESTIMATED_T: -268.64
+  response: 612F1056255A5002D

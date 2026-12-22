@@ -1,5 +1,8 @@
 command_id: 6F1.612.224604|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_GEN_CURRENT: 347.875
+  response: 612F1056246040ADF
+- expected_values:
     3SERIES_GEN_CURRENT: 348.125
   response: 612F1056246040AE1

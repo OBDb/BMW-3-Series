@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_STAT_LEARNING: 128
   response: 612F1056256158002
+- expected_values:
+    3SERIES_STAT_LEARNING: 128
+  response: 612F1056256158007

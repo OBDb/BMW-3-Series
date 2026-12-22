@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258D4|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_START_COND: 0
+  response: 612F1046258D400

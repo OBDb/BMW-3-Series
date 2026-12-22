@@ -1,0 +1,5 @@
+command_id: 6F1.612.224404|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_KILOMETERS_OIL: 339660
+  response: 612F10562440484AE

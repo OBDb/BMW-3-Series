@@ -1,0 +1,5 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2017-;2012;2013;2014;2015
+test_cases:
+- expected_values:
+    3SERIES_SHUTDOWN_TIME: 48351
+  response: 612F105625823BCDF

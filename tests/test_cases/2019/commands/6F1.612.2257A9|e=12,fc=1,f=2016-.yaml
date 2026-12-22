@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257A9|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_RAW_P_GPF_P_SENS: 3276
+  response: 612F1056257A97FFF

@@ -1,0 +1,5 @@
+command_id: 6F1.612.224B41|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_MIS_DETECTION_CNT_11: 32779
+  response: 612F105624B41800B

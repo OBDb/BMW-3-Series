@@ -1,0 +1,5 @@
+command_id: 6F1.612.22553B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 32767
+  response: 612F10562553B7FFF

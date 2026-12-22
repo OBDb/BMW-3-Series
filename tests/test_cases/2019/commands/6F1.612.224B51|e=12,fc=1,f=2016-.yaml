@@ -1,0 +1,7 @@
+command_id: 6F1.612.224B51|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CYL_SPECIFIC_ANGULAR_2: 0
+  response: |-
+    612F11007624B510000
+    612F12114AAFFFFFFFF

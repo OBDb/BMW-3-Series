@@ -1,0 +1,5 @@
+command_id: 6F1.612.225629|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR_16_2: 3277.5
+  response: 612F1056256298007

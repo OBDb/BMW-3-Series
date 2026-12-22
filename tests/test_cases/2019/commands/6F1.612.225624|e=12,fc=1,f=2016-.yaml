@@ -1,0 +1,5 @@
+command_id: 6F1.612.225624|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CURRENT_OUTPUT_IGN: 95.25
+  response: 612F1056256247FFF

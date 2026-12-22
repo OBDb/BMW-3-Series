@@ -1,0 +1,5 @@
+command_id: 6F1.612.224516|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_VARIABLE_VLV_TIM_STOP: 127
+  response: 612F1056245167FFE

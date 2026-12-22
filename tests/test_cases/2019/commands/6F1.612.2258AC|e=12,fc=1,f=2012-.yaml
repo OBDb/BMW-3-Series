@@ -1,0 +1,7 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TERMINAL_V_ELEC: 0
+  response: |-
+    612F110076258AC0000
+    612F1210000FFFFFFFF

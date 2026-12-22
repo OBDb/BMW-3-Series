@@ -1,0 +1,7 @@
+command_id: 6F1.612.2258AE|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_PERIOD_DUR_AIR_MASS: 0
+  response: |-
+    612F110076258AE0000
+    612F1210000FFFFFFFF

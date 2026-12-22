@@ -1,0 +1,7 @@
+command_id: 6F1.612.2257D0|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: 61.05078
+  response: |-
+    612F110076257D03D0D
+    612F1210000FFFFFFFF

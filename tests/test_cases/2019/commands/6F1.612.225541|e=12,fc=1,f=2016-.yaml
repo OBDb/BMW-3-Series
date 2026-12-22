@@ -1,0 +1,5 @@
+command_id: 6F1.612.225541|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ACT_GEAR_MONITORING: 127
+  response: 612F1056255417FFF

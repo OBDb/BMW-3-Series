@@ -1,0 +1,5 @@
+command_id: 6F1.612.22559C|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_RAW_POS_LO_MECH_STOP_2: 31.99
+  response: 612F10562559C7FFF

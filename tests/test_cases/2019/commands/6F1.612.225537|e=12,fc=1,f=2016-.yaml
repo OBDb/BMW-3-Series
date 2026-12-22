@@ -1,0 +1,5 @@
+command_id: 6F1.612.225537|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ELEC_MOTOR_SPD: 11383.5
+  response: 612F1056255377FFF

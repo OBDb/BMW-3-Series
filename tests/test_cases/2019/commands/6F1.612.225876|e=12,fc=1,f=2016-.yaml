@@ -1,0 +1,5 @@
+command_id: 6F1.612.225876|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_UNFILTERED_HIGH_P_P: 0
+  response: 612F1056258760000

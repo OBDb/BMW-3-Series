@@ -1,0 +1,5 @@
+command_id: 6F1.612.22562A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED_2: 48
+  response: 612F10562562A800B

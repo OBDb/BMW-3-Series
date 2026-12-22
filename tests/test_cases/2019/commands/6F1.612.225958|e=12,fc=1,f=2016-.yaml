@@ -1,0 +1,5 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: -3524.04
+  response: 612F1056259588103

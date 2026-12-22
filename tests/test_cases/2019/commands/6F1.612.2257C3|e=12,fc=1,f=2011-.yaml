@@ -1,0 +1,7 @@
+command_id: 6F1.612.2257C3|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    3SERIES_OIL_TEMP_ALT: 200
+  response: |-
+    612F110076257C33F28
+    612F121F5C2FFFFFFFF

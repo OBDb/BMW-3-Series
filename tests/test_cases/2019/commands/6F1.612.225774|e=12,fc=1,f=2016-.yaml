@@ -1,0 +1,5 @@
+command_id: 6F1.612.225774|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_SOOT_MASS_PARTICLE: 13.049
+  response: 612F10562577432F9

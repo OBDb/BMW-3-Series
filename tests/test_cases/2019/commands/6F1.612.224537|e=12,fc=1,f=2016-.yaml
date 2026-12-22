@@ -1,0 +1,5 @@
+command_id: 6F1.612.224537|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_2: 26.5375
+  response: 612F105624537084B

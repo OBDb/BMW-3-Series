@@ -1,0 +1,5 @@
+command_id: 6F1.612.224606|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_BAT_CURRENT: 798.4
+  response: 612F10562460630C0

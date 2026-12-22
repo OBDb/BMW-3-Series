@@ -1,0 +1,7 @@
+command_id: 6F1.612.225957|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    3SERIES_ENG_ROOM_T: -273.14
+  response: |-
+    612F110076259570000
+    612F1210000FFFFFFFF

@@ -1,0 +1,5 @@
+command_id: 6F1.612.2255C8|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_T_SENS_BEFORE_GPF_1: -3444.94
+  response: 612F1056255C8841A

@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256B8|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_P_SENS_DIAGNOSIS: 8
+  response: 612F1046256B808

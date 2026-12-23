@@ -37,12 +37,6 @@ test_cases:
     660F1100B62D10D0001
     660F121269E0001269E
 - expected_values:
-    3SERIES_ODO: 115724
-    3SERIES_ODO_ALT: 115724
-  response: |-
-    660F1100B62D10D0001
-    660F121C40C0001C40C
-- expected_values:
     3SERIES_ODO: 117577
     3SERIES_ODO_ALT: 117577
   response: |-
@@ -60,3 +54,9 @@ test_cases:
   response: |-
     660F1100B62D10D0003
     660F1217FF000037FF0
+- expected_values:
+    3SERIES_ODO: 229436
+    3SERIES_ODO_ALT: 229436
+  response: |-
+    660F1100B62D10D0003
+    660F121803C0003803C

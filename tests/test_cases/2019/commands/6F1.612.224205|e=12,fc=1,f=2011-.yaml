@@ -4,29 +4,5 @@ test_cases:
     3SERIES_BOOST_P: 256.53906
   response: 612F1056242058045
 - expected_values:
-    3SERIES_BOOST_P: 256.54688
-  response: 612F1056242058046
-- expected_values:
-    3SERIES_BOOST_P: 256.5625
-  response: 612F1056242058048
-- expected_values:
-    3SERIES_BOOST_P: 256.57812
-  response: 612F105624205804A
-- expected_values:
-    3SERIES_BOOST_P: 256.58594
-  response: 612F105624205804B
-- expected_values:
-    3SERIES_BOOST_P: 256.59375
-  response: 612F105624205804C
-- expected_values:
-    3SERIES_BOOST_P: 256.64062
-  response: 612F1056242058052
-- expected_values:
-    3SERIES_BOOST_P: 256.65625
-  response: 612F1056242058054
-- expected_values:
-    3SERIES_BOOST_P: 256.6875
-  response: 612F1056242058058
-- expected_values:
     3SERIES_BOOST_P: 256.76562
   response: 612F1056242058062

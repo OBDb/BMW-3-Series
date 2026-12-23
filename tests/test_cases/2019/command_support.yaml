@@ -241,10 +241,12 @@ supported_commands_by_ecu:
   - 7DF.0104
   - 7DF.0105
   - 7DF.0106
+  - 7DF.010F
   - 7DF.0110
   - 7DF.0111
   - 7DF.012F
   - 7DF.0131
+  - 7DF.0133
   - 7DF.0134
   - 7DF.0144
   - 7DF.015C
@@ -752,11 +754,13 @@ unsupported_commands_by_ecu:
   - 7E0.0105:ECT
   - 7E0.010C:RPM
   - 7E0.010D:VSS
+  - 7E0.010F:IAT
   - 7E0.0110:MAF
   - 7E0.0111:TP
   - 7E0.011C:OBDSUP
   - 7E0.012F:FLI
   - 7E0.0131:CLR_DIST
+  - 7E0.0133:BARO
   - 7E0.0134:LAMBDA11_CURRENT,O2S11_CURRENT
   - 7E0.0144:EQ_RAT
   - 7E0.01A6:ODO
@@ -764,3 +768,4 @@ unsupported_commands_by_ecu:
   - 7E4.7EC.0104
   - 7E4.7EC.0105
   - 7E4.7EC.0111
+  - 7E4.7EC.0133

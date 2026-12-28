@@ -5,4 +5,7 @@ test_cases:
   response: 612F1056245060000
 - expected_values:
     3SERIES_OIL_TEMP_8: 12
+  response: 612F1056245060CD2
+- expected_values:
+    3SERIES_OIL_TEMP_8: 12
   response: 612F1056245060CD3

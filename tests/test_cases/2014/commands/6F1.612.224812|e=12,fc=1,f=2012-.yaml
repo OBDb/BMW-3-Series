@@ -1,0 +1,5 @@
+command_id: 6F1.612.224812|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: 0
+  response: 612F1056248120000

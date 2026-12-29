@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258EA|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_ACT_SPD_ELEC_WATER: 0
+  response: 612F1046258EA00

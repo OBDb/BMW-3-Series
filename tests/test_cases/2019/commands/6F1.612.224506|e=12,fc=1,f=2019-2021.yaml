@@ -1,0 +1,26 @@
+command_id: 6F1.612.224506|e=12,fc=1,f=2019-2021
+test_cases:
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10060
+  response: 612F105624506274C
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10070
+  response: 612F1056245062756
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10130
+  response: 612F1056245062792
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10170
+  response: 612F10562450627BA
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10210
+  response: 612F10562450627E2
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10260
+  response: 612F1056245062814
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10300
+  response: 612F105624506283C
+- expected_values:
+    3SERIES_OIL_TEMP_RAW: 10410
+  response: 612F10562450628AA

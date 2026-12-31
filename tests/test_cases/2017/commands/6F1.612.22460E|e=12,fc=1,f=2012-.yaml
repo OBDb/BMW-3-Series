@@ -1,0 +1,26 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_DIST_STARTING: 35.612
+  response: 612F10562460E846F
+- expected_values:
+    3SERIES_DIST_STARTING: 35.736
+  response: 612F10562460E848E
+- expected_values:
+    3SERIES_DIST_STARTING: 35.912
+  response: 612F10562460E84BA
+- expected_values:
+    3SERIES_DIST_STARTING: 35.956
+  response: 612F10562460E84C5
+- expected_values:
+    3SERIES_DIST_STARTING: 35.992
+  response: 612F10562460E84CE
+- expected_values:
+    3SERIES_DIST_STARTING: 36.036
+  response: 612F10562460E84D9
+- expected_values:
+    3SERIES_DIST_STARTING: 36.056
+  response: 612F10562460E84DE
+- expected_values:
+    3SERIES_DIST_STARTING: 36.116
+  response: 612F10562460E84ED

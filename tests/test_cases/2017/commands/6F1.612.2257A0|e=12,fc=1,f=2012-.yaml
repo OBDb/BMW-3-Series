@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257A0|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 0
+  response: 612F1056257A00000
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 3.8681
+  response: 612F1056257A009E7
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 5.65338
+  response: 612F1056257A00E79
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 18.8324
+  response: 612F1056257A03036
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 26.84784
+  response: 612F1056257A044BB
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 37.79755
+  response: 612F1056257A060C3

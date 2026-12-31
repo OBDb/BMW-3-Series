@@ -1,0 +1,23 @@
+command_id: 6F1.612.2259D4|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 32.39062
+  response: 612F1056259D432E6
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 35.78906
+  response: 612F1056259D43377
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 37.99219
+  response: 612F1056259D433D5
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 46.5
+  response: 612F1056259D43540
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 46.59375
+  response: 612F1056259D43544
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 47.10938
+  response: 612F1056259D4355A
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 47.20312
+  response: 612F1056259D4355E

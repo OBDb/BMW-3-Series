@@ -1,0 +1,17 @@
+command_id: 6F1.612.22553A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: 0
+  response: 612F10562553A0000
+- expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: 0.206
+  response: 612F10562553A00CE
+- expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: -0.076
+  response: 612F10562553AFFB4
+- expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: -0.05
+  response: 612F10562553AFFCE
+- expected_values:
+    3SERIES_ACCEL_PRIMARY_AXIS: -0.023
+  response: 612F10562553AFFE9

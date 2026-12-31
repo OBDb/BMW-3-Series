@@ -1,0 +1,8 @@
+command_id: 6F1.612.225655|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_DEFAULT_GEN_TGT_V: 10.6
+  response: 612F105625655006A
+- expected_values:
+    3SERIES_DEFAULT_GEN_TGT_V: 14.6
+  response: 612F1056256550092

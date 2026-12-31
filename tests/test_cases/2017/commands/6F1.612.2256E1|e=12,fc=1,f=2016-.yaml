@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256E1|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_OUTPUT_DUTY_CONTROLLER: 0
+  response: 612F1056256E10000
+- expected_values:
+    3SERIES_OUTPUT_DUTY_CONTROLLER: 100
+  response: 612F1056256E12710

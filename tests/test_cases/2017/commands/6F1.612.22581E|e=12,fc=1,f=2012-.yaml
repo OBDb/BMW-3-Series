@@ -1,0 +1,23 @@
+command_id: 6F1.612.22581E|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 18.75
+  response: 612F10462581E59
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 19.5
+  response: 612F10462581E5A
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 20.25
+  response: 612F10462581E5B
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 21
+  response: 612F10462581E5C
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 50.25
+  response: 612F10462581E83
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 53.25
+  response: 612F10462581E87
+- expected_values:
+    3SERIES_IAT_LINEAR_CONVERTED: 55.5
+  response: 612F10462581E8A

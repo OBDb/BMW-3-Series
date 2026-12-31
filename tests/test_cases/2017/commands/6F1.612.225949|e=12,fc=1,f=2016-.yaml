@@ -1,0 +1,20 @@
+command_id: 6F1.612.225949|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 19.5
+  response: 612F10462594927
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 20
+  response: 612F10462594928
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 20.5
+  response: 612F10462594929
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 21
+  response: 612F1046259492A
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 22
+  response: 612F1046259492C
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 23
+  response: 612F1046259492E

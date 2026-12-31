@@ -1,0 +1,23 @@
+command_id: 6F1.612.225618|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 0.93
+  response: 612F105625618005D
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 1.16
+  response: 612F1056256180074
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 1.55
+  response: 612F105625618009B
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 7.55
+  response: 612F10562561802F3
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 7.81
+  response: 612F105625618030D
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 8.27
+  response: 612F105625618033B
+- expected_values:
+    3SERIES_FILTERED_FUEL_FLOW: 8.93
+  response: 612F105625618037D

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22586D|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_MAX_FROZEN_SUP_V: 12.1
+  response: 612F10462586D79
+- expected_values:
+    3SERIES_MAX_FROZEN_SUP_V: 12.2
+  response: 612F10462586D7A
+- expected_values:
+    3SERIES_MAX_FROZEN_SUP_V: 14.3
+  response: 612F10462586D8F

@@ -1,0 +1,20 @@
+command_id: 6F1.612.224812|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: 0
+  response: 612F1056248120000
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: 0.21562
+  response: 612F105624812008A
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: 0.32188
+  response: 612F10562481200CE
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: 0.66562
+  response: 612F10562481201AA
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: -1.04531
+  response: 612F105624812FD63
+- expected_values:
+    3SERIES_VEH_LATERAL_ACCEL: -0.04844
+  response: 612F105624812FFE1

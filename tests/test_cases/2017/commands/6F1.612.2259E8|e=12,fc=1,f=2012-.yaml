@@ -1,0 +1,23 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 2.26196
+  response: 612F1056259E81CF4
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 2.33398
+  response: 612F1056259E81DE0
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 2.39777
+  response: 612F1056259E81EB1
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 3.74573
+  response: 612F1056259E82FF2
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 3.77289
+  response: 612F1056259E8304B
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 3.79211
+  response: 612F1056259E8308A
+- expected_values:
+    3SERIES_RAIL_P_SENS_V_MEAN: 3.80768
+  response: 612F1056259E830BD

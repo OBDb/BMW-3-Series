@@ -1,0 +1,17 @@
+command_id: 6F1.612.224AFD|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_AAT_30_DEGREES_39: 52.03705
+  response: 612F105624AFD8537
+- expected_values:
+    3SERIES_AAT_30_DEGREES_39: 52.0401
+  response: 612F105624AFD8539
+- expected_values:
+    3SERIES_AAT_30_DEGREES_39: 52.04163
+  response: 612F105624AFD853A
+- expected_values:
+    3SERIES_AAT_30_DEGREES_39: 52.04315
+  response: 612F105624AFD853B
+- expected_values:
+    3SERIES_AAT_30_DEGREES_39: 52.04468
+  response: 612F105624AFD853C

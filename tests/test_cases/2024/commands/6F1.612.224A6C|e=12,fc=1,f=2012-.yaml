@@ -1,0 +1,5 @@
+command_id: 6F1.612.224A6C|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_CORR_FACTOR_AMOUNT: 0
+  response: 612F104624A6C00

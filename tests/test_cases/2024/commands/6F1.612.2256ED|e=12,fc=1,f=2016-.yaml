@@ -1,0 +1,14 @@
+command_id: 6F1.612.2256ED|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13
+  response: 612F1056256ED32C8
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.03
+  response: 612F1056256ED32E6
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.045
+  response: 612F1056256ED32F5
+- expected_values:
+    3SERIES_POLE_V_ENERGY: 13.05
+  response: 612F1056256ED32FA

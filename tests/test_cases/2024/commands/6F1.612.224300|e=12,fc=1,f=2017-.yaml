@@ -4,5 +4,8 @@ test_cases:
     3SERIES_ET: 55.15
   response: 612F1056243000CD3
 - expected_values:
-    3SERIES_ET: 79.25
-  response: 612F1056243000DC4
+    3SERIES_ET: 84.45
+  response: 612F1056243000DF8
+- expected_values:
+    3SERIES_ET: 86.65
+  response: 612F1056243000E0E

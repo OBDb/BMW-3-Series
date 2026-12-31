@@ -1,0 +1,7 @@
+command_id: 6F1.612.22553C|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TQ_LIM_STAT: 0
+  response: |-
+    612F1100762553C0000
+    612F1210000FFFFFFFF

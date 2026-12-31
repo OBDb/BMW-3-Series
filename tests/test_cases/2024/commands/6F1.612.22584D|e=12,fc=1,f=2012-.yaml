@@ -1,0 +1,14 @@
+command_id: 6F1.612.22584D|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_MASS_FLOW_TANK: 0
+  response: 612F10562584D0000
+- expected_values:
+    3SERIES_MASS_FLOW_TANK: 0.96328
+  response: 612F10562584D09A2
+- expected_values:
+    3SERIES_MASS_FLOW_TANK: 0.96953
+  response: 612F10562584D09B2
+- expected_values:
+    3SERIES_MASS_FLOW_TANK: 0.99219
+  response: 612F10562584D09EC

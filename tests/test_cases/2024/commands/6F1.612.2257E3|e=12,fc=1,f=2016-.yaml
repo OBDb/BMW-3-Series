@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257E3|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 439
+  response: 612F1056257E301B7
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 440
+  response: 612F1056257E301B8
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 441
+  response: 612F1056257E301B9
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 445
+  response: 612F1056257E301BD

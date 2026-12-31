@@ -1,0 +1,20 @@
+command_id: 6F1.612.225805|e=12,fc=1
+test_cases:
+- expected_values:
+    3SERIES_ECT_DME: 85.75
+  response: 612F1056258050E05
+- expected_values:
+    3SERIES_ECT_DME: 87.45
+  response: 612F1056258050E16
+- expected_values:
+    3SERIES_ECT_DME: 88.95
+  response: 612F1056258050E25
+- expected_values:
+    3SERIES_ECT_DME: 89.75
+  response: 612F1056258050E2D
+- expected_values:
+    3SERIES_ECT_DME: 95.45
+  response: 612F1056258050E66
+- expected_values:
+    3SERIES_ECT_DME: 96.55
+  response: 612F1056258050E71

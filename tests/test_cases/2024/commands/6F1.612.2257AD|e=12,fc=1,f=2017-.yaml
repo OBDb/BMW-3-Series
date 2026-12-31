@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257AD|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 2.46875
+  response: 612F1056257AD004F
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 2.5625
+  response: 612F1056257AD0052
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 2.625
+  response: 612F1056257AD0054
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 2.65625
+  response: 612F1056257AD0055
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 3
+  response: 612F1056257AD0060
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 3.0625
+  response: 612F1056257AD0062

@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257E1|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 17.48438
+  response: 612F1056257E10175
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 17.67188
+  response: 612F1056257E10179
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 17.71875
+  response: 612F1056257E1017A
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 18.23438
+  response: 612F1056257E10185
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 18.5625
+  response: 612F1056257E1018C
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 18.60938
+  response: 612F1056257E1018D

@@ -1,0 +1,17 @@
+command_id: 6F1.612.22594B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 2
+  response: 612F10562594B00C8
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 39.82
+  response: 612F10562594B0F8E
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 40.21
+  response: 612F10562594B0FB5
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 40.88
+  response: 612F10562594B0FF8
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 43.22
+  response: 612F10562594B10E2

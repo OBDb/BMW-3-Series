@@ -1,0 +1,20 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_TIME_AFTER_START: 109.67
+  response: 612F10562588B2AD7
+- expected_values:
+    3SERIES_TIME_AFTER_START: 151.88
+  response: 612F10562588B3B54
+- expected_values:
+    3SERIES_TIME_AFTER_START: 538.51
+  response: 612F10562588BD25B
+- expected_values:
+    3SERIES_TIME_AFTER_START: 591.58
+  response: 612F10562588BE716
+- expected_values:
+    3SERIES_TIME_AFTER_START: 630.61
+  response: 612F10562588BF655
+- expected_values:
+    3SERIES_TIME_AFTER_START: 655
+  response: 612F10562588BFFFF

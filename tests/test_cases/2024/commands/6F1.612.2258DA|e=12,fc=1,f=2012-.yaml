@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_COORDINATED_TQ: 0
+  response: 612F1056258DA0000
+- expected_values:
+    3SERIES_COORDINATED_TQ: 5.29327
+  response: 612F1056258DA0D8D
+- expected_values:
+    3SERIES_COORDINATED_TQ: 5.65338
+  response: 612F1056258DA0E79
+- expected_values:
+    3SERIES_COORDINATED_TQ: 5.73578
+  response: 612F1056258DA0EAF
+- expected_values:
+    3SERIES_COORDINATED_TQ: 5.85022
+  response: 612F1056258DA0EFA
+- expected_values:
+    3SERIES_COORDINATED_TQ: 5.88379
+  response: 612F1056258DA0F10

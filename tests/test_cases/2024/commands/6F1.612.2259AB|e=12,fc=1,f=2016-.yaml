@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259AB|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_QUALITY_ST_HEALTH: 0
+  response: 612F1046259AB00

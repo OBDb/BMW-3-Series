@@ -1,0 +1,7 @@
+command_id: 6F1.612.224A3B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_NORM_KNOCK_CTRL_5: 3276
+  response: |-
+    612F11007624A3BFFFF
+    612F121FFFFFFFFFFFF

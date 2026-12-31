@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259A8|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CURRENT_T_ENERGY: 19
+  response: 612F1046259A891
+- expected_values:
+    3SERIES_CURRENT_T_ENERGY: 20
+  response: 612F1046259A892

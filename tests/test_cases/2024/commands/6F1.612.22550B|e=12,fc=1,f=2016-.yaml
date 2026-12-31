@@ -1,0 +1,20 @@
+command_id: 6F1.612.22550B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.27445
+  response: 612F10562550B1571
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.27795
+  response: 612F10562550B15B7
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.28315
+  response: 612F10562550B161F
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.2849
+  response: 612F10562550B1642
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.2866
+  response: 612F10562550B1664
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.2901
+  response: 612F10562550B16AA

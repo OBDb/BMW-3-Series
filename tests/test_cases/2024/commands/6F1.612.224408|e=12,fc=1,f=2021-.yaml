@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     3SERIES_EOT_DME_K: null
   response: 612F1056244080DD2
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080DEA
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080DF3
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080DF5
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080DFE
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080E07
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080E4B
+- expected_values:
+    3SERIES_EOT_DME_K: null
+  response: 612F1056244080E6A

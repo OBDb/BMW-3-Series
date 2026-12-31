@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259B3|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TOT_DCHG_ENERGY: 0
+  response: 612F1046259B300

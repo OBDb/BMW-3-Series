@@ -1,0 +1,14 @@
+command_id: 6F1.612.224525|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_3: 7.22627
+  response: 612F1056245250155
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_3: 8.45537
+  response: 612F105624525018F
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_3: 8.8792
+  response: 612F10562452501A3
+- expected_values:
+    3SERIES_HOMOGENEOUS_FUEL_TGT_3: 9.09111
+  response: 612F10562452501AD

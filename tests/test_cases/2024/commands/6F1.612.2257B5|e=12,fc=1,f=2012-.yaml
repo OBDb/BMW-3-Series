@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_GEN_SPD: 2086
+  response: 612F1056257B50826
+- expected_values:
+    3SERIES_GEN_SPD: 2092
+  response: 612F1056257B5082C
+- expected_values:
+    3SERIES_GEN_SPD: 2095
+  response: 612F1056257B5082F
+- expected_values:
+    3SERIES_GEN_SPD: 2101
+  response: 612F1056257B50835
+- expected_values:
+    3SERIES_GEN_SPD: 2107
+  response: 612F1056257B5083B
+- expected_values:
+    3SERIES_GEN_SPD: 2123
+  response: 612F1056257B5084B

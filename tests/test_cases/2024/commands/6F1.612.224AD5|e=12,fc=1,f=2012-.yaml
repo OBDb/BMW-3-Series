@@ -1,0 +1,20 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_FUEL_T: 56.25
+  response: 612F104624AD58B
+- expected_values:
+    3SERIES_FUEL_T: 57.75
+  response: 612F104624AD58D
+- expected_values:
+    3SERIES_FUEL_T: 58.5
+  response: 612F104624AD58E
+- expected_values:
+    3SERIES_FUEL_T: 59.25
+  response: 612F104624AD58F
+- expected_values:
+    3SERIES_FUEL_T: 60
+  response: 612F104624AD590
+- expected_values:
+    3SERIES_FUEL_T: 63
+  response: 612F104624AD594

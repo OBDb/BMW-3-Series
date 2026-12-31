@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256B6|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_AVG_P_SENS_ALL_P: 819
+  response: 612F1056256B6FFFF

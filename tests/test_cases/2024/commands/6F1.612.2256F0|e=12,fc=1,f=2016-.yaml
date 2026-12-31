@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256F0|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 38
+  response: 612F1046256F026
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 39
+  response: 612F1046256F027
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 40
+  response: 612F1046256F028

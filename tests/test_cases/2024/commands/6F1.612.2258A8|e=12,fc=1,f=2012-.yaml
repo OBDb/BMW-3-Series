@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258A8|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG_LO: 0
+  response: 612F1056258A80000

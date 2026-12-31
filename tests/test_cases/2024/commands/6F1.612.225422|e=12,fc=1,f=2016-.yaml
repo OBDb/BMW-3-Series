@@ -1,0 +1,5 @@
+command_id: 6F1.612.225422|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_REFERENCE_POINT_V: 1
+  response: 612F10462542201

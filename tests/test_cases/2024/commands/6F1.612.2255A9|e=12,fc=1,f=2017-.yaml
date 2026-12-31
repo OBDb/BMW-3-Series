@@ -1,0 +1,5 @@
+command_id: 6F1.612.2255A9|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    3SERIES_STAT_SUP_V_LOAD_IGN: 1
+  response: 612F1046255A901

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22590F|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_STAT_FAULT_MEMORY: 0
+  response: 612F10462590F00

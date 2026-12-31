@@ -1,0 +1,23 @@
+command_id: 6F1.612.224653|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_SENS_V_ELEC: 0
+  response: 612F1056246530000
+- expected_values:
+    3SERIES_SENS_V_ELEC: 3.10181
+  response: 612F10562465309ED
+- expected_values:
+    3SERIES_SENS_V_ELEC: 3.38623
+  response: 612F1056246530AD6
+- expected_values:
+    3SERIES_SENS_V_ELEC: 3.5083
+  response: 612F1056246530B3A
+- expected_values:
+    3SERIES_SENS_V_ELEC: 3.59619
+  response: 612F1056246530B82
+- expected_values:
+    3SERIES_SENS_V_ELEC: 3.82935
+  response: 612F1056246530C41
+- expected_values:
+    3SERIES_SENS_V_ELEC: 3.83545
+  response: 612F1056246530C46

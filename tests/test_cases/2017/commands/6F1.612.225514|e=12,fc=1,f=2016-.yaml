@@ -1,0 +1,14 @@
+command_id: 6F1.612.225514|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 9.46
+  response: 612F1056255140B0A
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 9.96
+  response: 612F1056255140B0F
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 12.96
+  response: 612F1056255140B2D
+- expected_values:
+    3SERIES_AAT_PHYSICAL_RAW: 13.46
+  response: 612F1056255140B32

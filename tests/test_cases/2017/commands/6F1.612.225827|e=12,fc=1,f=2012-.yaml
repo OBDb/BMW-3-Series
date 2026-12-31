@@ -1,0 +1,17 @@
+command_id: 6F1.612.225827|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_DUTY_LAMBDA_PROBE: 0
+  response: 612F1056258270000
+- expected_values:
+    3SERIES_DUTY_LAMBDA_PROBE: 24.01123
+  response: 612F1056258271EBC
+- expected_values:
+    3SERIES_DUTY_LAMBDA_PROBE: 24.33472
+  response: 612F1056258271F26
+- expected_values:
+    3SERIES_DUTY_LAMBDA_PROBE: 25.98267
+  response: 612F1056258272142
+- expected_values:
+    3SERIES_DUTY_LAMBDA_PROBE: 26.27258
+  response: 612F10562582721A1

@@ -1,0 +1,23 @@
+command_id: 6F1.612.224505|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: 0
+  response: 612F1056245050000
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -48.10156
+  response: 612F105624505E7F3
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -45.70312
+  response: 612F105624505E926
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -44.90625
+  response: 612F105624505E98C
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -36.10156
+  response: 612F105624505EDF3
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -10.5
+  response: 612F105624505FAC0
+- expected_values:
+    3SERIES_INT_CAM_TIM_TGT_ANG: -0.10156
+  response: 612F105624505FFF3

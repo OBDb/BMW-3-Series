@@ -1,0 +1,23 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 113.16
+  response: 612F1056259580F17
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 115.06
+  response: 612F1056259580F2A
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 115.16
+  response: 612F1056259580F2B
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 115.86
+  response: 612F1056259580F32
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 116.26
+  response: 612F1056259580F36
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 116.36
+  response: 612F1056259580F37
+- expected_values:
+    3SERIES_COMPONENT_T_RAW: 120.26
+  response: 612F1056259580F5E

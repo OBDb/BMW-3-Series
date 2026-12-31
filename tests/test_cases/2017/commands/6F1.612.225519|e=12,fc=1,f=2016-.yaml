@@ -1,0 +1,11 @@
+command_id: 6F1.612.225519|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_MAX_RAW_IAT: -273.14
+  response: 612F1056255190000
+- expected_values:
+    3SERIES_MAX_RAW_IAT: 23.96
+  response: 612F1056255190B9B
+- expected_values:
+    3SERIES_MAX_RAW_IAT: 57.26
+  response: 612F1056255190CE8

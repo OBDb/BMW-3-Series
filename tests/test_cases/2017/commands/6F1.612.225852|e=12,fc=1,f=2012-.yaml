@@ -1,0 +1,20 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: -1.94
+  response: 612F10562585226AF
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: -1.92
+  response: 612F10562585226B0
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: -1.9
+  response: 612F10562585226B1
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: 7.98
+  response: 612F105625852289F
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: 8.24
+  response: 612F10562585228AC
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: 9.7
+  response: 612F10562585228F5

@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2012-
+test_cases:
+- expected_values:
+    3SERIES_BOOST_P_RAW: 98.96094
+  response: 612F1056258DD317B
+- expected_values:
+    3SERIES_BOOST_P_RAW: 99.38281
+  response: 612F1056258DD31B1
+- expected_values:
+    3SERIES_BOOST_P_RAW: 103.33594
+  response: 612F1056258DD33AB
+- expected_values:
+    3SERIES_BOOST_P_RAW: 106.82031
+  response: 612F1056258DD3569
+- expected_values:
+    3SERIES_BOOST_P_RAW: 106.83594
+  response: 612F1056258DD356B
+- expected_values:
+    3SERIES_BOOST_P_RAW: 121.95312
+  response: 612F1056258DD3CFA

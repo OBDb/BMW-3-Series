@@ -1,0 +1,7 @@
+command_id: 6F1.612.225942|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_GEAR_SENS_POS_Y_BETA: 0
+  response: |-
+    612F110076259420000
+    612F1210000FFFFFFFF

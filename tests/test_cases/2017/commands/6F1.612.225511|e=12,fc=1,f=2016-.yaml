@@ -1,0 +1,17 @@
+command_id: 6F1.612.225511|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_AIR_MASS_FLOW: 0
+  response: 612F1056255110000
+- expected_values:
+    3SERIES_AIR_MASS_FLOW: 47.7
+  response: 612F10562551101DD
+- expected_values:
+    3SERIES_AIR_MASS_FLOW: 78.8
+  response: 612F1056255110314
+- expected_values:
+    3SERIES_AIR_MASS_FLOW: 85.3
+  response: 612F1056255110355
+- expected_values:
+    3SERIES_AIR_MASS_FLOW: 104.9
+  response: 612F1056255110419

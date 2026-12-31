@@ -1,0 +1,26 @@
+command_id: 6F1.612.224436|e=12,fc=1,f=2011-;-2006
+test_cases:
+- expected_values:
+    3SERIES_4436: 101.9
+  response: 612F10562443603FB
+- expected_values:
+    3SERIES_4436: 102
+  response: 612F10562443603FC
+- expected_values:
+    3SERIES_4436: 103.1
+  response: 612F1056244360407
+- expected_values:
+    3SERIES_4436: 251
+  response: 612F10562443609CE
+- expected_values:
+    3SERIES_4436: 301.1
+  response: 612F1056244360BC3
+- expected_values:
+    3SERIES_4436: 397.5
+  response: 612F1056244360F87
+- expected_values:
+    3SERIES_4436: 414.8
+  response: 612F1056244361034
+- expected_values:
+    3SERIES_4436: 426.9
+  response: 612F10562443610AD

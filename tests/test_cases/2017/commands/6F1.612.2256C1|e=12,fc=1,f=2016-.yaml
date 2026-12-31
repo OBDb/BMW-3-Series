@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256C1|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    3SERIES_TGT_RAIL_P_CTRL_56C1: 0
+  response: 612F1056256C10000
+- expected_values:
+    3SERIES_TGT_RAIL_P_CTRL_56C1: 140.38
+  response: 612F1056256C11B6B
+- expected_values:
+    3SERIES_TGT_RAIL_P_CTRL_56C1: 199.98
+  response: 612F1056256C1270F

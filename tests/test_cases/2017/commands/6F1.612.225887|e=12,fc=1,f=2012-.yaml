@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     3SERIES_DEGREE_UTILIZATION_1: 29.07
   response: 612F10562588716B6
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 38.76
+  response: 612F1056258871E48

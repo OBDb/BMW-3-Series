@@ -7,11 +7,23 @@ test_cases:
     3SERIES_DES_TRANS_INPUT_TQ: 10
   response: 612F1056257000064
 - expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 16.7
+  response: 612F10562570000A7
+- expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 35.2
+  response: 612F1056257000160
+- expected_values:
     3SERIES_DES_TRANS_INPUT_TQ: 114.6
   response: 612F105625700047A
 - expected_values:
     3SERIES_DES_TRANS_INPUT_TQ: 117.3
   response: 612F1056257000495
 - expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 123.5
+  response: 612F10562570004D3
+- expected_values:
     3SERIES_DES_TRANS_INPUT_TQ: 203.6
   response: 612F10562570007F4
+- expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: -35.9
+  response: 612F105625700FE99

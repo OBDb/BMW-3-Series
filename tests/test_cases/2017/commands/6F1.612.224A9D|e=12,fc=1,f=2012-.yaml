@@ -4,5 +4,8 @@ test_cases:
     3SERIES_MULTIPLICATIVE: 0.94415
   response: 612F105624A9D78D9
 - expected_values:
+    3SERIES_MULTIPLICATIVE: 0.96942
+  response: 612F105624A9D7C15
+- expected_values:
     3SERIES_MULTIPLICATIVE: 1.00366
   response: 612F105624A9D8077

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_FACTOR_LAMBDA_CTRL_1: 0.97971
   response: 612F1056258077D66
+- expected_values:
+    3SERIES_FACTOR_LAMBDA_CTRL_1: 1.02423
+  response: 612F1056258078319

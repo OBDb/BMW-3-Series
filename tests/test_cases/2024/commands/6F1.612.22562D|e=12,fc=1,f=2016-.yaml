@@ -6,6 +6,12 @@ test_cases:
     22562D1
     612F10562562D001A
 - expected_values:
+    3SERIES_BASIC_ELECTRICAL: 0
+  response: 612F10562562D0000
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL: 5
+  response: 612F10562562D0005
+- expected_values:
     3SERIES_BASIC_ELECTRICAL: 28
   response: 612F10562562D001C
 - expected_values:
@@ -17,3 +23,6 @@ test_cases:
 - expected_values:
     3SERIES_BASIC_ELECTRICAL: 32
   response: 612F10562562D0020
+- expected_values:
+    3SERIES_BASIC_ELECTRICAL: 61
+  response: 612F10562562D003D

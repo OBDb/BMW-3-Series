@@ -4,5 +4,14 @@ test_cases:
     3SERIES_IAT_START: 42
   response: 612F10462583A78
 - expected_values:
+    3SERIES_IAT_START: 48.75
+  response: 612F10462583A81
+- expected_values:
+    3SERIES_IAT_START: 53.25
+  response: 612F10462583A87
+- expected_values:
+    3SERIES_IAT_START: 55.5
+  response: 612F10462583A8A
+- expected_values:
     3SERIES_IAT_START: 57
   response: 612F10462583A8C

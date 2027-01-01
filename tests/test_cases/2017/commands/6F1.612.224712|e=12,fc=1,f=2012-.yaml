@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_NUM_DENSE_EVAP: 46
   response: 612F1046247122E
+- expected_values:
+    3SERIES_NUM_DENSE_EVAP: 49
+  response: 612F10462471231

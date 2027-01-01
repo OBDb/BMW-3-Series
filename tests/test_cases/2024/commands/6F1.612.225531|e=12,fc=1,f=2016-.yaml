@@ -1,6 +1,9 @@
 command_id: 6F1.612.225531|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 13
+  response: 612F105625531000D
+- expected_values:
     3SERIES_COORDINATED_TGT_TQ: 22
   response: 612F1056255310016
 - expected_values:
@@ -15,3 +18,15 @@ test_cases:
 - expected_values:
     3SERIES_COORDINATED_TGT_TQ: 38
   response: 612F1056255310026
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 528
+  response: 612F1056255310210
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: 1139
+  response: 612F1056255310473
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: -7
+  response: 612F105625531FFF9
+- expected_values:
+    3SERIES_COORDINATED_TGT_TQ: -4
+  response: 612F105625531FFFC

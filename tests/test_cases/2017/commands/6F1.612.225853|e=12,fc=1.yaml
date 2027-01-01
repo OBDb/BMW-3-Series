@@ -21,3 +21,12 @@ test_cases:
 - expected_values:
     3SERIES_IBS_VOLTAGE: 14.387
   response: 612F1056258533833
+- expected_values:
+    3SERIES_IBS_VOLTAGE: 14.412
+  response: 612F105625853384C
+- expected_values:
+    3SERIES_IBS_VOLTAGE: 14.465
+  response: 612F1056258533881
+- expected_values:
+    3SERIES_IBS_VOLTAGE: 14.684
+  response: 612F105625853395C

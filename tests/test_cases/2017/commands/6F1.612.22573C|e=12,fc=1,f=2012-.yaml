@@ -7,5 +7,17 @@ test_cases:
     3SERIES_DIFF_P_BEFORE: 0.21094
   response: 612F10562573C001B
 - expected_values:
+    3SERIES_DIFF_P_BEFORE: 0.25
+  response: 612F10562573C0020
+- expected_values:
     3SERIES_DIFF_P_BEFORE: 0.38281
   response: 612F10562573C0031
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: 0.625
+  response: 612F10562573C0050
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: 0.72656
+  response: 612F10562573C005D
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: 1.38281
+  response: 612F10562573C00B1

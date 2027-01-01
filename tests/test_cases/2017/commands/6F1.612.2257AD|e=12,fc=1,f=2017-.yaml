@@ -4,6 +4,15 @@ test_cases:
     3SERIES_AIR_MASS_FLOW_AIR: 0
   response: 612F1056257AD0000
 - expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 4.03125
+  response: 612F1056257AD0081
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 4.46875
+  response: 612F1056257AD008F
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_AIR: 4.75
+  response: 612F1056257AD0098
+- expected_values:
     3SERIES_AIR_MASS_FLOW_AIR: 5.125
   response: 612F1056257AD00A4
 - expected_values:

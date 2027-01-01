@@ -4,17 +4,11 @@ test_cases:
     3SERIES_FILTERED_RAIL_P_ACT_P: 134.28
   response: 612F1056256581A3A
 - expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 134.68
-  response: 612F1056256581A4E
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 135.1
-  response: 612F1056256581A63
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 135.26
-  response: 612F1056256581A6B
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 136.12
-  response: 612F1056256581A96
-- expected_values:
     3SERIES_FILTERED_RAIL_P_ACT_P: 137.08
   response: 612F1056256581AC6
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT_P: 256.58
+  response: 612F105625658321D
+- expected_values:
+    3SERIES_FILTERED_RAIL_P_ACT_P: 348.88
+  response: 612F1056256584424

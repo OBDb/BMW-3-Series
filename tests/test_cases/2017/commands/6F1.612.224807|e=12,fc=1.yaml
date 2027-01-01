@@ -4,6 +4,15 @@ test_cases:
     3SERIES_RPM: 0
   response: 612F1056248070000
 - expected_values:
+    3SERIES_RPM: 777
+  response: 612F1056248070612
+- expected_values:
+    3SERIES_RPM: 1626.5
+  response: 612F1056248070CB5
+- expected_values:
+    3SERIES_RPM: 1708
+  response: 612F1056248070D58
+- expected_values:
     3SERIES_RPM: 1725.5
   response: 612F1056248070D7B
 - expected_values:
@@ -18,3 +27,6 @@ test_cases:
 - expected_values:
     3SERIES_RPM: 1857
   response: 612F1056248070E82
+- expected_values:
+    3SERIES_RPM: 2096
+  response: 612F1056248071060

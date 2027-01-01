@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_TRANS_OIL_T_LESS_80: 92.89703
   response: 612F105624AF5EDD1
+- expected_values:
+    3SERIES_TRANS_OIL_T_LESS_80: 92.89856
+  response: 612F105624AF5EDD2

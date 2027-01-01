@@ -4,6 +4,9 @@ test_cases:
     3SERIES_CERAMIC_T_WIDE_RANGE: -273
   response: 612F10562588C0000
 - expected_values:
+    3SERIES_CERAMIC_T_WIDE_RANGE: 784.72501
+  response: 612F10562588CB050
+- expected_values:
     3SERIES_CERAMIC_T_WIDE_RANGE: 784.95938
   response: 612F10562588CB05A
 - expected_values:

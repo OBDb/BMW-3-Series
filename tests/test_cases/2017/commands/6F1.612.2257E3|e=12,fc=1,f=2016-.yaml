@@ -15,3 +15,12 @@ test_cases:
 - expected_values:
     3SERIES_TIME_SINCE_LAST_REFUELING: 5448
   response: 612F1056257E31548
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 5784
+  response: 612F1056257E31698
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 5785
+  response: 612F1056257E31699
+- expected_values:
+    3SERIES_TIME_SINCE_LAST_REFUELING: 5786
+  response: 612F1056257E3169A

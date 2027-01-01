@@ -4,6 +4,12 @@ test_cases:
     3SERIES_OUTPUT_DUTY_TANK: 0
   response: 612F105624A770000
 - expected_values:
+    3SERIES_OUTPUT_DUTY_TANK: 48.45276
+  response: 612F105624A777C0A
+- expected_values:
+    3SERIES_OUTPUT_DUTY_TANK: 49.42627
+  response: 612F105624A777E88
+- expected_values:
     3SERIES_OUTPUT_DUTY_TANK: 57.05872
   response: 612F105624A779212
 - expected_values:
@@ -15,3 +21,6 @@ test_cases:
 - expected_values:
     3SERIES_OUTPUT_DUTY_TANK: 57.3761
   response: 612F105624A7792E2
+- expected_values:
+    3SERIES_OUTPUT_DUTY_TANK: 75.0824
+  response: 612F105624A77C036

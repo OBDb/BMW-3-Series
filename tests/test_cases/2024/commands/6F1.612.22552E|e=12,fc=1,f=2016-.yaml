@@ -1,5 +1,8 @@
 command_id: 6F1.612.22552E|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_STAT_FRICTIONAL: 0
+  response: 612F10462552E00
+- expected_values:
     3SERIES_STAT_FRICTIONAL: 1
   response: 612F10462552E01

@@ -7,8 +7,23 @@ test_cases:
     3SERIES_TGT_WHL_TQ_ACCEL: 21
   response: 612F10562553B0015
 - expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 22
+  response: 612F10562553B0016
+- expected_values:
     3SERIES_TGT_WHL_TQ_ACCEL: 27
   response: 612F10562553B001B
 - expected_values:
     3SERIES_TGT_WHL_TQ_ACCEL: 30
   response: 612F10562553B001E
+- expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 302
+  response: 612F10562553B012E
+- expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 531
+  response: 612F10562553B0213
+- expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 537
+  response: 612F10562553B0219
+- expected_values:
+    3SERIES_TGT_WHL_TQ_ACCEL: 1084
+  response: 612F10562553B043C

@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     3SERIES_AMBIENT_P_SENS: 99.08594
   response: 612F1056258346316
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 99.24219
+  response: 612F105625834633E
+- expected_values:
+    3SERIES_AMBIENT_P_SENS: 99.30078
+  response: 612F105625834634D

@@ -1,6 +1,9 @@
 command_id: 6F1.612.225909|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_MIN_FROZEN_SUP_V: 12.2
+  response: 612F1046259097A
+- expected_values:
     3SERIES_MIN_FROZEN_SUP_V: 12.3
   response: 612F1046259097B
 - expected_values:
@@ -12,3 +15,12 @@ test_cases:
 - expected_values:
     3SERIES_MIN_FROZEN_SUP_V: 12.7
   response: 612F1046259097F
+- expected_values:
+    3SERIES_MIN_FROZEN_SUP_V: 13
+  response: 612F10462590982
+- expected_values:
+    3SERIES_MIN_FROZEN_SUP_V: 13.3
+  response: 612F10462590985
+- expected_values:
+    3SERIES_MIN_FROZEN_SUP_V: 13.9
+  response: 612F1046259098B

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     3SERIES_ACT_POWER_CONS: 2
   response: 612F10462595039
+- expected_values:
+    3SERIES_ACT_POWER_CONS: 3
+  response: 612F1046259503A

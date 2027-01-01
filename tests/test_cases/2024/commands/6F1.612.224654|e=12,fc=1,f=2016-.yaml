@@ -12,3 +12,18 @@ test_cases:
 - expected_values:
     3SERIES_RAW_ELEC_WASTEGATE: 2.09668
   response: 612F1056246540863
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 2.14746
+  response: 612F1056246540897
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 2.30176
+  response: 612F1056246540935
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 3.70898
+  response: 612F1056246540ED6
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 7.19824
+  response: 612F1056246541CCB
+- expected_values:
+    3SERIES_RAW_ELEC_WASTEGATE: 17.78516
+  response: 612F1056246544724

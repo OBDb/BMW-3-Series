@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     3SERIES_ENG_T_98_112_DEGREES: 87.24976
   response: 612F105624AECDF5C
+- expected_values:
+    3SERIES_ENG_T_98_112_DEGREES: 87.25586
+  response: 612F105624AECDF60
+- expected_values:
+    3SERIES_ENG_T_98_112_DEGREES: 87.25739
+  response: 612F105624AECDF61

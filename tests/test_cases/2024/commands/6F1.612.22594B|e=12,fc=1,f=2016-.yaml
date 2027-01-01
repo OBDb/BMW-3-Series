@@ -4,6 +4,15 @@ test_cases:
     3SERIES_FUEL_PMP_CTRL_DUTY: 2
   response: 612F10562594B00C8
 - expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 31.47
+  response: 612F10562594B0C4B
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 31.65
+  response: 612F10562594B0C5D
+- expected_values:
+    3SERIES_FUEL_PMP_CTRL_DUTY: 32.46
+  response: 612F10562594B0CAE
+- expected_values:
     3SERIES_FUEL_PMP_CTRL_DUTY: 39.82
   response: 612F10562594B0F8E
 - expected_values:

@@ -4,6 +4,15 @@ test_cases:
     3SERIES_GEN_SPD: 0
   response: 612F1056257B50000
 - expected_values:
+    3SERIES_GEN_SPD: 2010
+  response: 612F1056257B507DA
+- expected_values:
+    3SERIES_GEN_SPD: 2088
+  response: 612F1056257B50828
+- expected_values:
+    3SERIES_GEN_SPD: 2439
+  response: 612F1056257B50987
+- expected_values:
     3SERIES_GEN_SPD: 4665
   response: 612F1056257B51239
 - expected_values:

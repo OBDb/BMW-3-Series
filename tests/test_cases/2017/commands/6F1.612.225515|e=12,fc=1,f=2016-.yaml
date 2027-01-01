@@ -4,6 +4,9 @@ test_cases:
     3SERIES_ENG_T_FIRST_START: 62.86
   response: 612F1056255150D20
 - expected_values:
+    3SERIES_ENG_T_FIRST_START: 78.26
+  response: 612F1056255150DBA
+- expected_values:
     3SERIES_ENG_T_FIRST_START: 106.36
   response: 612F1056255150ED3
 - expected_values:

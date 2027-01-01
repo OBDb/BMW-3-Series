@@ -1,12 +1,27 @@
 command_id: 6F1.612.22550F|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_SHUTDOWN_TIME_32_BIT: 0
+  response: |-
+    612F1100762550F0000
+    612F1210000FFFFFFFF
+- expected_values:
     3SERIES_SHUTDOWN_TIME_32_BIT: 2
   response: |-
     612F1100762550F0000
     612F1210002FFFFFFFF
 - expected_values:
+    3SERIES_SHUTDOWN_TIME_32_BIT: 241
+  response: |-
+    612F1100762550F0000
+    612F12100F1FFFFFFFF
+- expected_values:
     3SERIES_SHUTDOWN_TIME_32_BIT: 5575
   response: |-
     612F1100762550F0000
     612F12115C7FFFFFFFF
+- expected_values:
+    3SERIES_SHUTDOWN_TIME_32_BIT: 8797
+  response: |-
+    612F1100762550F0000
+    612F121225DFFFFFFFF

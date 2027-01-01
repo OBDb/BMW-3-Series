@@ -4,6 +4,15 @@ test_cases:
     3SERIES_FUEL_VOLUME_FLOW: 0
   response: 612F1056256560000
 - expected_values:
+    3SERIES_FUEL_VOLUME_FLOW: 0.35164
+  response: 612F1056256560127
+- expected_values:
+    3SERIES_FUEL_VOLUME_FLOW: 0.38382
+  response: 612F1056256560142
+- expected_values:
+    3SERIES_FUEL_VOLUME_FLOW: 0.48872
+  response: 612F105625656019A
+- expected_values:
     3SERIES_FUEL_VOLUME_FLOW: 1.42682
   response: 612F10562565604AD
 - expected_values:
@@ -15,3 +24,6 @@ test_cases:
 - expected_values:
     3SERIES_FUEL_VOLUME_FLOW: 3.82394
   response: 612F1056256560C88
+- expected_values:
+    3SERIES_FUEL_VOLUME_FLOW: 4.0528
+  response: 612F1056256560D48

@@ -4,5 +4,14 @@ test_cases:
     3SERIES_ENG_STOP_POS: 1.49414
   response: 612F10562592E0044
 - expected_values:
+    3SERIES_ENG_STOP_POS: 361.49414
+  response: 612F10562592E4044
+- expected_values:
+    3SERIES_ENG_STOP_POS: 541.49414
+  response: 612F10562592E6044
+- expected_values:
+    3SERIES_ENG_STOP_POS: 667.50732
+  response: 612F10562592E76AB
+- expected_values:
     3SERIES_ENG_STOP_POS: 691.50146
   response: 612F10562592E7AEF

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_TQ_TQ_ADPT: -7.3
   response: 612F105625643FFB7
+- expected_values:
+    3SERIES_TQ_TQ_ADPT: -2.7
+  response: 612F105625643FFE5

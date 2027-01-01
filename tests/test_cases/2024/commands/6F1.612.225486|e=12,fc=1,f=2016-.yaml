@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     3SERIES_CRANK_POS_START: 54
   response: 612F1056254860900
+- expected_values:
+    3SERIES_CRANK_POS_START: 150
+  response: 612F1056254861900

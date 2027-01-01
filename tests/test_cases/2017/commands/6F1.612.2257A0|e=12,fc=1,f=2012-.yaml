@@ -4,11 +4,23 @@ test_cases:
     3SERIES_REFERENCE_TQ_MIS: 0
   response: 612F1056257A00000
 - expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 1.83563
+  response: 612F1056257A004B3
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 3.09753
+  response: 612F1056257A007EE
+- expected_values:
     3SERIES_REFERENCE_TQ_MIS: 3.8681
   response: 612F1056257A009E7
 - expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 4.83398
+  response: 612F1056257A00C60
+- expected_values:
     3SERIES_REFERENCE_TQ_MIS: 5.65338
   response: 612F1056257A00E79
+- expected_values:
+    3SERIES_REFERENCE_TQ_MIS: 9.27582
+  response: 612F1056257A017BF
 - expected_values:
     3SERIES_REFERENCE_TQ_MIS: 18.8324
   response: 612F1056257A03036

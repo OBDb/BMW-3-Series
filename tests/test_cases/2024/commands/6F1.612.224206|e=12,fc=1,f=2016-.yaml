@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     3SERIES_MASS_FLOW_THROUGH_1: 10.03125
   response: 612F1056242060141
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 15.0625
+  response: 612F10562420601E2
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 18.09375
+  response: 612F1056242060243
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 38.21875
+  response: 612F10562420604C7
+- expected_values:
+    3SERIES_MASS_FLOW_THROUGH_1: 40.875
+  response: 612F105624206051C

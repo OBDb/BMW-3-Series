@@ -5,3 +5,8 @@ test_cases:
   response: |-
     630F1100A62DB570000
     630F121008C000003FF
+- expected_values:
+    3SERIES_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121EB06FFF403FF

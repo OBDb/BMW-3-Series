@@ -4,6 +4,12 @@ test_cases:
     3SERIES_P_DIFF_EJECTOR_PMP: 0
   response: 612F1056259560000
 - expected_values:
+    3SERIES_P_DIFF_EJECTOR_PMP: 0.15625
+  response: 612F1056259560028
+- expected_values:
+    3SERIES_P_DIFF_EJECTOR_PMP: 0.21484
+  response: 612F1056259560037
+- expected_values:
     3SERIES_P_DIFF_EJECTOR_PMP: 0.30469
   response: 612F105625956004E
 - expected_values:
@@ -15,3 +21,6 @@ test_cases:
 - expected_values:
     3SERIES_P_DIFF_EJECTOR_PMP: -2.56641
   response: 612F105625956FD6F
+- expected_values:
+    3SERIES_P_DIFF_EJECTOR_PMP: -0.88281
+  response: 612F105625956FF1E

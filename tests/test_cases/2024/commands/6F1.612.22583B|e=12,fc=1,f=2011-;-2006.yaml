@@ -1,5 +1,8 @@
 command_id: 6F1.612.22583B|e=12,fc=1,f=2011-;-2006
 test_cases:
 - expected_values:
+    3SERIES_FUEL_TANK2: 28
+  response: 612F10462583B1C
+- expected_values:
     3SERIES_FUEL_TANK2: 29
   response: 612F10462583B1D

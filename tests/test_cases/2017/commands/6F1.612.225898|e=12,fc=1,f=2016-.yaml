@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     3SERIES_MACHINE_TGT_V: 14.6
   response: 612F1056258983908
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 14.7
+  response: 612F105625898396C
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 14.9
+  response: 612F1056258983A34

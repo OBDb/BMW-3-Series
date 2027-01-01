@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     3SERIES_P_SUCTION_JET_PMP: 99
   response: 612F1056257D16300
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 99.07422
+  response: 612F1056257D16313
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 99.23438
+  response: 612F1056257D1633C
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 99.28516
+  response: 612F1056257D16349

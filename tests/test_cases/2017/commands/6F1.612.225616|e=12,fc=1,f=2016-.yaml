@@ -10,5 +10,17 @@ test_cases:
     3SERIES_T_DIFF_RESPECTIVE: -14.37
   response: 612F105625616FA63
 - expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -11.74
+  response: 612F105625616FB6A
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -11.41
+  response: 612F105625616FB8B
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -11.4
+  response: 612F105625616FB8C
+- expected_values:
+    3SERIES_T_DIFF_RESPECTIVE: -11.32
+  response: 612F105625616FB94
+- expected_values:
     3SERIES_T_DIFF_RESPECTIVE: -7.58
   response: 612F105625616FD0A

@@ -1,5 +1,20 @@
 command_id: 6F1.612.225513|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_AAT_UNFILTERED: 18.5
+  response: 612F10462551375
+- expected_values:
+    3SERIES_AAT_UNFILTERED: 19
+  response: 612F10462551376
+- expected_values:
+    3SERIES_AAT_UNFILTERED: 20
+  response: 612F10462551378
+- expected_values:
+    3SERIES_AAT_UNFILTERED: 21
+  response: 612F1046255137A
+- expected_values:
+    3SERIES_AAT_UNFILTERED: 22
+  response: 612F1046255137C
+- expected_values:
     3SERIES_AAT_UNFILTERED: 25
   response: 612F10462551382

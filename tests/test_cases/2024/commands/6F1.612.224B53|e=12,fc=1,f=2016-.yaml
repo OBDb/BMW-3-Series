@@ -4,15 +4,6 @@ test_cases:
     3SERIES_CYL_SPECIFIC_ANGULAR_4: 0.125
   response: 612F105624B530002
 - expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_4: 0.75
-  response: 612F105624B53000C
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_4: 1.5625
-  response: 612F105624B530019
-- expected_values:
-    3SERIES_CYL_SPECIFIC_ANGULAR_4: 6
-  response: 612F105624B530060
-- expected_values:
     3SERIES_CYL_SPECIFIC_ANGULAR_4: -2.0625
   response: 612F105624B53FFDF
 - expected_values:

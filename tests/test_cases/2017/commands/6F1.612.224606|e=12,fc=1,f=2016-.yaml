@@ -1,6 +1,9 @@
 command_id: 6F1.612.224606|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_BAT_CURRENT: -2.16
+  response: 612F10562460609A9
+- expected_values:
     3SERIES_BAT_CURRENT: -2
   response: 612F10562460609AB
 - expected_values:

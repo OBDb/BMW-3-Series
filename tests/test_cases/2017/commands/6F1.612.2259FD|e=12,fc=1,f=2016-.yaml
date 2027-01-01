@@ -1,6 +1,9 @@
 command_id: 6F1.612.2259FD|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: 4.5
+  response: 612F1046259FD06
+- expected_values:
     3SERIES_TGT_IGN_ANG_TQ: 7.5
   response: 612F1046259FD0A
 - expected_values:
@@ -10,8 +13,14 @@ test_cases:
     3SERIES_TGT_IGN_ANG_TQ: 10.5
   response: 612F1046259FD0E
 - expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: 21
+  response: 612F1046259FD1C
+- expected_values:
     3SERIES_TGT_IGN_ANG_TQ: 22.5
   response: 612F1046259FD1E
 - expected_values:
     3SERIES_TGT_IGN_ANG_TQ: -9.75
   response: 612F1046259FDF3
+- expected_values:
+    3SERIES_TGT_IGN_ANG_TQ: -6
+  response: 612F1046259FDF8

@@ -1,8 +1,23 @@
 command_id: 6F1.612.22480D|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_ROAD_LONGITUDINAL: -3.85
+  response: 612F10562480D04B3
+- expected_values:
     3SERIES_ROAD_LONGITUDINAL: -3.1
   response: 612F10562480D04C2
 - expected_values:
     3SERIES_ROAD_LONGITUDINAL: -3.05
   response: 612F10562480D04C3
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: -0.2
+  response: 612F10562480D04FC
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: -0.15
+  response: 612F10562480D04FD
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0
+  response: 612F10562480D0500
+- expected_values:
+    3SERIES_ROAD_LONGITUDINAL: 0.95
+  response: 612F10562480D0513

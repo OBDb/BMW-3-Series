@@ -1,6 +1,12 @@
 command_id: 6F1.612.2256F6|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_CELL_V_CELL_5: 2.162
+  response: 612F1056256F60872
+- expected_values:
+    3SERIES_CELL_V_CELL_5: 2.166
+  response: 612F1056256F60876
+- expected_values:
     3SERIES_CELL_V_CELL_5: 2.168
   response: 612F1056256F60878
 - expected_values:
@@ -15,3 +21,9 @@ test_cases:
 - expected_values:
     3SERIES_CELL_V_CELL_5: 2.179
   response: 612F1056256F60883
+- expected_values:
+    3SERIES_CELL_V_CELL_5: 2.207
+  response: 612F1056256F6089F
+- expected_values:
+    3SERIES_CELL_V_CELL_5: 2.243
+  response: 612F1056256F608C3

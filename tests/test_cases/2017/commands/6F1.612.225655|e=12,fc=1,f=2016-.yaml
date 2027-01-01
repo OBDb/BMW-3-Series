@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     3SERIES_DEFAULT_GEN_TGT_V: 14.6
   response: 612F1056256550092
+- expected_values:
+    3SERIES_DEFAULT_GEN_TGT_V: 14.7
+  response: 612F1056256550093
+- expected_values:
+    3SERIES_DEFAULT_GEN_TGT_V: 14.9
+  response: 612F1056256550095

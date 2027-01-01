@@ -1,20 +1,8 @@
 command_id: 6F1.612.225549|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    3SERIES_ADDITIONAL_ENERGY_V: 2.6
-  response: 612F1056255490A28
+    3SERIES_ADDITIONAL_ENERGY_V: 2.597
+  response: 612F1056255490A25
 - expected_values:
-    3SERIES_ADDITIONAL_ENERGY_V: 2.603
-  response: 612F1056255490A2B
-- expected_values:
-    3SERIES_ADDITIONAL_ENERGY_V: 2.604
-  response: 612F1056255490A2C
-- expected_values:
-    3SERIES_ADDITIONAL_ENERGY_V: 2.608
-  response: 612F1056255490A30
-- expected_values:
-    3SERIES_ADDITIONAL_ENERGY_V: 2.61
-  response: 612F1056255490A32
-- expected_values:
-    3SERIES_ADDITIONAL_ENERGY_V: 2.613
-  response: 612F1056255490A35
+    3SERIES_ADDITIONAL_ENERGY_V: 2.7
+  response: 612F1056255490A8C

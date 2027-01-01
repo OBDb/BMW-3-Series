@@ -1,23 +1,11 @@
 command_id: 6F1.612.225658|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 105.92
-  response: 612F10562565814B0
+    3SERIES_FILTERED_RAIL_P_ACT_P: 99.34
+  response: 612F1056256581367
 - expected_values:
     3SERIES_FILTERED_RAIL_P_ACT_P: 111.14
   response: 612F10562565815B5
 - expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 115.18
-  response: 612F105625658167F
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 177.48
-  response: 612F10562565822AA
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 200.48
-  response: 612F1056256582728
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 200.7
-  response: 612F1056256582733
-- expected_values:
-    3SERIES_FILTERED_RAIL_P_ACT_P: 200.82
-  response: 612F1056256582739
+    3SERIES_FILTERED_RAIL_P_ACT_P: 199.7
+  response: 612F1056256582701

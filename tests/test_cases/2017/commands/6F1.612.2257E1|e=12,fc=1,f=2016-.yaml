@@ -7,6 +7,15 @@ test_cases:
     3SERIES_REL_FUEL_MASS: 20.39062
   response: 612F1056257E101B3
 - expected_values:
+    3SERIES_REL_FUEL_MASS: 27.65625
+  response: 612F1056257E1024E
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 30.65625
+  response: 612F1056257E1028E
+- expected_values:
+    3SERIES_REL_FUEL_MASS: 33.60938
+  response: 612F1056257E102CD
+- expected_values:
     3SERIES_REL_FUEL_MASS: 50.76562
   response: 612F1056257E1043B
 - expected_values:

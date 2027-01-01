@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     3SERIES_AAT_12_2: -39.75
   response: 612F1056258170B64
+- expected_values:
+    3SERIES_AAT_12_2: -39.75
+  response: 612F1056258170B69
+- expected_values:
+    3SERIES_AAT_12_2: -39.75
+  response: 612F1056258170B6E

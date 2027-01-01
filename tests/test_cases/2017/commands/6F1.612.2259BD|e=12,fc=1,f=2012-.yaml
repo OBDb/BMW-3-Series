@@ -6,6 +6,11 @@ test_cases:
     612F110076259BD0000
     612F1210000FFFFFFFF
 - expected_values:
+    3SERIES_AVG_CAM_ROT_ANG: 0.06592
+  response: |-
+    612F110076259BD0000
+    612F1210003FFFFFFFF
+- expected_values:
     3SERIES_AVG_CAM_ROT_ANG: -0.26367
   response: |-
     612F110076259BDFFFF

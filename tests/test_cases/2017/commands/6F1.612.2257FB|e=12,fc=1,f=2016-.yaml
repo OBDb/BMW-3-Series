@@ -10,8 +10,17 @@ test_cases:
     3SERIES_INT_CAM_ADJUSTER_1: 39.70032
   response: 612F1056257FB32D1
 - expected_values:
+    3SERIES_INT_CAM_ADJUSTER_1: 42.54456
+  response: 612F1056257FB3675
+- expected_values:
+    3SERIES_INT_CAM_ADJUSTER_1: 43.65234
+  response: 612F1056257FB37E0
+- expected_values:
     3SERIES_INT_CAM_ADJUSTER_1: 44.13757
   response: 612F1056257FB387F
+- expected_values:
+    3SERIES_INT_CAM_ADJUSTER_1: 44.61365
+  response: 612F1056257FB391B
 - expected_values:
     3SERIES_INT_CAM_ADJUSTER_1: 45.75195
   response: 612F1056257FB3A90

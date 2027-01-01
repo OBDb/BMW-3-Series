@@ -7,6 +7,12 @@ test_cases:
     3SERIES_TGT_V_VVT_POS: 0.6
   response: 612F1056258F60300
 - expected_values:
+    3SERIES_TGT_V_VVT_POS: 2.60156
+  response: 612F1056258F60D02
+- expected_values:
+    3SERIES_TGT_V_VVT_POS: 2.84766
+  response: 612F1056258F60E3D
+- expected_values:
     3SERIES_TGT_V_VVT_POS: -2.18438
   response: 612F1056258F6F514
 - expected_values:

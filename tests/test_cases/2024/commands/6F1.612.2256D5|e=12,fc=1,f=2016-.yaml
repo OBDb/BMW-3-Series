@@ -1,6 +1,15 @@
 command_id: 6F1.612.2256D5|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 0.027
+  response: 612F1056256D5001B
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 12.772
+  response: 612F1056256D531E4
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 12.8
+  response: 612F1056256D53200
+- expected_values:
     3SERIES_V_BEHIND_INJ_IGN: 12.855
   response: 612F1056256D53237
 - expected_values:
@@ -9,3 +18,6 @@ test_cases:
 - expected_values:
     3SERIES_V_BEHIND_INJ_IGN: 12.965
   response: 612F1056256D532A5
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 13.158
+  response: 612F1056256D53366

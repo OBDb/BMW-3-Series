@@ -4,20 +4,8 @@ test_cases:
     3SERIES_ACT_INT_SPREAD: 0
   response: 612F10562452E0000
 - expected_values:
-    3SERIES_ACT_INT_SPREAD: 67.5
-  response: 612F10562452E02A3
-- expected_values:
-    3SERIES_ACT_INT_SPREAD: 71
-  response: 612F10562452E02C6
-- expected_values:
     3SERIES_ACT_INT_SPREAD: 76.3
   response: 612F10562452E02FB
 - expected_values:
-    3SERIES_ACT_INT_SPREAD: 85.5
-  response: 612F10562452E0357
-- expected_values:
-    3SERIES_ACT_INT_SPREAD: 111.9
-  response: 612F10562452E045F
-- expected_values:
-    3SERIES_ACT_INT_SPREAD: 122.5
-  response: 612F10562452E04C9
+    3SERIES_ACT_INT_SPREAD: 107.1
+  response: 612F10562452E042F

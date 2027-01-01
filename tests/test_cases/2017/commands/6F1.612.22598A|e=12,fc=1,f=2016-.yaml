@@ -7,11 +7,20 @@ test_cases:
     3SERIES_OUTPUT_CURRENT_ELEC: 41.625
   response: 612F10562598A014D
 - expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 41.75
+  response: 612F10562598A014E
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 42.125
+  response: 612F10562598A0151
+- expected_values:
     3SERIES_OUTPUT_CURRENT_ELEC: 43.25
   response: 612F10562598A015A
 - expected_values:
     3SERIES_OUTPUT_CURRENT_ELEC: 44
   response: 612F10562598A0160
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 44.375
+  response: 612F10562598A0163
 - expected_values:
     3SERIES_OUTPUT_CURRENT_ELEC: 47.75
   response: 612F10562598A017E

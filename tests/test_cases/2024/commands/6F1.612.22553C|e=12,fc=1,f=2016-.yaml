@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F1100762553C0000
     612F1210000FFFFFFFF
+- expected_values:
+    3SERIES_TQ_LIM_STAT: 4
+  response: |-
+    612F1100762553C0000
+    612F1210004FFFFFFFF

@@ -4,20 +4,8 @@ test_cases:
     3SERIES_TGT_INT_SPREAD: 0
   response: 612F10562452B0000
 - expected_values:
-    3SERIES_TGT_INT_SPREAD: 68
-  response: 612F10562452B02A8
-- expected_values:
-    3SERIES_TGT_INT_SPREAD: 71.4
-  response: 612F10562452B02CA
-- expected_values:
     3SERIES_TGT_INT_SPREAD: 76.7
   response: 612F10562452B02FF
 - expected_values:
-    3SERIES_TGT_INT_SPREAD: 85.5
-  response: 612F10562452B0357
-- expected_values:
-    3SERIES_TGT_INT_SPREAD: 112
-  response: 612F10562452B0460
-- expected_values:
-    3SERIES_TGT_INT_SPREAD: 122.5
-  response: 612F10562452B04C9
+    3SERIES_TGT_INT_SPREAD: 107.1
+  response: 612F10562452B042F

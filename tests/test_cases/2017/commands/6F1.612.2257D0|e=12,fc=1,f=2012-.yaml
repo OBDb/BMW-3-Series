@@ -4,6 +4,12 @@ test_cases:
     3SERIES_FILTERED_P_DIFF: 0.69922
   response: 612F1056257D000B3
 - expected_values:
+    3SERIES_FILTERED_P_DIFF: 4.97266
+  response: 612F1056257D004F9
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: 5.26953
+  response: 612F1056257D00545
+- expected_values:
     3SERIES_FILTERED_P_DIFF: 8.31641
   response: 612F1056257D00851
 - expected_values:
@@ -18,6 +24,9 @@ test_cases:
 - expected_values:
     3SERIES_FILTERED_P_DIFF: 31.60156
   response: 612F1056257D01F9A
+- expected_values:
+    3SERIES_FILTERED_P_DIFF: 42.21875
+  response: 612F1056257D02A38
 - expected_values:
     3SERIES_FILTERED_P_DIFF: -10.97656
   response: 612F1056257D0F506

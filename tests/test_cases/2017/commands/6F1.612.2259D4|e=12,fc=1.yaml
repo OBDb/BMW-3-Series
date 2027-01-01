@@ -10,6 +10,9 @@ test_cases:
     3SERIES_IAT_PRE_THROTTLE: 37.99219
   response: 612F1056259D433D5
 - expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 45
+  response: 612F1056259D43500
+- expected_values:
     3SERIES_IAT_PRE_THROTTLE: 46.5
   response: 612F1056259D43540
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     3SERIES_IAT_PRE_THROTTLE: 47.20312
   response: 612F1056259D4355E
+- expected_values:
+    3SERIES_IAT_PRE_THROTTLE: 48.89062
+  response: 612F1056259D435A6

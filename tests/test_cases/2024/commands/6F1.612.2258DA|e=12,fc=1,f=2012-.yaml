@@ -4,6 +4,9 @@ test_cases:
     3SERIES_COORDINATED_TQ: 0
   response: 612F1056258DA0000
 - expected_values:
+    3SERIES_COORDINATED_TQ: 2.40936
+  response: 612F1056258DA062B
+- expected_values:
     3SERIES_COORDINATED_TQ: 5.29327
   response: 612F1056258DA0D8D
 - expected_values:
@@ -18,3 +21,9 @@ test_cases:
 - expected_values:
     3SERIES_COORDINATED_TQ: 5.88379
   response: 612F1056258DA0F10
+- expected_values:
+    3SERIES_COORDINATED_TQ: 6.62079
+  response: 612F1056258DA10F3
+- expected_values:
+    3SERIES_COORDINATED_TQ: 20.84808
+  response: 612F1056258DA355F

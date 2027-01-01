@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     3SERIES_ACCEPTED_GEN_TQ: 71.9
   response: 612F10562461702CF
+- expected_values:
+    3SERIES_ACCEPTED_GEN_TQ: 91.3
+  response: 612F1056246170391
+- expected_values:
+    3SERIES_ACCEPTED_GEN_TQ: 440.4
+  response: 612F1056246171134

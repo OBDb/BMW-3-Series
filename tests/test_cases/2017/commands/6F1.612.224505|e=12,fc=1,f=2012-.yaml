@@ -7,17 +7,5 @@ test_cases:
     3SERIES_INT_CAM_TIM_TGT_ANG: -48.10156
   response: 612F105624505E7F3
 - expected_values:
-    3SERIES_INT_CAM_TIM_TGT_ANG: -45.70312
-  response: 612F105624505E926
-- expected_values:
-    3SERIES_INT_CAM_TIM_TGT_ANG: -44.90625
-  response: 612F105624505E98C
-- expected_values:
-    3SERIES_INT_CAM_TIM_TGT_ANG: -36.10156
-  response: 612F105624505EDF3
-- expected_values:
-    3SERIES_INT_CAM_TIM_TGT_ANG: -10.5
-  response: 612F105624505FAC0
-- expected_values:
     3SERIES_INT_CAM_TIM_TGT_ANG: -0.10156
   response: 612F105624505FFF3

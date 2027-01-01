@@ -4,8 +4,14 @@ test_cases:
     3SERIES_OIL_SUMP_T: 0
   response: 612F1056244250000
 - expected_values:
+    3SERIES_OIL_SUMP_T: 95
+  response: 612F10562442503B6
+- expected_values:
     3SERIES_OIL_SUMP_T: 98
   response: 612F10562442503D4
+- expected_values:
+    3SERIES_OIL_SUMP_T: 99
+  response: 612F10562442503DE
 - expected_values:
     3SERIES_OIL_SUMP_T: 100
   response: 612F10562442503E8

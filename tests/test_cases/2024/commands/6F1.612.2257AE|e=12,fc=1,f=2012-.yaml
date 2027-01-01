@@ -1,8 +1,17 @@
 command_id: 6F1.612.2257AE|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 0
+  response: 612F1056257AE0000
+- expected_values:
     3SERIES_TGT_SPD_ELEC_FAN: 15.625
   response: 612F1056257AE2800
 - expected_values:
     3SERIES_TGT_SPD_ELEC_FAN: 20.70312
   response: 612F1056257AE3500
+- expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 22.65625
+  response: 612F1056257AE3A00
+- expected_values:
+    3SERIES_TGT_SPD_ELEC_FAN: 35.9375
+  response: 612F1056257AE5C00

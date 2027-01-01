@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     3SERIES_OP_HOURS_CNT_12: 42324
   response: 612F10562583D1B8E
+- expected_values:
+    3SERIES_OP_HOURS_CNT_12: 42330
+  response: 612F10562583D1B8F

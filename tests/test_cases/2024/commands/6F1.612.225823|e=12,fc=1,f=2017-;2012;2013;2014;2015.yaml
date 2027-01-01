@@ -1,8 +1,20 @@
 command_id: 6F1.612.225823|e=12,fc=1,f=2017-;2012;2013;2014;2015
 test_cases:
 - expected_values:
+    3SERIES_SHUTDOWN_TIME: 0
+  response: 612F1056258230000
+- expected_values:
     3SERIES_SHUTDOWN_TIME: 3
   response: 612F1056258230003
 - expected_values:
+    3SERIES_SHUTDOWN_TIME: 94
+  response: 612F105625823005E
+- expected_values:
+    3SERIES_SHUTDOWN_TIME: 312
+  response: 612F1056258230138
+- expected_values:
     3SERIES_SHUTDOWN_TIME: 5576
   response: 612F10562582315C8
+- expected_values:
+    3SERIES_SHUTDOWN_TIME: 8798
+  response: 612F105625823225E

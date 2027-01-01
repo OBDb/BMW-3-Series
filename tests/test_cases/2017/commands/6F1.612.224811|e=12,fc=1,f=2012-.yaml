@@ -7,5 +7,11 @@ test_cases:
     3SERIES_VEH_LONGITUDINAL: 0.217
   response: 612F10462481101
 - expected_values:
+    3SERIES_VEH_LONGITUDINAL: 0.651
+  response: 612F10462481103
+- expected_values:
+    3SERIES_VEH_LONGITUDINAL: -1.519
+  response: 612F104624811F9
+- expected_values:
     3SERIES_VEH_LONGITUDINAL: -0.217
   response: 612F104624811FF

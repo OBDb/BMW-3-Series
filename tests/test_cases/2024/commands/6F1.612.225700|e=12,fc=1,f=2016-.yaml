@@ -1,6 +1,9 @@
 command_id: 6F1.612.225700|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 0
+  response: 612F1056257000000
+- expected_values:
     3SERIES_DES_TRANS_INPUT_TQ: 0.8
   response: 612F1056257000008
 - expected_values:
@@ -9,3 +12,15 @@ test_cases:
 - expected_values:
     3SERIES_DES_TRANS_INPUT_TQ: 1
   response: 612F105625700000A
+- expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 5.2
+  response: 612F1056257000034
+- expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 41.6
+  response: 612F10562570001A0
+- expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 72.2
+  response: 612F10562570002D2
+- expected_values:
+    3SERIES_DES_TRANS_INPUT_TQ: 136.7
+  response: 612F1056257000557

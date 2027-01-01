@@ -4,20 +4,8 @@ test_cases:
     3SERIES_LINEAR_ACCEL: 0.008
   response: 612F1056255320008
 - expected_values:
-    3SERIES_LINEAR_ACCEL: 0.066
-  response: 612F1056255320042
+    3SERIES_LINEAR_ACCEL: -0.222
+  response: 612F105625532FF22
 - expected_values:
-    3SERIES_LINEAR_ACCEL: 0.164
-  response: 612F10562553200A4
-- expected_values:
-    3SERIES_LINEAR_ACCEL: 0.368
-  response: 612F1056255320170
-- expected_values:
-    3SERIES_LINEAR_ACCEL: 0.376
-  response: 612F1056255320178
-- expected_values:
-    3SERIES_LINEAR_ACCEL: 0.388
-  response: 612F1056255320184
-- expected_values:
-    3SERIES_LINEAR_ACCEL: -0.196
-  response: 612F105625532FF3C
+    3SERIES_LINEAR_ACCEL: -0.004
+  response: 612F105625532FFFC

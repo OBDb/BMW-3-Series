@@ -3,3 +3,15 @@ test_cases:
 - expected_values:
     3SERIES_FUEL_TANK_LEVEL_LEFT: 7
   response: 612F1046259490E
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 10.5
+  response: 612F10462594915
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 11.5
+  response: 612F10462594917
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 12
+  response: 612F10462594918
+- expected_values:
+    3SERIES_FUEL_TANK_LEVEL_LEFT: 14
+  response: 612F1046259491C

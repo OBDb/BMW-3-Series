@@ -4,5 +4,8 @@ test_cases:
     3SERIES_RAW_POS_LO_MECH_STOP: 1.60938
   response: 612F10562576B0670
 - expected_values:
+    3SERIES_RAW_POS_LO_MECH_STOP: 1.86719
+  response: 612F10562576B0778
+- expected_values:
     3SERIES_RAW_POS_LO_MECH_STOP: 1.90625
   response: 612F10562576B07A0

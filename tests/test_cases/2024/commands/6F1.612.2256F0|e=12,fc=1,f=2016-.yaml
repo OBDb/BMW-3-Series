@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     3SERIES_ST_CHG_ENERGY: 40
   response: 612F1046256F028
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 42
+  response: 612F1046256F02A
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 45
+  response: 612F1046256F02D
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 58
+  response: 612F1046256F03A
+- expected_values:
+    3SERIES_ST_CHG_ENERGY: 65
+  response: 612F1046256F041

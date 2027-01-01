@@ -10,5 +10,14 @@ test_cases:
     3SERIES_FUEL_T: 81
   response: 612F104624AD5AC
 - expected_values:
+    3SERIES_FUEL_T: 93
+  response: 612F104624AD5BC
+- expected_values:
+    3SERIES_FUEL_T: 93.75
+  response: 612F104624AD5BD
+- expected_values:
+    3SERIES_FUEL_T: 94.5
+  response: 612F104624AD5BE
+- expected_values:
     3SERIES_FUEL_T: 96
   response: 612F104624AD5C0

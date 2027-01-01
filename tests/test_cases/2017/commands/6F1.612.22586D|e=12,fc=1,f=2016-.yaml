@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     3SERIES_MAX_FROZEN_SUP_V: 14.3
   response: 612F10462586D8F
+- expected_values:
+    3SERIES_MAX_FROZEN_SUP_V: 14.4
+  response: 612F10462586D90
+- expected_values:
+    3SERIES_MAX_FROZEN_SUP_V: 14.6
+  response: 612F10462586D92

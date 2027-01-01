@@ -4,5 +4,17 @@ test_cases:
     3SERIES_INTERNAL_RES_ENERGY: 3.62
   response: 612F1056259AE0712
 - expected_values:
+    3SERIES_INTERNAL_RES_ENERGY: 3.63
+  response: 612F1056259AE0717
+- expected_values:
     3SERIES_INTERNAL_RES_ENERGY: 3.64
   response: 612F1056259AE071C
+- expected_values:
+    3SERIES_INTERNAL_RES_ENERGY: 3.65
+  response: 612F1056259AE0721
+- expected_values:
+    3SERIES_INTERNAL_RES_ENERGY: 3.66
+  response: 612F1056259AE0726
+- expected_values:
+    3SERIES_INTERNAL_RES_ENERGY: 3.67
+  response: 612F1056259AE072B

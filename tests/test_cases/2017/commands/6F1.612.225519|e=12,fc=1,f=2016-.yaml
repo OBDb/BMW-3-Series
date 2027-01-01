@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     3SERIES_MAX_RAW_IAT: 57.26
   response: 612F1056255190CE8
+- expected_values:
+    3SERIES_MAX_RAW_IAT: 70.16
+  response: 612F1056255190D69

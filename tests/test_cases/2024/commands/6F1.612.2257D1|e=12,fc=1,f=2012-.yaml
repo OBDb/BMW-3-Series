@@ -1,8 +1,23 @@
 command_id: 6F1.612.2257D1|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 100.76562
+  response: 612F1056257D164C4
+- expected_values:
     3SERIES_P_SUCTION_JET_PMP: 101.3125
   response: 612F1056257D16550
 - expected_values:
     3SERIES_P_SUCTION_JET_PMP: 101.31641
   response: 612F1056257D16551
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 101.35938
+  response: 612F1056257D1655C
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 101.38281
+  response: 612F1056257D16562
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 101.39844
+  response: 612F1056257D16566
+- expected_values:
+    3SERIES_P_SUCTION_JET_PMP: 101.41016
+  response: 612F1056257D16569

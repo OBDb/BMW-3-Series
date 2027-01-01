@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     3SERIES_EFFECTIVE_ENG_POWER: 0
   response: 612F1056245200000
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 4.53186
+  response: 612F1056245200129
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 11.67297
+  response: 612F10562452002FD

@@ -1,20 +1,14 @@
 command_id: 6F1.612.225896|e=12,fc=1
 test_cases:
 - expected_values:
-    3SERIES_EGT_BEHIND_CAT: 344.35
-  response: 612F105625896181F
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 346.25
-  response: 612F1056258961832
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 348.15
-  response: 612F1056258961845
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 349.45
-  response: 612F1056258961852
-- expected_values:
-    3SERIES_EGT_BEHIND_CAT: 363.15
-  response: 612F10562589618DB
+    3SERIES_EGT_BEHIND_CAT: 310.95
+  response: 612F10562589616D1
 - expected_values:
     3SERIES_EGT_BEHIND_CAT: 364.25
   response: 612F10562589618E6
+- expected_values:
+    3SERIES_EGT_BEHIND_CAT: 444.65
+  response: 612F1056258961C0A
+- expected_values:
+    3SERIES_EGT_BEHIND_CAT: 484.65
+  response: 612F1056258961D9A

@@ -1,8 +1,23 @@
 command_id: 6F1.612.22452A|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_TGT_EXH_SPREAD: 86.4
+  response: 612F10562452A0360
+- expected_values:
+    3SERIES_TGT_EXH_SPREAD: 88.2
+  response: 612F10562452A0372
+- expected_values:
+    3SERIES_TGT_EXH_SPREAD: 103.8
+  response: 612F10562452A040E
+- expected_values:
+    3SERIES_TGT_EXH_SPREAD: 109.5
+  response: 612F10562452A0447
+- expected_values:
     3SERIES_TGT_EXH_SPREAD: 111.2
   response: 612F10562452A0458
 - expected_values:
     3SERIES_TGT_EXH_SPREAD: 112.7
   response: 612F10562452A0467
+- expected_values:
+    3SERIES_TGT_EXH_SPREAD: 120
+  response: 612F10562452A04B0

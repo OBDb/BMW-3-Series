@@ -1,20 +1,11 @@
 command_id: 6F1.612.2257A1|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
-    3SERIES_TGT_AIR_MASS_FLOW: 9.6
-  response: 612F1056257A10060
+    3SERIES_TGT_AIR_MASS_FLOW: 1.1
+  response: 612F1056257A1000B
 - expected_values:
-    3SERIES_TGT_AIR_MASS_FLOW: 9.8
-  response: 612F1056257A10062
+    3SERIES_TGT_AIR_MASS_FLOW: 36.5
+  response: 612F1056257A1016D
 - expected_values:
-    3SERIES_TGT_AIR_MASS_FLOW: 10
-  response: 612F1056257A10064
-- expected_values:
-    3SERIES_TGT_AIR_MASS_FLOW: 10.1
-  response: 612F1056257A10065
-- expected_values:
-    3SERIES_TGT_AIR_MASS_FLOW: 10.5
-  response: 612F1056257A10069
-- expected_values:
-    3SERIES_TGT_AIR_MASS_FLOW: 10.6
-  response: 612F1056257A1006A
+    3SERIES_TGT_AIR_MASS_FLOW: 47
+  response: 612F1056257A101D6

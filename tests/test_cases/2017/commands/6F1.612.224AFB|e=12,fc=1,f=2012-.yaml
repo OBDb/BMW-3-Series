@@ -4,5 +4,8 @@ test_cases:
     3SERIES_AAT_3_DEGREES_19: 0
   response: 612F105624AFB0000
 - expected_values:
+    3SERIES_AAT_3_DEGREES_19: 0.29297
+  response: 612F105624AFB00C0
+- expected_values:
     3SERIES_AAT_3_DEGREES_19: 0.29449
   response: 612F105624AFB00C1

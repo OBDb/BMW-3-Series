@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     3SERIES_DIFF_P_BEFORE: 0
   response: 612F10562573C0000
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: 0.86719
+  response: 612F10562573C006F
+- expected_values:
+    3SERIES_DIFF_P_BEFORE: -0.54688
+  response: 612F10562573CFFBA

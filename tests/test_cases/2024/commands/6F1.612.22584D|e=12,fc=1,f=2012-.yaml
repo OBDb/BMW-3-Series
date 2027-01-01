@@ -4,6 +4,12 @@ test_cases:
     3SERIES_MASS_FLOW_TANK: 0
   response: 612F10562584D0000
 - expected_values:
+    3SERIES_MASS_FLOW_TANK: 0.44531
+  response: 612F10562584D0474
+- expected_values:
+    3SERIES_MASS_FLOW_TANK: 0.87969
+  response: 612F10562584D08CC
+- expected_values:
     3SERIES_MASS_FLOW_TANK: 0.96328
   response: 612F10562584D09A2
 - expected_values:

@@ -7,11 +7,23 @@ test_cases:
     3SERIES_ACT_TRANS_INPUT_TQ: 9
   response: 612F105625717005A
 - expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 11
+  response: 612F105625717006E
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 30.6
+  response: 612F1056257170132
+- expected_values:
     3SERIES_ACT_TRANS_INPUT_TQ: 78.9
   response: 612F1056257170315
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: 93.3
+  response: 612F10562571703A5
 - expected_values:
     3SERIES_ACT_TRANS_INPUT_TQ: 113.4
   response: 612F105625717046E
 - expected_values:
     3SERIES_ACT_TRANS_INPUT_TQ: 203.8
   response: 612F10562571707F6
+- expected_values:
+    3SERIES_ACT_TRANS_INPUT_TQ: -29.2
+  response: 612F105625717FEDC

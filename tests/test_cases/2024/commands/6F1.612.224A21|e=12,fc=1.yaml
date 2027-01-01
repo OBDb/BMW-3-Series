@@ -1,20 +1,11 @@
 command_id: 6F1.612.224A21|e=12,fc=1
 test_cases:
 - expected_values:
+    3SERIES_COOLANT_FILT: 58.75
+  response: 612F105624A210CF7
+- expected_values:
     3SERIES_COOLANT_FILT: 84.75
   response: 612F105624A210DFB
 - expected_values:
     3SERIES_COOLANT_FILT: 86.75
   response: 612F105624A210E0F
-- expected_values:
-    3SERIES_COOLANT_FILT: 88.05
-  response: 612F105624A210E1C
-- expected_values:
-    3SERIES_COOLANT_FILT: 89.25
-  response: 612F105624A210E28
-- expected_values:
-    3SERIES_COOLANT_FILT: 91.45
-  response: 612F105624A210E3E
-- expected_values:
-    3SERIES_COOLANT_FILT: 95.75
-  response: 612F105624A210E69

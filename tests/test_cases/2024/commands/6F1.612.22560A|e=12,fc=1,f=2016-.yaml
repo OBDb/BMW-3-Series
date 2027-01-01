@@ -1,6 +1,12 @@
 command_id: 6F1.612.22560A|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_T_ON_ELECTRONICS: 48
+  response: 612F10562560A0062
+- expected_values:
+    3SERIES_T_ON_ELECTRONICS: 50
+  response: 612F10562560A0064
+- expected_values:
     3SERIES_T_ON_ELECTRONICS: 52
   response: 612F10562560A0066
 - expected_values:

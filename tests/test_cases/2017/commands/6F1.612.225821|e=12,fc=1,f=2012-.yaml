@@ -4,6 +4,15 @@ test_cases:
     3SERIES_CTRL_UNIT_T: 31.5
   response: 612F1046258216A
 - expected_values:
+    3SERIES_CTRL_UNIT_T: 39
+  response: 612F10462582174
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 40.5
+  response: 612F10462582176
+- expected_values:
+    3SERIES_CTRL_UNIT_T: 41.25
+  response: 612F10462582177
+- expected_values:
     3SERIES_CTRL_UNIT_T: 43.5
   response: 612F1046258217A
 - expected_values:

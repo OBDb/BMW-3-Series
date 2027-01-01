@@ -15,3 +15,15 @@ test_cases:
 - expected_values:
     3SERIES_V_BEHIND_INJ_IGN: 14.235
   response: 612F1056256D5379B
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.262
+  response: 612F1056256D537B6
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.29
+  response: 612F1056256D537D2
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.318
+  response: 612F1056256D537EE
+- expected_values:
+    3SERIES_V_BEHIND_INJ_IGN: 14.428
+  response: 612F1056256D5385C

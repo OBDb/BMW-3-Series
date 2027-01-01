@@ -4,6 +4,9 @@ test_cases:
     3SERIES_MACHINE_TGT_V: 10.6
   response: 612F1056258982968
 - expected_values:
+    3SERIES_MACHINE_TGT_V: 12.697
+  response: 612F1056258983199
+- expected_values:
     3SERIES_MACHINE_TGT_V: 12.97
   response: 612F10562589832AA
 - expected_values:
@@ -18,3 +21,9 @@ test_cases:
 - expected_values:
     3SERIES_MACHINE_TGT_V: 13.119
   response: 612F105625898333F
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 13.162
+  response: 612F105625898336A
+- expected_values:
+    3SERIES_MACHINE_TGT_V: 15.027
+  response: 612F1056258983AB3

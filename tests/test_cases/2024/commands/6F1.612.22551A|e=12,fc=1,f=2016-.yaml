@@ -1,20 +1,8 @@
 command_id: 6F1.612.22551A|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    3SERIES_MODEL_CALC_MAX_IAT: 77.76
-  response: 612F10562551A0DB5
-- expected_values:
-    3SERIES_MODEL_CALC_MAX_IAT: 78.96
-  response: 612F10562551A0DC1
-- expected_values:
-    3SERIES_MODEL_CALC_MAX_IAT: 79.76
-  response: 612F10562551A0DC9
-- expected_values:
-    3SERIES_MODEL_CALC_MAX_IAT: 80.46
-  response: 612F10562551A0DD0
-- expected_values:
-    3SERIES_MODEL_CALC_MAX_IAT: 83.16
-  response: 612F10562551A0DEB
+    3SERIES_MODEL_CALC_MAX_IAT: 67.16
+  response: 612F10562551A0D4B
 - expected_values:
     3SERIES_MODEL_CALC_MAX_IAT: 84.46
   response: 612F10562551A0DF8

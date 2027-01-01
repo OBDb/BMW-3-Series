@@ -7,6 +7,12 @@ test_cases:
     3SERIES_V_THROTTLE_VLV_2: 3.90015
   response: 612F10562584C0C7B
 - expected_values:
+    3SERIES_V_THROTTLE_VLV_2: 3.93066
+  response: 612F10562584C0C94
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_2: 3.98438
+  response: 612F10562584C0CC0
+- expected_values:
     3SERIES_V_THROTTLE_VLV_2: 4.03809
   response: 612F10562584C0CEC
 - expected_values:
@@ -15,3 +21,6 @@ test_cases:
 - expected_values:
     3SERIES_V_THROTTLE_VLV_2: 4.22852
   response: 612F10562584C0D88
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_2: 4.39575
+  response: 612F10562584C0E11

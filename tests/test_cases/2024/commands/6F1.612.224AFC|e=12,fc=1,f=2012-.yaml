@@ -15,3 +15,18 @@ test_cases:
 - expected_values:
     3SERIES_AAT_20_DEGREES_29: 43.84003
   response: 612F105624AFC703B
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 43.84155
+  response: 612F105624AFC703C
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 43.84308
+  response: 612F105624AFC703D
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 43.8446
+  response: 612F105624AFC703E
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 43.84766
+  response: 612F105624AFC7040
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 43.84918
+  response: 612F105624AFC7041

@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     3SERIES_AAT_20_DEGREES_29: 59.53827
   response: 612F105624AFC986B
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 59.56268
+  response: 612F105624AFC987B
+- expected_values:
+    3SERIES_AAT_20_DEGREES_29: 59.56421
+  response: 612F105624AFC987C

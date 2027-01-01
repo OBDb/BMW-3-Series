@@ -4,11 +4,20 @@ test_cases:
     3SERIES_BOOST_P_CTRL_DIFF_1: 28.2
   response: 612F10562453608D0
 - expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -24.5875
+  response: 612F105624536F851
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -16.8625
+  response: 612F105624536FABB
+- expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: -9.0125
   response: 612F105624536FD2F
 - expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: -8.225
   response: 612F105624536FD6E
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -8.1
+  response: 612F105624536FD78
 - expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: -6.625
   response: 612F105624536FDEE
@@ -18,3 +27,6 @@ test_cases:
 - expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: -0.975
   response: 612F105624536FFB2
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -0.6125
+  response: 612F105624536FFCF

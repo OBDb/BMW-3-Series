@@ -1,6 +1,12 @@
 command_id: 6F1.612.225952|e=12,fc=1,f=2017-
 test_cases:
 - expected_values:
+    3SERIES_ACT_T: 34
+  response: 612F10462595259
+- expected_values:
+    3SERIES_ACT_T: 35
+  response: 612F1046259525A
+- expected_values:
     3SERIES_ACT_T: 40
   response: 612F1046259525F
 - expected_values:

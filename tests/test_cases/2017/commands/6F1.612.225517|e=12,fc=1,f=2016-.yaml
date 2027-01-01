@@ -4,5 +4,8 @@ test_cases:
     3SERIES_MIN_ENG_T_REACHED: 62.36
   response: 612F1056255170D1B
 - expected_values:
+    3SERIES_MIN_ENG_T_REACHED: 74.76
+  response: 612F1056255170D97
+- expected_values:
     3SERIES_MIN_ENG_T_REACHED: 105.16
   response: 612F1056255170EC7

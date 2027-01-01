@@ -1,20 +1,11 @@
 command_id: 6F1.612.2257D2|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_EJECTOR_PMP_P_RAW: 0
+  response: 612F1056257D20000
+- expected_values:
     3SERIES_EJECTOR_PMP_P_RAW: 101.28516
   response: 612F1056257D26549
 - expected_values:
-    3SERIES_EJECTOR_PMP_P_RAW: 101.29297
-  response: 612F1056257D2654B
-- expected_values:
-    3SERIES_EJECTOR_PMP_P_RAW: 101.29688
-  response: 612F1056257D2654C
-- expected_values:
-    3SERIES_EJECTOR_PMP_P_RAW: 101.30859
-  response: 612F1056257D2654F
-- expected_values:
-    3SERIES_EJECTOR_PMP_P_RAW: 101.33203
-  response: 612F1056257D26555
-- expected_values:
-    3SERIES_EJECTOR_PMP_P_RAW: 101.34766
-  response: 612F1056257D26559
+    3SERIES_EJECTOR_PMP_P_RAW: 101.44531
+  response: 612F1056257D26572

@@ -1,20 +1,11 @@
 command_id: 6F1.612.225516|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_MAX_ENG_T_REACHED: 61.56
+  response: 612F1056255160D13
+- expected_values:
     3SERIES_MAX_ENG_T_REACHED: 85.16
   response: 612F1056255160DFF
 - expected_values:
     3SERIES_MAX_ENG_T_REACHED: 86.96
   response: 612F1056255160E11
-- expected_values:
-    3SERIES_MAX_ENG_T_REACHED: 88.36
-  response: 612F1056255160E1F
-- expected_values:
-    3SERIES_MAX_ENG_T_REACHED: 89.46
-  response: 612F1056255160E2A
-- expected_values:
-    3SERIES_MAX_ENG_T_REACHED: 93.56
-  response: 612F1056255160E53
-- expected_values:
-    3SERIES_MAX_ENG_T_REACHED: 95.86
-  response: 612F1056255160E6A

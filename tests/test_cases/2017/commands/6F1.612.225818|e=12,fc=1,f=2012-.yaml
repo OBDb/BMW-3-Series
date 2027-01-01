@@ -4,11 +4,20 @@ test_cases:
     3SERIES_AIR_MASS_FLOW_12: 0
   response: 612F10462581800
 - expected_values:
+    3SERIES_AIR_MASS_FLOW_12: 16
+  response: 612F10462581804
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_12: 32
+  response: 612F10462581808
+- expected_values:
     3SERIES_AIR_MASS_FLOW_12: 48
   response: 612F1046258180C
 - expected_values:
     3SERIES_AIR_MASS_FLOW_12: 68
   response: 612F10462581811
+- expected_values:
+    3SERIES_AIR_MASS_FLOW_12: 80
+  response: 612F10462581814
 - expected_values:
     3SERIES_AIR_MASS_FLOW_12: 108
   response: 612F1046258181B

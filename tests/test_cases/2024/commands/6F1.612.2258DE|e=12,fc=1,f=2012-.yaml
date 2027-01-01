@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     3SERIES_V_P_SENS_BEFORE: 1.08887
   response: 612F1056258DE00DF
+- expected_values:
+    3SERIES_V_P_SENS_BEFORE: 1.09863
+  response: 612F1056258DE00E1
+- expected_values:
+    3SERIES_V_P_SENS_BEFORE: 1.11328
+  response: 612F1056258DE00E4
+- expected_values:
+    3SERIES_V_P_SENS_BEFORE: 1.16211
+  response: 612F1056258DE00EE

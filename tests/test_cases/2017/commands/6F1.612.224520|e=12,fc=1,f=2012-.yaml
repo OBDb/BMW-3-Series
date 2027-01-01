@@ -4,6 +4,9 @@ test_cases:
     3SERIES_EFFECTIVE_ENG_POWER: 0
   response: 612F1056245200000
 - expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 0.99182
+  response: 612F1056245200041
+- expected_values:
     3SERIES_EFFECTIVE_ENG_POWER: 25.14648
   response: 612F1056245200670
 - expected_values:
@@ -13,5 +16,11 @@ test_cases:
     3SERIES_EFFECTIVE_ENG_POWER: 29.953
   response: 612F10562452007AB
 - expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 35.46143
+  response: 612F1056245200914
+- expected_values:
     3SERIES_EFFECTIVE_ENG_POWER: 36.20911
   response: 612F1056245200945
+- expected_values:
+    3SERIES_EFFECTIVE_ENG_POWER: 37.47559
+  response: 612F1056245200998

@@ -1,6 +1,9 @@
 command_id: 6F1.612.225517|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_MIN_ENG_T_REACHED: 55.66
+  response: 612F1056255170CD8
+- expected_values:
     3SERIES_MIN_ENG_T_REACHED: 58.76
   response: 612F1056255170CF7
 - expected_values:

@@ -1,6 +1,15 @@
 command_id: 6F1.612.224536|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -9.55
+  response: 612F105624536FD04
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -1.0375
+  response: 612F105624536FFAD
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -0.7125
+  response: 612F105624536FFC7
+- expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: -0.3625
   response: 612F105624536FFE3
 - expected_values:
@@ -9,3 +18,6 @@ test_cases:
 - expected_values:
     3SERIES_BOOST_P_CTRL_DIFF_1: -0.3375
   response: 612F105624536FFE5
+- expected_values:
+    3SERIES_BOOST_P_CTRL_DIFF_1: -0.325
+  response: 612F105624536FFE6

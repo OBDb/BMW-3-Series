@@ -4,6 +4,12 @@ test_cases:
     3SERIES_DEGREE_UTILIZATION_1: 0
   response: 612F1056258870000
 - expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 0.025
+  response: 612F1056258870005
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 25.555
+  response: 612F10562588713F7
+- expected_values:
     3SERIES_DEGREE_UTILIZATION_1: 25.735
   response: 612F105625887141B
 - expected_values:
@@ -18,3 +24,6 @@ test_cases:
 - expected_values:
     3SERIES_DEGREE_UTILIZATION_1: 29.56
   response: 612F1056258871718
+- expected_values:
+    3SERIES_DEGREE_UTILIZATION_1: 50.055
+  response: 612F105625887271B

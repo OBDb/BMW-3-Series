@@ -4,14 +4,23 @@ test_cases:
     3SERIES_V_P_SENS_BEFORE: 1.06445
   response: 612F1056258DE00DA
 - expected_values:
+    3SERIES_V_P_SENS_BEFORE: 1.0791
+  response: 612F1056258DE00DD
+- expected_values:
     3SERIES_V_P_SENS_BEFORE: 1.1084
   response: 612F1056258DE00E3
+- expected_values:
+    3SERIES_V_P_SENS_BEFORE: 1.13281
+  response: 612F1056258DE00E8
 - expected_values:
     3SERIES_V_P_SENS_BEFORE: 1.14746
   response: 612F1056258DE00EB
 - expected_values:
     3SERIES_V_P_SENS_BEFORE: 1.15234
   response: 612F1056258DE00EC
+- expected_values:
+    3SERIES_V_P_SENS_BEFORE: 1.25
+  response: 612F1056258DE0100
 - expected_values:
     3SERIES_V_P_SENS_BEFORE: 1.32812
   response: 612F1056258DE0110

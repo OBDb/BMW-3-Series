@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     3SERIES_OUTPUT_CURRENT_ELEC: 28
   response: 612F10562598A00E0
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 36
+  response: 612F10562598A0120
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 222.125
+  response: 612F10562598A06F1
+- expected_values:
+    3SERIES_OUTPUT_CURRENT_ELEC: 227.5
+  response: 612F10562598A071C

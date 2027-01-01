@@ -4,5 +4,8 @@ test_cases:
     3SERIES_OIL_TEMP_V2: 97
   response: 612F1046258229D
 - expected_values:
+    3SERIES_OIL_TEMP_V2: 98
+  response: 612F1046258229E
+- expected_values:
     3SERIES_OIL_TEMP_V2: 99
   response: 612F1046258229F

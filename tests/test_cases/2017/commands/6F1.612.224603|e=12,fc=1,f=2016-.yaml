@@ -10,6 +10,18 @@ test_cases:
     3SERIES_INT_VLV_LIFT_TGT: 0.938
   response: 612F10562460303AA
 - expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 2
+  response: 612F10562460307D0
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 2.659
+  response: 612F1056246030A63
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 3.011
+  response: 612F1056246030BC3
+- expected_values:
+    3SERIES_INT_VLV_LIFT_TGT: 4.491
+  response: 612F105624603118B
+- expected_values:
     3SERIES_INT_VLV_LIFT_TGT: 6.786
   response: 612F1056246031A82
 - expected_values:

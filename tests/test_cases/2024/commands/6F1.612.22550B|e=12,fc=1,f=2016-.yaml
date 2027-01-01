@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     3SERIES_CURRENT_FUEL: 0.2901
   response: 612F10562550B16AA
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.304
+  response: 612F10562550B17C0
+- expected_values:
+    3SERIES_CURRENT_FUEL: 0.3091
+  response: 612F10562550B1826

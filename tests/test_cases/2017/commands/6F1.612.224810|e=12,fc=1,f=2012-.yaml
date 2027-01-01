@@ -7,8 +7,14 @@ test_cases:
     3SERIES_ROAD_CROSS_SLOPE: -1.1
   response: 612F10562481004EA
 - expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: -0.45
+  response: 612F10562481004F7
+- expected_values:
     3SERIES_ROAD_CROSS_SLOPE: -0.25
   response: 612F10562481004FB
+- expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: 0.2
+  response: 612F1056248100504
 - expected_values:
     3SERIES_ROAD_CROSS_SLOPE: 0.3
   response: 612F1056248100506
@@ -16,5 +22,11 @@ test_cases:
     3SERIES_ROAD_CROSS_SLOPE: 0.65
   response: 612F105624810050D
 - expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: 0.85
+  response: 612F1056248100511
+- expected_values:
     3SERIES_ROAD_CROSS_SLOPE: 1.5
   response: 612F105624810051E
+- expected_values:
+    3SERIES_ROAD_CROSS_SLOPE: 2.25
+  response: 612F105624810052D

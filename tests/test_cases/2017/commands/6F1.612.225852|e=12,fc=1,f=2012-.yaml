@@ -10,6 +10,15 @@ test_cases:
     3SERIES_BAT_POWER_BATSENS: -1.9
   response: 612F10562585226B1
 - expected_values:
+    3SERIES_BAT_POWER_BATSENS: -1.88
+  response: 612F10562585226B2
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: -1.84
+  response: 612F10562585226B4
+- expected_values:
+    3SERIES_BAT_POWER_BATSENS: -1.72
+  response: 612F10562585226BA
+- expected_values:
     3SERIES_BAT_POWER_BATSENS: 7.98
   response: 612F105625852289F
 - expected_values:

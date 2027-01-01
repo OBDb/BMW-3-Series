@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     3SERIES_REL_ECCENTRIC_ANG: -231.6
   response: 612F1056258A6F6F4
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -223
+  response: 612F1056258A6F74A
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -144.7
+  response: 612F1056258A6FA59
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -1.1
+  response: 612F1056258A6FFF5
+- expected_values:
+    3SERIES_REL_ECCENTRIC_ANG: -0.8
+  response: 612F1056258A6FFF8

@@ -1,14 +1,23 @@
 command_id: 6F1.612.22584E|e=12,fc=1,f=2012-
 test_cases:
 - expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.59814
+  response: 612F10562584E01EA
+- expected_values:
     3SERIES_V_THROTTLE_VLV_1: 0.76538
   response: 612F10562584E0273
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 0.8606
+  response: 612F10562584E02C1
 - expected_values:
     3SERIES_V_THROTTLE_VLV_1: 0.91675
   response: 612F10562584E02EF
 - expected_values:
     3SERIES_V_THROTTLE_VLV_1: 0.95459
   response: 612F10562584E030E
+- expected_values:
+    3SERIES_V_THROTTLE_VLV_1: 1.03394
+  response: 612F10562584E034F
 - expected_values:
     3SERIES_V_THROTTLE_VLV_1: 1.08887
   response: 612F10562584E037C

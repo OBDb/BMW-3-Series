@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     3SERIES_BAT_V_RECORDED_ANALOG: 14.2242
   response: 612F10462583C97
+- expected_values:
+    3SERIES_BAT_V_RECORDED_ANALOG: 14.3184
+  response: 612F10462583C98
+- expected_values:
+    3SERIES_BAT_V_RECORDED_ANALOG: 14.5068
+  response: 612F10462583C9A

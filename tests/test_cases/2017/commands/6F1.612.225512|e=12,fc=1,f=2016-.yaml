@@ -1,6 +1,9 @@
 command_id: 6F1.612.225512|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
+    3SERIES_AAT_12: 7
+  response: 612F1046255125E
+- expected_values:
     3SERIES_AAT_12: 9
   response: 612F10462551262
 - expected_values:

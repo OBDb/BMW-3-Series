@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     3SERIES_ELEC_FAN_TGT: 20.7
   response: 612F1056265180816
+- expected_values:
+    3SERIES_ELEC_FAN_TGT: 25.39
+  response: 612F10562651809EB

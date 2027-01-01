@@ -13,5 +13,14 @@ test_cases:
     3SERIES_EJECTOR_PMP_P_RAW: 99.15625
   response: 612F1056257D26328
 - expected_values:
+    3SERIES_EJECTOR_PMP_P_RAW: 99.17578
+  response: 612F1056257D2632D
+- expected_values:
+    3SERIES_EJECTOR_PMP_P_RAW: 99.36719
+  response: 612F1056257D2635E
+- expected_values:
+    3SERIES_EJECTOR_PMP_P_RAW: 99.46094
+  response: 612F1056257D26376
+- expected_values:
     3SERIES_EJECTOR_PMP_P_RAW: 99.55078
   response: 612F1056257D2638D
